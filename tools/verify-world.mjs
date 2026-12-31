@@ -4,8 +4,8 @@ import { NodeIO } from '@gltf-transform/core';
 import { EXTMeshoptCompression } from '@gltf-transform/extensions';
 import { MeshoptDecoder } from 'meshoptimizer';
 import { grid } from '../src/terrain/Surface.js';
-import { roads, buildRoads, howrah } from '../src/world/Roads.js';
-import { MeshBasicMaterial } from 'three';
+import { roads, buildRoads, howrah, point } from '../src/world/Roads.js';
+import { MeshBasicMaterial, Raycaster, Vector3 } from 'three';
 const json = (p) => JSON.parse(fs.readFileSync('public/' + p + '.json'));
 const manifest = json('optimized/manifest'),
     tiles = new Map(manifest.chunks.map((c) => [c.id, c]));
@@ -102,6 +102,7 @@ for (let [id, parts] of network.bins)
         ends.set(s.id + ':' + s.b.map((v) => v.toFixed(5)).join(','), [
             id,
             s.h1,
+            s,
         ]);
     }
 for (let [id, parts] of network.bins)
@@ -117,7 +118,17 @@ for (let [id, parts] of network.bins)
             assert.ok(!tiles.has(key), 'Missing seam ' + s.id + ' at ' + id);
             continue;
         }
-        if (id !== v[0]) seams++;
+        if (id !== v[0]) {
+            seams++;
+            for (const side of [-0.5, -0.25, 0, 0.25, 0.5]) {
+                const a = point(v[2], 1, v[2].w * side),
+                    b = point(s, 0, s.w * side);
+                assert.ok(
+                    Math.hypot(a[0] - b[0], a[1] - b[1], a[2] - b[2]) < 1e-5,
+                    'seam ' + id + ' ' + s.id,
+                );
+            }
+        }
         valid++;
         if (Math.abs(v[1] - s.h0) > 1e-6) bad++;
     }
@@ -134,3 +145,63 @@ for (const { id } of tiles.values()) {
         assert.ok(tile.footprints[i]?.coordinates);
 }
 console.log('Asset sizes verified', Object.keys(files).length);
+
+// Raycast the actual local batches, including the Prinsep Ghat spawn outside the timed loop.
+for (const [x, z] of [
+    [1030, -1445],
+    [289, 774],
+    [1660, -1300],
+    [3620, 880],
+    [-570, 1718],
+]) {
+    const p = network.nearest(x, z, 160);
+    assert.ok(p && Number.isFinite(p.y));
+    const ray = new Raycaster(
+        new Vector3(p.x, 500, p.z),
+        new Vector3(0, -1, 0),
+    );
+    let gap = Infinity;
+    for (const tile of tiles.values()) {
+        if (
+            Math.abs(tile.x + 125 - p.x) > 145 ||
+            Math.abs(tile.z + 125 - p.z) > 145
+        )
+            continue;
+        const batch = buildRoads(tile, network, dem, {
+            asphalt,
+            paving,
+            marking,
+        });
+        batch.position.set(tile.x, 0, tile.z);
+        batch.updateMatrixWorld();
+        for (const shape of staticShapes(
+            batch.children.filter((m) => m.material === asphalt),
+        )) {
+            assert.ok(shape.indices.length > 0);
+            assert.ok(shape.vertices.every(Number.isFinite));
+        }
+        for (const mesh of batch.children) {
+            if (mesh.material === asphalt)
+                for (const hit of ray.intersectObject(mesh, false))
+                    gap = Math.min(gap, Math.abs(hit.point.y - p.y));
+            mesh.geometry.dispose();
+        }
+    }
+    console.log('Spawn', p.id, 'gap (m)', gap);
+    assert.ok(gap < 0.05);
+}
+
+import { staticShapes } from '../src/world/Collision.js';
+import { BoxGeometry, InstancedMesh, Matrix4, Mesh } from 'three';
+const box = new BoxGeometry(),
+    instances = new InstancedMesh(box, asphalt, 2);
+instances.position.set(5, 1, 6);
+instances.setMatrixAt(0, new Matrix4().makeScale(2, 4, 8).setPosition(1, 2, 3));
+instances.setMatrixAt(1, new Matrix4().makeRotationY(Math.PI / 2));
+const [one, two, welded] = staticShapes([instances, new Mesh(box, asphalt)]);
+assert.deepEqual(one.center, [6, 3, 9]);
+assert.deepEqual(one.halfExtents, [1, 2, 4]);
+assert.ok(Math.abs(two.rotation[1] - Math.SQRT1_2) < 1e-5);
+assert.equal(welded.vertices.length, 24);
+assert.equal(welded.indices.length, 36);
+console.log('Collision transforms and welding passed');
