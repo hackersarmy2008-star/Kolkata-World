@@ -1,3 +1,4 @@
+import { deckIndex } from './Decks.js';
 import * as THREE from 'three';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js';
@@ -15,10 +16,13 @@ export class KolkataWorld extends THREE.EventDispatcher {
         renderer,
         camera,
         quality = 'LOW',
+        coreOnly = false,
         base = '',
         loader = new GLTFLoader().setMeshoptDecoder(MeshoptDecoder),
     }) {
         super();
+        base = base.replace(/\/+$/, '');
+        this.abort = new AbortController();
         Object.assign(this, {
             scene,
             materials,
@@ -27,6 +31,7 @@ export class KolkataWorld extends THREE.EventDispatcher {
             renderer,
             camera,
         });
+        this.coreOnly = coreOnly;
         this.state = { hour: 15.5, rain: false, level: 0 };
         this.elapsed = 0;
         this.target = new THREE.Vector3();
@@ -80,7 +85,7 @@ export class KolkataWorld extends THREE.EventDispatcher {
         });
     }
     setQuality(name) {
-        const level = presets.indexOf(name);
+        const level = Math.min(this.coreOnly ? 1 : 3, presets.indexOf(name));
         if (level < 0) throw new RangeError('Unknown preset');
         this.state.level = level;
         this.assets?.setTier(level);
@@ -152,20 +157,81 @@ export class KolkataWorld extends THREE.EventDispatcher {
             if (!roads.has(hit.id)) roads.set(hit.id, hit);
         return [...roads.values()];
     }
-    roadSurface(x, z, y) {
-        const roads = this.getNearbyRoads(x, z, 16).filter(
-            (h) => h.distance <= h.width / 2,
+    isCollisionReady(x, z) {
+        if (!this.tiles || this.closed) return false;
+        let found = false;
+        for (
+            let i = Math.floor((x - 22) / this.size);
+            i <= Math.floor((x + 22) / this.size);
+            i++
+        )
+            for (
+                let j = Math.floor((z - 22) / this.size);
+                j <= Math.floor((z + 22) / this.size);
+                j++
+            ) {
+                const id = i + '_' + j;
+                if (!this.tiles.has(id)) continue;
+                found = true;
+                if (!this.loaded.has(id)) return false;
+            }
+        return (
+            found &&
+            this.loaded.has(
+                Math.floor(x / this.size) + '_' + Math.floor(z / this.size),
+            )
         );
+    }
+    getRoadLevels(x, z) {
+        const heights = [];
+        for (
+            let i = Math.floor((x - 22) / this.size);
+            i <= Math.floor((x + 22) / this.size);
+            i++
+        )
+            for (
+                let j = Math.floor((z - 22) / this.size);
+                j <= Math.floor((z + 22) / this.size);
+                j++
+            )
+                this.loaded.get(i + '_' + j)?.decks?.(x, z, heights);
+        return heights.sort((a, b) => a - b);
+    }
+    roadSurface(x, z, y) {
+        const roads = this.getNearbyRoads(x, z, 18);
+        const heights = this.getRoadLevels(x, z);
+        if (heights.length) {
+            const preferred = Number.isFinite(y)
+                ? y
+                : (roads[0]?.y ?? heights[0]);
+            const height = heights.reduce((a, b) =>
+                Math.abs(b - preferred) < Math.abs(a - preferred) ? b : a,
+            );
+            const score = (r) =>
+                Math.abs(r.y - height) +
+                Math.max(0, r.distance - r.width * 0.5) * 2;
+            roads.sort((a, b) => score(a) - score(b));
+            return {
+                ...roads[0],
+                surface: roads[0]?.surface || 'asphalt',
+                height,
+            };
+        }
+        if (this.isCollisionReady(x, z)) return;
+        const nearby = roads.filter((h) => h.distance <= h.width * 0.5);
         if (Number.isFinite(y))
-            roads.sort((a, b) => Math.abs(a.y - y) - Math.abs(b.y - y));
-        return roads[0];
+            nearby.sort((a, b) => Math.abs(a.y - y) - Math.abs(b.y - y));
+        return nearby[0];
     }
     getRoadHeight(x, z, y) {
         const s = this.roadSurface(x, z, y);
         if (!s) return null;
-        return s.id === 'way/204283631'
-            ? 22.22
-            : this.heightAt(x, z) + 0.22 + s.lift;
+        return (
+            s.height ??
+            (s.id === 'way/204283631'
+                ? 22.22
+                : this.heightAt(x, z) + 0.22 + s.lift)
+        );
     }
     getSurfaceType(x, z, y) {
         const road = this.roadSurface(x, z, y);
@@ -187,21 +253,31 @@ export class KolkataWorld extends THREE.EventDispatcher {
         return hit?.object.material.name || 'soil';
     }
     getSpawnPoints() {
-        return this.spawns.map((s) => ({ ...s, direction: [...s.direction] }));
+        return this.spawns.map((s) => ({
+            ...s,
+            clearance: { ...s.clearance },
+            direction: [...s.direction],
+        }));
+    }
+    getGroundBoundaries(id) {
+        return this.loaded.get(id)?.boundaries ?? null;
     }
     getCollisionMeshes() {
         return [...this.collisionGeometry()];
     }
     async json(path) {
-        const response = await fetch(this.base + path);
+        const response = await fetch(this.base + path, {
+            signal: this.abort.signal,
+        });
         if (!response.ok) throw Error(path + ' HTTP ' + response.status);
         return response.json();
     }
     async init() {
-        const [manifest, data, ...layers] = await Promise.all(
+        const [manifest, data, spawns, ...layers] = await Promise.all(
             [
                 '/optimized/manifest.json',
                 '/map/terrain.json',
+                '/v6/spawns.json',
                 ...[
                     'roads',
                     'bridges',
@@ -235,6 +311,18 @@ export class KolkataWorld extends THREE.EventDispatcher {
             } catch (e) {
                 console.warn('Optional streetlight unavailable', e);
             }
+        if (this.closed) {
+            this.lamps?.traverse((m) => {
+                if (m.isMesh) {
+                    m.geometry.dispose();
+                    for (const t of Object.values(m.material))
+                        if (t?.isTexture) t.dispose();
+                    m.material.dispose();
+                }
+            });
+            this.lamps = null;
+            throw new DOMException('Disposed', 'AbortError');
+        }
         this.size = manifest.chunkSize;
         this.tiles = new Map(manifest.chunks.map((c) => [c.id, c]));
         this.surface = grid(data);
@@ -260,16 +348,7 @@ export class KolkataWorld extends THREE.EventDispatcher {
         this.rows = data.height;
         this.landmarks = buildLandmarks(this);
         this.scene.add(this.landmarks);
-        for (let [name, x, z] of [
-            ['Howrah Bridge', 1030, -1445],
-            ['Babu Ghat', 289, 774],
-            ['Burrabazar', 1660, -1300],
-            ['Sealdah', 3620, 880],
-            ['Prinsep Ghat', -570, 1718],
-        ]) {
-            let p = this.roadAt(x, z, 160);
-            if (p) this.spawns.push({ ...p, label: name });
-        }
+        this.spawns = spawns;
         return this;
     }
     heightAt(x, z) {
@@ -288,10 +367,14 @@ export class KolkataWorld extends THREE.EventDispatcher {
     }
     async load(id) {
         const info = this.tiles.get(id);
-        const [{ scene: group }, index] = await Promise.all([
-            this.loader.loadAsync(this.base + '/optimized/' + info.file),
+        const [index, footprint] = await Promise.all([
             this.json('/v5/chunk_' + id + '.json'),
+            this.json('/v6/' + id + '.json'),
         ]);
+        if (this.closed || !this.wanted.has(id)) return;
+        const { scene: group } = await this.loader.loadAsync(
+            this.base + '/optimized/' + info.file,
+        );
         if (this.closed || !this.wanted.has(id)) {
             group.traverse((m) => {
                 if (m.isMesh) {
@@ -321,6 +404,21 @@ export class KolkataWorld extends THREE.EventDispatcher {
                     old.dispose();
                 } else entry.materials.add(old);
                 if (['plaster', 'brick', 'concrete'].includes(name)) {
+                    // Blend warm masonry into a darker plinth using DEM-relative height.
+                    const pos = mesh.geometry.attributes.position;
+                    const contact = new Uint8Array(pos.count);
+                    for (let i = 0; i < pos.count; i++) {
+                        const dx = pos.getX(i) + info.x,
+                            dz = pos.getZ(i) + info.z;
+                        const above = pos.getY(i) - this.heightAt(dx, dz);
+                        contact[i] = Math.round(
+                            255 * Math.min(1, Math.max(0, (above + 0.3) / 12)),
+                        );
+                    }
+                    mesh.geometry.setAttribute(
+                        'cityHeight',
+                        new THREE.BufferAttribute(contact, 1, true),
+                    );
                     mesh.castShadow = true;
                     entry.solids.push(mesh);
                 }
@@ -384,8 +482,12 @@ export class KolkataWorld extends THREE.EventDispatcher {
                 this.network,
                 this.surface,
                 this.materials,
+                footprint,
             );
+            entry.boundaries = footprint.road;
             for (let m of surface.children) {
+                if (m.material === this.materials.asphalt)
+                    entry.decks = deckIndex(m, info.x, info.z);
                 entry.geometries.add(m.geometry);
                 if (m.material !== this.materials.marking) entry.solids.push(m);
             }
@@ -408,8 +510,8 @@ export class KolkataWorld extends THREE.EventDispatcher {
                     id,
                     meshes: entry.solids,
                 });
-                this.progress();
                 this.failed.delete(id);
+                this.progress();
             } else this.release(entry);
         } catch (e) {
             this.release(entry);
@@ -577,6 +679,7 @@ export class KolkataWorld extends THREE.EventDispatcher {
     dispose() {
         if (this.closed) return;
         this.closed = true;
+        this.abort.abort();
         if (this.sky) {
             this.sky.dispose();
             this.sun.removeFromParent();

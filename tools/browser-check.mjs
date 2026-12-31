@@ -97,7 +97,7 @@ try {
         );
         console.log(name, result);
         await p.screenshot({
-            path: '/tmp/v5-' + name + '.jpg',
+            path: '/tmp/v6-' + name + '.jpg',
             timeout: 120000,
         });
         assert.equal(result[5], 0);

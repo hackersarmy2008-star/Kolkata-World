@@ -360,7 +360,13 @@ export function detail(world, info, index) {
             );
             const y = ground(x, z) - 0.5,
                 roof = y + h;
-            if (rand(id) > 0.42 && h > 6) {
+            if (
+                rand(id) > 0.42 &&
+                h > 6 &&
+                T.ShapeUtils.area(ring.map(([u, v]) => new T.Vector2(u, v))) **
+                    2 >
+                    64
+            ) {
                 put(x, roof + 0.84, z, 1.45, 1.65, 1.45, 0x30373b, 0, pole);
                 put(x, roof + 1.7, z, 1.55, 0.11, 1.55, 0x171d1f, 0, pole);
             }
@@ -393,11 +399,23 @@ export function detail(world, info, index) {
                 Math.sign(
                     (a - x) * Math.cos(heading) - (b - z) * Math.sin(heading),
                 ) || 1;
-            function facade(dist, alt, width, height, thick, color) {
+            function facade(
+                dist,
+                alt,
+                width,
+                height,
+                thick,
+                color,
+                lateral = 0,
+            ) {
                 put(
-                    a + Math.cos(heading) * dist * side,
+                    a +
+                        Math.cos(heading) * dist * side +
+                        Math.sin(heading) * lateral,
                     y + alt,
-                    b - Math.sin(heading) * dist * side,
+                    b -
+                        Math.sin(heading) * dist * side +
+                        Math.cos(heading) * lateral,
                     thick,
                     height,
                     width,
@@ -423,6 +441,56 @@ export function detail(world, info, index) {
                 if (level === 3 && h > 9)
                     facade(0.55, 7.4, w, 0.12, 1.15, 0x9c8371);
             }
+            if (level && !shop && longest > 6 && h > 4) {
+                // Recessed entrance jambs and a painted lintel.
+                for (const k of [-0.76, 0.76])
+                    facade(0.14, 1.6, 0.17, 2.9, 0.28, 0xada192, k);
+                facade(0.29, 3.1, 1.96, 0.16, 0.63, 0xb7a692);
+                if (level >= 2 && longest > 11 && id % 4 === 0) {
+                    for (const wing of [-1, 1]) {
+                        const d = wing * 2.15;
+                        const tx =
+                            a +
+                            Math.cos(heading) * 1.8 * side +
+                            Math.sin(heading) * d;
+                        const tz =
+                            b -
+                            Math.sin(heading) * 1.8 * side +
+                            Math.cos(heading) * d;
+                        if (clear(tx, tz, 1.1)) {
+                            put(
+                                tx,
+                                ground(tx, tz) + 0.57,
+                                tz,
+                                0.22,
+                                1.14,
+                                2.1,
+                                0xb39a80,
+                                heading,
+                            );
+                            put(
+                                tx,
+                                ground(tx, tz) + 1.16,
+                                tz,
+                                0.28,
+                                0.1,
+                                2.2,
+                                0x736951,
+                                heading,
+                            );
+                            facade(
+                                1.8,
+                                1.21,
+                                0.28,
+                                1.7,
+                                0.28,
+                                0x948676,
+                                wing * 1.08,
+                            );
+                        }
+                    }
+                }
+            }
             if (shop) {
                 if (level) {
                     facade(0.17, 1.65, 0.09, 2.5, 0.12, 0xc3b49c);
@@ -446,11 +514,58 @@ export function detail(world, info, index) {
                     [0xae4225, 0x186961, 0x295484][id % 3],
                 );
                 facade(0.59, 2.84, w + 0.36, 0.12, 1.25, 0xe2b45d);
+                if (level >= 2) {
+                    for (let k = 0; k < 8; k++)
+                        facade(
+                            1.19,
+                            2.72,
+                            (w + 0.36) / 8,
+                            0.22,
+                            0.09,
+                            k % 2
+                                ? 0xe1cb99
+                                : [0xa64230, 0x146d68, 0x3a536f][id % 3],
+                            ((k - 3.5) * (w + 0.36)) / 8,
+                        );
+                    for (const end of [-1, 1])
+                        facade(
+                            0.15,
+                            1.63,
+                            0.16,
+                            2.6,
+                            0.2,
+                            0x776f61,
+                            end * w * 0.49,
+                        );
+                    if (id % 3 === 0)
+                        for (let j = 0; j < 7; j++)
+                            facade(
+                                0.16,
+                                2.6 - j * 0.19,
+                                w - 0.17,
+                                0.16,
+                                0.13,
+                                0x596363,
+                            );
+                }
             }
             if (level && longest > 5 && id % 3 === 0)
                 for (let n = 3.62; n < h - 1 && n < 24; n += 3.2) {
                     facade(0.52, n, w, 0.19, 1.1, 0xd1c6b4);
                     facade(1, n + 0.61, w, 0.83, 0.105, 0x51636b);
+                    if (level > 1) {
+                        facade(1, n + 1.07, w + 0.08, 0.07, 0.17, 0x292c30);
+                        for (const side of [-1, 1])
+                            facade(
+                                0.52,
+                                n + 0.61,
+                                0.09,
+                                0.83,
+                                1,
+                                0x59636a,
+                                side * w * 0.5,
+                            );
+                    }
                 }
         }
     }
@@ -481,7 +596,7 @@ export function detail(world, info, index) {
             if (s.id === howrah) continue;
             put(x, y - 0.42, z, s.w + 2, 0.94, s.len + 0.08, 0x8b8882, angle);
 
-            if (Math.floor(s.offset / 8) % 3 === 0)
+            if (Math.floor(s.offset / 8) % 3 === 0 && clear(x, z, 0.86))
                 put(
                     x,
                     y - h / 2,
@@ -550,7 +665,7 @@ export function detail(world, info, index) {
             const side = -s.w / 2 - 1;
             const [ax, az] = point(s, 0, side),
                 [bx, bz] = point(s, 1, side);
-            if (i % 4 === 0 || s.last)
+            if ((i % 4 === 0 || s.last) && clear(ax, az, 0.21))
                 put(
                     ax,
                     ground(ax, az) + 4,
@@ -562,6 +677,25 @@ export function detail(world, info, index) {
                     angle,
                     pole,
                 );
+            if (level && i % 4 === 0 && clear(ax, az, 0.21)) {
+                beam(
+                    [ax, ground(ax, az) + 7.1, az],
+                    [ax - s.dz * 1.3, ground(ax, az) + 7.45, az + s.dx * 1.3],
+                    0.09,
+                );
+                put(
+                    ax - s.dz * 1.3,
+                    ground(ax, az) + 7.36,
+                    az + s.dx * 1.3,
+                    0.72,
+                    0.16,
+                    0.36,
+                    0xf8d8a5,
+                    angle,
+                    box,
+                    world.materials.lantern,
+                );
+            }
             for (let k of [0, 0.39])
                 beam(
                     [ax, ground(ax, az) + 7.64 + k, az],
@@ -664,7 +798,22 @@ export function detail(world, info, index) {
                 for (let k of [-1.93, 1.93])
                     put(x + k, y + 1.34, z - 0.52, 0.12, 2.68, 0.12, 0x555e62);
                 put(x, y + 0.53, z, 3.8, 0.19, 0.64, 0x91674a);
-                put(x, y + 1.68, z - 0.64, 3.8, 1.6, 0.11, 0x557886);
+                put(
+                    x,
+                    y + 1.68,
+                    z - 0.64,
+                    3.8,
+                    1.6,
+                    0.11,
+                    0x557886,
+                    0,
+                    box,
+                    matte,
+                    true,
+                );
+                put(x, y + 2.58, z + 0.72, 4.7, 0.28, 0.09, 0x286694);
+                for (const k of [-1.5, 1.5])
+                    put(x + k, y + 0.25, z, 0.15, 0.5, 0.45, 0x504d49);
             }
             if (t.amenity === 'bench') {
                 put(x, y + 0.63, z, 1.8, 0.16, 0.55, 0x724431);

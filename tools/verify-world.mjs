@@ -61,7 +61,13 @@ for (const tile of tiles.values()) {
     assert.ok(fs.existsSync('public/map/chunks/chunk_' + tile.id + '.json'));
     count++;
     bytes += tile.bytes;
-    const batch = buildRoads(tile, network, dem, { asphalt, paving, marking });
+    const batch = buildRoads(
+        tile,
+        network,
+        dem,
+        { asphalt, paving, marking },
+        json('v6/' + tile.id),
+    );
     for (let m of batch.children) {
         if (m.material === asphalt) {
             roadTiles++;
@@ -167,11 +173,17 @@ for (const [x, z] of [
             Math.abs(tile.z + 125 - p.z) > 145
         )
             continue;
-        const batch = buildRoads(tile, network, dem, {
-            asphalt,
-            paving,
-            marking,
-        });
+        const batch = buildRoads(
+            tile,
+            network,
+            dem,
+            {
+                asphalt,
+                paving,
+                marking,
+            },
+            json('v6/' + tile.id),
+        );
         batch.position.set(tile.x, 0, tile.z);
         batch.updateMatrixWorld();
         for (const shape of staticShapes(

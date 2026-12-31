@@ -1,4 +1,5 @@
 import * as T from 'three';
+import earcut from 'earcut';
 export const widths = {
     motorway: 16,
     trunk: 13,
@@ -241,7 +242,7 @@ export function roads(features, grid, size, tiles) {
     return { bins, nearest, axis: segments.find((s) => s.id === howrah) };
 }
 
-export function buildRoads(info, network, grid, materials) {
+export function buildRoads(info, network, grid, materials, footprint) {
     const group = new T.Group(),
         batches = new Map();
     group.name = 'Continuous street surfaces';
@@ -262,7 +263,33 @@ export function buildRoads(info, network, grid, materials) {
             }
         });
     }
+    // The offline union contains ground surfaces only. Preserve every vertically
+    // separated ramp and bridge as an independently interpolated ribbon.
+    if (footprint)
+        for (const [polys, material, lift] of [
+            [footprint.road, materials.asphalt, 0.22],
+            [footprint.walk, materials.paving, 0.34],
+        ]) {
+            for (const rings of polys) {
+                const xy = [],
+                    holes = [];
+                for (const ring of rings) {
+                    if (xy.length) holes.push(xy.length / 2);
+                    for (const [x, z] of ring) xy.push(x, z);
+                }
+                const indices = earcut(xy, holes);
+                for (let i = 0; i < indices.length; i += 3) {
+                    const tri = [];
+                    for (let k = i; k < i + 3; k++) {
+                        const j = indices[k] * 2;
+                        tri.push([xy[j], xy[j + 1], 0]);
+                    }
+                    paint({}, tri, material, lift);
+                }
+            }
+        }
     for (const s of network.bins.get(info.id) || []) {
+        const baked = footprint && !s.bridge && !s.h0 && !s.h1;
         const w = s.w / 2;
         function strip(left, right, material, y, t0 = 0, t1 = 1) {
             paint(
@@ -277,33 +304,34 @@ export function buildRoads(info, network, grid, materials) {
                 y,
             );
         }
-        strip(-w, w, materials.asphalt, 0.22);
+        if (!baked) strip(-w, w, materials.asphalt, 0.22);
         // Round joins belong to the original way nodes, not artificial tile cuts.
-        for (const t of [0, 1])
-            if (t ? s.capB : s.capA) {
-                const [x, z, h] = point(s, t);
-                const cap = t ? s.capB : s.capA;
-                if (cap !== true) {
-                    if (cap.length >= 3)
-                        paint(
-                            s,
-                            cap.map(([a, b]) => [x + a, z + b, h]),
-                            materials.asphalt,
-                            0.22,
-                        );
-                    continue;
+        if (!baked)
+            for (const t of [0, 1])
+                if (t ? s.capB : s.capA) {
+                    const [x, z, h] = point(s, t);
+                    const cap = t ? s.capB : s.capA;
+                    if (cap !== true) {
+                        if (cap.length >= 3)
+                            paint(
+                                s,
+                                cap.map(([a, b]) => [x + a, z + b, h]),
+                                materials.asphalt,
+                                0.22,
+                            );
+                        continue;
+                    }
+                    paint(
+                        s,
+                        Array.from({ length: 8 }, (_, i) => [
+                            x + w * Math.cos((i * Math.PI) / 4),
+                            z + w * Math.sin((i * Math.PI) / 4),
+                            h,
+                        ]),
+                        materials.asphalt,
+                        0.22,
+                    );
                 }
-                paint(
-                    s,
-                    Array.from({ length: 8 }, (_, i) => [
-                        x + w * Math.cos((i * Math.PI) / 4),
-                        z + w * Math.sin((i * Math.PI) / 4),
-                        h,
-                    ]),
-                    materials.asphalt,
-                    0.22,
-                );
-            }
         if (s.w < 5) continue;
         const start = clamp((s.trimA - s.offset) / s.len, 0, 1);
         const end = clamp(1 - (s.trimB - s.remaining) / s.len, 0, 1);
@@ -316,14 +344,15 @@ export function buildRoads(info, network, grid, materials) {
             (end - start) * s.len > 3;
         {
             for (const side of [-1, 1]) {
-                strip(
-                    side * w,
-                    side * (w + 1.35),
-                    materials.paving,
-                    0.34,
-                    start,
-                    end,
-                );
+                if (!baked)
+                    strip(
+                        side * w,
+                        side * (w + 1.35),
+                        materials.paving,
+                        0.34,
+                        start,
+                        end,
+                    );
                 strip(
                     side * (w - 0.26),
                     side * (w - 0.14),
@@ -333,7 +362,35 @@ export function buildRoads(info, network, grid, materials) {
                     end,
                 );
             }
-            if (s.w >= 11 && !zebra && !s.tags.oneway) {
+            const lanes = Math.min(
+                6,
+                parseInt(s.tags.lanes) ||
+                    (s.tags.junction === 'roundabout' ? 1 : 2),
+            );
+            const divided =
+                s.w >= 11 &&
+                !['yes', '1', '-1'].includes(s.tags.oneway) &&
+                s.tags.junction !== 'roundabout';
+            if (!zebra && lanes > 1 && s.w / lanes >= 2.4) {
+                for (let lane = 1; lane < lanes; lane++) {
+                    const offset = -w + (s.w * lane) / lanes;
+                    if (divided && Math.abs(offset) < 0.3) continue;
+                    for (let a = -(s.offset % 6); a < s.len; a += 6) {
+                        const from = Math.max(start, a / s.len),
+                            to = Math.min(end, (a + 2.7) / s.len);
+                        if (to > from)
+                            strip(
+                                offset - 0.065,
+                                offset + 0.065,
+                                materials.marking,
+                                0.247,
+                                from,
+                                to,
+                            );
+                    }
+                }
+            }
+            if (divided && !zebra) {
                 for (const side of [-1, 1])
                     strip(
                         side * 0.11,
@@ -343,18 +400,7 @@ export function buildRoads(info, network, grid, materials) {
                         start,
                         end,
                     );
-            } else if (!zebra)
-                for (let a = -(s.offset % 6); a < s.len; a += 6) {
-                    if (a + 2.7 > start * s.len && a < end * s.len)
-                        strip(
-                            -0.068,
-                            0.068,
-                            materials.marking,
-                            0.247,
-                            Math.max(a, start * s.len) / s.len,
-                            Math.min(end, (a + 2.7) / s.len),
-                        );
-                }
+            }
         }
         if (zebra) {
             for (let x = -w + 0.45; x < w - 0.5; x += 0.87)

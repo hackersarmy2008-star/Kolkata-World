@@ -103,15 +103,17 @@ export function materials(level = 1, base = '') {
     };
     m.asphalt.onBeforeCompile = (s) => {
         s.uniforms.wetness = wet;
+        s.uniforms.rainClock = clock;
         s.fragmentShader =
-            'uniform float wetness;\n' +
+            'uniform float wetness;uniform float rainClock;\n' +
             s.fragmentShader.replace(
                 '#include <roughnessmap_fragment>',
                 `
  #include <roughnessmap_fragment>
  vec2 p=vMapUv*2.;
  float pooling=smoothstep(.32,1.17,sin(p.x*2.7+sin(p.y))*cos(p.y*3.2)+.36*cos(p.x*4.+p.y));
- roughnessFactor=mix(roughnessFactor,.055,wetness*(.56+.44*pooling));
+ float ripple=.5+.5*sin(93.*length(fract(p*1.7)-.5)-rainClock*11.);
+ roughnessFactor=mix(roughnessFactor,.055+.032*ripple*pooling,wetness*(.56+.44*pooling));
  diffuseColor.rgb*=1.-wetness*(.33+pooling*.22);`,
             );
     };
@@ -159,6 +161,7 @@ export function materials(level = 1, base = '') {
                 const { file, texture, color } = queue.shift();
                 const n = [256, 512, 1024, color ? 2048 : 1024][tier];
                 const img = new Image();
+                img.crossOrigin = 'anonymous';
                 img.src =
                     base +
                     (n <= 512
@@ -196,7 +199,8 @@ export function atmosphere(
     base = '',
 ) {
     upgradeLighting(scene, renderer, sun);
-    let env,
+    let transition = 0,
+        env,
         variant,
         request = 0;
     const hdr = new HDRLoader();
@@ -223,6 +227,7 @@ export function atmosphere(
                 }
                 if (low) t.colorSpace = T.SRGBColorSpace;
                 t.mapping = T.EquirectangularReflectionMapping;
+                if (env) transition = 1;
                 scene.environment = scene.background = t;
                 env?.dispose();
                 env = t;
@@ -284,17 +289,17 @@ export function atmosphere(
             depthWrite: false,
             transparent: true,
             toneMapped: false,
-            uniforms: { haze: { value: scene.fog.color } },
+            uniforms: { haze: { value: scene.fog.color }, veil: { value: 0 } },
             vertexShader: `varying float altitude;
         void main(){
             altitude=position.y;
             vec4 clip=projectionMatrix*vec4(mat3(viewMatrix)*position,1.);
             gl_Position=clip.xyww;
         }`,
-            fragmentShader: `uniform vec3 haze;
+            fragmentShader: `uniform vec3 haze;uniform float veil;
         varying float altitude;
         void main(){
-            gl_FragColor=vec4(haze,1.-smoothstep(.018,.19,altitude));
+            gl_FragColor=vec4(haze,1.-smoothstep(.018,.19,altitude)*(1.-veil));
             #include <colorspace_fragment>
         }`,
         }),
@@ -318,6 +323,8 @@ export function atmosphere(
             day < 0.12 ? 0 : state.hour < 7.8 ? 1 : state.hour > 16.8 ? 3 : 2,
             state.level < 2,
         );
+        transition = Math.max(0, transition - dt * 0.72);
+        horizon.material.uniforms.veil.value = transition * 0.68 + storm * 0.19;
         assets.clock.value = t;
         assets.wet.value +=
             ((rain ? 1 : 0) - assets.wet.value) *

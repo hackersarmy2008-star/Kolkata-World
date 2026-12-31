@@ -26,4 +26,4 @@ for p in (root/'assets/textures').rglob('*.jpg'):
     with Image.open(p) as im:
         for n in [256,512]:
             im.convert('RGB').resize((n,n),Image.Resampling.LANCZOS).save(out/(str(n)+'-'+p.stem+'.webp'),quality=86)
-write('assets.json',{'source':'/optimized/manifest.json','units':'m','files':{str(p.relative_to(root)):p.stat().st_size for p in sorted(root.rglob('*')) if p.is_file() and p!=out/'assets.json'}})
+write('assets.json',{'source':'/optimized/manifest.json','units':'m','files':{str(p.relative_to(root)):p.stat().st_size for p in sorted(root.rglob('*')) if p.is_file() and p!=out/'assets.json' and 'v6' not in p.parts}})

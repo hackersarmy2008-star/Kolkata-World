@@ -77,3 +77,49 @@ export function* staticShapes(meshes) {
         }
     }
 }
+
+// Optional adapter. The host owns the Rapier module and world. Call after
+// map.init(), before streaming. No bodies, simulation steps or render loops.
+export function attachStaticMap(map, R, physics) {
+    const groups = new Map();
+    function remove({ id }) {
+        for (const collider of groups.get(id) || [])
+            physics.removeCollider(collider, false);
+        groups.delete(id);
+    }
+    function add({ id, meshes }) {
+        remove({ id });
+        const colliders = [];
+        groups.set(id, colliders);
+        try {
+            for (const s of staticShapes(meshes)) {
+                let desc;
+                if (s.kind === 'cuboid') {
+                    const [x, y, z, w] = s.rotation;
+                    desc = R.ColliderDesc.cuboid(...s.halfExtents)
+                        .setTranslation(...s.center)
+                        .setRotation({ x, y, z, w });
+                } else desc = R.ColliderDesc.trimesh(s.vertices, s.indices);
+                const collider = physics.createCollider(desc);
+                collider.userData = { tile: id, surface: s.surface };
+                colliders.push(collider);
+            }
+        } catch (error) {
+            remove({ id });
+            throw error;
+        }
+    }
+    if (map.loaded.size || map.pending.size)
+        throw Error('Attach before the first stream');
+    add({ id: 'global', meshes: map.getCollisionMeshes() });
+    map.addEventListener('chunkload', add);
+    map.addEventListener('chunkunload', remove);
+    return {
+        groups,
+        dispose() {
+            map.removeEventListener('chunkload', add);
+            map.removeEventListener('chunkunload', remove);
+            for (const id of groups.keys()) remove({ id });
+        },
+    };
+}

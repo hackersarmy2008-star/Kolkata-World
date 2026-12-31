@@ -10,21 +10,21 @@ function buildingFacade(material, variant) {
         shader.vertexShader = shader.vertexShader.replace(
             '#include <common>',
             `#include <common>
-            varying vec3 vCityPosition;
+            attribute float cityHeight; varying float vCityHeight; varying vec3 vCityPosition;
             varying vec3 vCityNormal;`,
         );
 
         shader.vertexShader = shader.vertexShader.replace(
             '#include <begin_vertex>',
             `#include <begin_vertex>
-            vCityPosition = (modelMatrix * vec4(position,1.0)).xyz;
+            vCityHeight=cityHeight; vCityPosition = (modelMatrix * vec4(position,1.0)).xyz;
             vCityNormal = normalize(mat3(modelMatrix)*normal);`,
         );
 
         shader.fragmentShader = shader.fragmentShader.replace(
             '#include <common>',
             `#include <common>
-            varying vec3 vCityPosition;
+            varying float vCityHeight; varying vec3 vCityPosition;
             varying vec3 vCityNormal;
 
             float cityHash(vec2 p){
@@ -105,6 +105,8 @@ function buildingFacade(material, variant) {
 
                 diffuseColor.rgb *=
                     1.0-floorBand*0.22;
+                diffuseColor.rgb*=.64+.36*smoothstep(.0,.145,vCityHeight);
+                diffuseColor.rgb=mix(diffuseColor.rgb,vec3(.18,.14,.105),.22*(1.-smoothstep(.0,.085,vCityHeight)));
 
             }else if(n.y>0.5){
 
