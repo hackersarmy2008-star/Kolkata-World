@@ -64,6 +64,9 @@ function buildingFacade(material, variant) {
                     step(cell.y,0.73);
 
                 float variation = cityHash(floor(grid));
+                float patina = cityHash(floor(vec2(horizontal*.12,p.y*.05)));
+                diffuseColor.rgb *= mix(vec3(.78,.74,.68),vec3(1.08,1.02,.97),patina);
+                diffuseColor.rgb *= .88+.12*smoothstep(.0,.17,cell.y);
 
                 vec3 glass = mix(
                     vec3(0.025,0.045,0.065),
@@ -112,7 +115,7 @@ function buildingFacade(material, variant) {
         );
     };
 
-    material.customProgramCacheKey = () => 'city-facade-v2-' + variant;
+    material.customProgramCacheKey = () => 'city-facade-v5';
 
     material.needsUpdate = true;
 }

@@ -12,9 +12,22 @@ const up = new T.Vector3(0, 1, 0);
 function kit(x0 = 0, z0 = 0, steel = iron) {
     const batches = new Map(),
         obj = new T.Object3D();
-    function put(x, y, z, w, h, d, color, angle = 0, shape = box, m = matte) {
-        let key = shape.id + '_' + m.id;
-        if (!batches.has(key)) batches.set(key, { shape, m, list: [] });
+    function put(
+        x,
+        y,
+        z,
+        w,
+        h,
+        d,
+        color,
+        angle = 0,
+        shape = box,
+        m = matte,
+        collider = false,
+    ) {
+        let key = shape.id + '_' + m.id + '_' + collider;
+        if (!batches.has(key))
+            batches.set(key, { shape, m, collider, list: [] });
         obj.position.set(x - x0, y, z - z0);
         obj.scale.set(w, h, d);
         if (typeof angle === 'number') obj.rotation.set(0, angle, 0);
@@ -41,12 +54,13 @@ function kit(x0 = 0, z0 = 0, steel = iron) {
     }
     function finish() {
         let g = new T.Group();
-        for (const { shape, m, list } of batches.values()) {
+        for (const { shape, m, list, collider } of batches.values()) {
             let mesh = new T.InstancedMesh(shape, m, list.length);
             list.forEach(([matrix, color], i) => {
                 mesh.setMatrixAt(i, matrix);
                 mesh.setColorAt(i, new T.Color(color));
             });
+            mesh.userData.collider = collider;
             mesh.castShadow = mesh.receiveShadow = true;
             g.add(mesh);
         }
@@ -80,6 +94,32 @@ export function buildLandmarks(world) {
             42 * Math.pow(Math.abs((i - 14) / 14), 2);
         const grey = 0x636f76;
         for (let side of [-half, half]) {
+            const angle = Math.atan2(s.dx, s.dz);
+            put(
+                ...deck(0.5, 0.8, side),
+                0.18,
+                1.35,
+                s.len,
+                0x737d81,
+                angle,
+                box,
+                iron,
+                true,
+            );
+            for (const t of [0, 1]) {
+                put(
+                    ...deck(t, -15, side),
+                    7,
+                    15,
+                    10,
+                    0x766f65,
+                    angle,
+                    box,
+                    matte,
+                    true,
+                );
+                put(...deck(t, -7, side), 8.5, 1.25, 11, 0x989184, angle);
+            }
             for (let i = 0; i <= 28; i++) {
                 let t = i / 28,
                     h = upper(i);
@@ -159,7 +199,9 @@ export function buildLandmarks(world) {
     for (let f of [...world.features.objects, ...world.features.railway]) {
         if (
             f.type !== 'Point' ||
-            !/(Babu Ghat|Prinsep Ghat|Babughat ferry)/i.test(f.properties.name)
+            !/(Babu Ghat|Prinsep Ghat|Babughat ferry|College Ghat|Nimtala Ghat)/i.test(
+                f.properties.name,
+            )
         )
             continue;
         const [x, z] = f.coordinates;
@@ -185,6 +227,26 @@ export function buildLandmarks(world) {
         if (!p || best < 0.01) continue;
         const angle = Math.atan2(x - p[0], z - p[1]),
             base = world.heightAt(...p);
+        for (const side of [-18, 18]) {
+            const x = p[0] + Math.cos(angle) * side,
+                z = p[1] - Math.sin(angle) * side;
+            const end = [
+                x + Math.sin(angle) * 13,
+                base + 5,
+                z + Math.cos(angle) * 13,
+            ];
+            beam([x, base + 1, z], end, 0.12);
+            for (let k = 0; k < 14; k += 2)
+                put(
+                    x + Math.sin(angle) * k,
+                    base + 0.5 + k * 0.3,
+                    z + Math.cos(angle) * k,
+                    0.12,
+                    1.2,
+                    0.12,
+                    0x655d52,
+                );
+        }
         for (let j = 0; j < 21; j++)
             put(
                 p[0] + Math.sin(angle) * j * 0.67,
@@ -195,6 +257,9 @@ export function buildLandmarks(world) {
                 0.72,
                 0xbc9871,
                 angle,
+                box,
+                matte,
+                true,
             );
     }
     return finish();
@@ -208,7 +273,67 @@ export function detail(world, info, index) {
         z >= info.z &&
         x < info.x + world.size &&
         z < info.z + world.size;
-    const { buildings, railway, objects, vegetation, landuse } = world.features;
+    const { railway, objects, vegetation, landuse } = world.features;
+    const buildings = index.footprints,
+        level = world.state.level;
+    // Bound point-in-polygon tests to the tile's intersecting footprints.
+    const exclusion = [];
+    for (const f of [
+        ...Object.values(buildings),
+        ...(index.water || []).map((i) => world.features.water[i]),
+    ]) {
+        const rings =
+            f.type === 'Polygon'
+                ? [f.coordinates]
+                : f.type === 'MultiPolygon'
+                  ? f.coordinates
+                  : [];
+        for (const [ring] of rings) {
+            let x0 = Infinity,
+                x1 = -Infinity,
+                z0 = Infinity,
+                z1 = -Infinity;
+            for (const [x, z] of ring) {
+                x0 = Math.min(x0, x);
+                x1 = Math.max(x1, x);
+                z0 = Math.min(z0, z);
+                z1 = Math.max(z1, z);
+            }
+            exclusion.push({ x0, x1, z0, z1, ring });
+        }
+    }
+    function clear(x, z, r = 0.35) {
+        if (
+            world
+                .getNearbyRoads(x, z, 16 + r)
+                .some((s) => s.distance < s.width / 2 + r && s.lift < 3)
+        )
+            return false;
+        for (const b of exclusion) {
+            if (x < b.x0 - r || x > b.x1 + r || z < b.z0 - r || z > b.z1 + r)
+                continue;
+            let odd = false;
+            for (let j = 1; j < b.ring.length; j++) {
+                let [a, c] = b.ring[j - 1],
+                    [u, v] = b.ring[j];
+                if (c > z !== v > z && x < a + ((u - a) * (z - c)) / (v - c))
+                    odd = !odd;
+                const t = T.MathUtils.clamp(
+                    ((x - a) * (u - a) + (z - c) * (v - c)) /
+                        ((u - a) ** 2 + (v - c) ** 2 || 1),
+                    0,
+                    1,
+                );
+                if (
+                    (x - a - t * (u - a)) ** 2 + (z - c - t * (v - c)) ** 2 <
+                    r * r
+                )
+                    return false;
+            }
+            if (odd) return false;
+        }
+        return true;
+    }
     for (let id of index.buildings || []) {
         let f = buildings[id],
             tags = f.properties.tags || f.properties;
@@ -225,7 +350,7 @@ export function detail(world, info, index) {
                 x += a / ring.length;
                 z += b / ring.length;
             }
-            if (!inside(x, z)) continue;
+            if (!inside(x, z) || (!level && id % 4)) continue;
             const h = T.MathUtils.clamp(
                 parseFloat(tags.height) ||
                     parseFloat(tags['building:levels']) * 3.2 ||
@@ -254,7 +379,7 @@ export function detail(world, info, index) {
                     0.175,
                     0.56,
                     len,
-                    0xb2a18d,
+                    [0xb2a18d, 0xd1c4ac, 0x8d8075, 0xb6997a][id % 4],
                     heading,
                 );
                 if (len > longest) {
@@ -291,7 +416,27 @@ export function detail(world, info, index) {
                 0.14,
                 shop ? 0x243b47 : 0x503a31,
             );
+            if (level >= 2 && h > 6 && longest > 4) {
+                facade(0.26, 4.6, 1.12, 0.65, 0.5, 0xc5c1ae);
+                for (let i = 0; i < 4; i++)
+                    facade(0.52, 4.41 + i * 0.12, 0.88, 0.044, 0.04, 0x515653);
+                if (level === 3 && h > 9)
+                    facade(0.55, 7.4, w, 0.12, 1.15, 0x9c8371);
+            }
             if (shop) {
+                if (level) {
+                    facade(0.17, 1.65, 0.09, 2.5, 0.12, 0xc3b49c);
+                    facade(0.24, 0.66, w, 0.22, 0.42, 0x756658);
+                    for (let i = 0; i < 5; i++)
+                        facade(
+                            0.24,
+                            3.02 + 0.07 * i,
+                            w * 0.54,
+                            0.025,
+                            0.17,
+                            0xf1dfa1,
+                        );
+                }
                 facade(
                     0.14,
                     3.16,
@@ -302,7 +447,7 @@ export function detail(world, info, index) {
                 );
                 facade(0.59, 2.84, w + 0.36, 0.12, 1.25, 0xe2b45d);
             }
-            if (longest > 5 && id % 3 === 0)
+            if (level && longest > 5 && id % 3 === 0)
                 for (let n = 3.62; n < h - 1 && n < 24; n += 3.2) {
                     facade(0.52, n, w, 0.19, 1.1, 0xd1c6b4);
                     facade(1, n + 0.61, w, 0.83, 0.105, 0x51636b);
@@ -310,16 +455,18 @@ export function detail(world, info, index) {
         }
     }
     function tree(x, z, seed) {
+        if (rand(seed + 8) > [0.28, 0.62, 0.85, 1][level] || !clear(x, z, 1.1))
+            return;
         let y = ground(x, z),
             h = 4 + rand(seed) * 5;
         put(x, y + h * 0.31, z, 0.31, h * 0.65, 0.31, 0x584639, 0, pole);
-        for (let j = 0; j < 3; j++)
+        for (let j = 0; j < (level ? 3 : 1); j++)
             put(
                 x + Math.cos(j * 2) * 1.12,
                 y + h * 0.69 + j * 0.57,
                 z + Math.sin(j * 2),
                 h * 0.63,
-                h * 0.64,
+                h * (seed % 3 === 1 ? 0.88 : 0.64),
                 h * 0.63,
                 [0x405c30, 0x58713b, 0x6d8548][j],
                 j,
@@ -332,8 +479,22 @@ export function detail(world, info, index) {
             y = ground(x, z) + h;
         if (s.bridge) {
             if (s.id === howrah) continue;
+            put(x, y - 0.42, z, s.w + 2, 0.94, s.len + 0.08, 0x8b8882, angle);
+
             if (Math.floor(s.offset / 8) % 3 === 0)
-                put(x, y - h / 2, z, 1.58, h, 1.58, 0x918e89, 0, pole);
+                put(
+                    x,
+                    y - h / 2,
+                    z,
+                    1.58,
+                    h,
+                    1.58,
+                    0x918e89,
+                    0,
+                    pole,
+                    matte,
+                    true,
+                );
             for (let side of [-1, 1]) {
                 const [xp, zp] = point(s, 0.5, side * (s.w / 2 + 0.65));
                 put(
@@ -345,6 +506,9 @@ export function detail(world, info, index) {
                     s.len + 0.06,
                     0xd8cbb2,
                     angle,
+                    box,
+                    matte,
+                    true,
                 );
             }
             continue;
@@ -352,7 +516,9 @@ export function detail(world, info, index) {
         if (s.w < 5 || s.len < 3) continue;
         const [px, pz] = point(s, 0.5, s.w / 2 + 1.08);
         const py = ground(px, pz);
-        if (world.lamps && s.w >= 7 && rand(x + z * 31) > 0.95)
+        if (h > 0.5 || (!level && rand(x + z) > 0.32) || !clear(px, pz, 0.6))
+            continue;
+        if (level && world.lamps && s.w >= 7 && rand(x + z * 31) > 0.95)
             lamps.push([px - info.x, py, pz - info.z]);
         if (s.junction || s.endJunction) {
             put(px, py + 1.81, pz, 0.085, 3.6, 0.085, 0x505458);
@@ -420,12 +586,45 @@ export function detail(world, info, index) {
                     dz = line[j][1] - z,
                     len = Math.hypot(dx, dz),
                     a = Math.atan2(dx, dz);
-                const n = Math.ceil(len / 1.12);
+                const raised = t.bridge && t.bridge !== 'no';
+                const n = Math.ceil(len / [5, 2.2, 1.12, 0.82][level]);
                 for (let k = 0; k < n; k++) {
                     const X = x + (dx * (k + 0.5)) / n,
                         Z = z + (dz * (k + 0.5)) / n;
                     if (!inside(X, Z)) continue;
-                    let y = ground(X, Z);
+                    let y = ground(X, Z) + (raised ? 5 : 0);
+                    put(
+                        X,
+                        y + (raised ? -0.2 : 0.14),
+                        Z,
+                        3.18,
+                        raised ? 0.84 : 0.17,
+                        len / n + 0.05,
+                        0x686159,
+                        a,
+                        box,
+                        matte,
+                        !!raised,
+                    );
+                    if (
+                        raised &&
+                        k % Math.max(1, Math.round((24 * n) / len)) === 0 &&
+                        clear(X, Z, 1)
+                    )
+                        put(
+                            X,
+                            y - 2.7,
+                            Z,
+                            1.5,
+                            5,
+                            1.5,
+                            0x998f84,
+                            a,
+                            pole,
+                            matte,
+                            true,
+                        );
+                    if (!level) continue;
                     put(X, y + 0.29, Z, 2.55, 0.12, 0.25, 0x624a39, a);
                     for (let side of [-0.838, 0.838])
                         put(
@@ -452,7 +651,11 @@ export function detail(world, info, index) {
             const [x, z] = f.coordinates,
                 t = f.properties,
                 y = ground(x, z);
-            if (!inside(x, z)) continue;
+            if (
+                !inside(x, z) ||
+                !clear(x, z, t.highway === 'bus_stop' ? 2.5 : 0.4)
+            )
+                continue;
             if (t.natural === 'tree') tree(x, z, id);
             if (t.natural === 'shrub')
                 put(x, y + 0.6, z, 1.7, 1.3, 1.7, 0x4c7036, 0, bush);
@@ -483,6 +686,11 @@ export function detail(world, info, index) {
                     0.32,
                     0.45,
                     t.highway === 'traffic_signals' ? 0xdd4535 : 0xf6dda9,
+                    0,
+                    box,
+                    t.highway === 'street_lamp'
+                        ? world.materials.lantern
+                        : matte,
                 );
             }
         }
@@ -497,7 +705,7 @@ export function detail(world, info, index) {
         )
             continue;
         let poly = f.coordinates[0].map(([x, z]) => new T.Vector2(x, z));
-        for (let i = 0; i < 80; i++) {
+        for (let i = 0; i < [15, 48, 80, 130][level]; i++) {
             let x = info.x + rand(id + i) * world.size,
                 z = info.z + rand(id + i + 749) * world.size;
             let odd = false;
@@ -510,18 +718,33 @@ export function detail(world, info, index) {
                 )
                     odd = !odd;
             }
-            if (odd)
-                put(
-                    x,
-                    ground(x, z) + 0.22,
-                    z,
-                    0.93,
-                    0.62,
-                    0.89,
-                    0x73884d,
-                    0,
-                    bush,
-                );
+            if (odd && clear(x, z, 0.6)) {
+                if (i % 6 === 0) tree(x, z, id + i);
+                if (i % 7 === 0)
+                    put(
+                        x,
+                        ground(x, z) + 0.1,
+                        z,
+                        1.2,
+                        0.45,
+                        0.95,
+                        0x81776a,
+                        i,
+                        bush,
+                    );
+                else
+                    put(
+                        x,
+                        ground(x, z) + 0.22,
+                        z,
+                        0.93,
+                        0.62,
+                        0.89,
+                        0x73884d,
+                        0,
+                        bush,
+                    );
+            }
         }
     }
     const group = finish();

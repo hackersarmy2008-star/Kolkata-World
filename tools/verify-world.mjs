@@ -124,3 +124,13 @@ for (let [id, parts] of network.bins)
 console.log({ seams, bad, valid });
 assert.ok(seams > 4000);
 assert.equal(bad, 0);
+
+const files = json('v5/assets').files;
+for (const [file, size] of Object.entries(files))
+    assert.equal(fs.statSync('public/' + file).size, size, file);
+for (const { id } of tiles.values()) {
+    const tile = json('v5/chunk_' + id);
+    for (const i of tile.buildings || [])
+        assert.ok(tile.footprints[i]?.coordinates);
+}
+console.log('Asset sizes verified', Object.keys(files).length);

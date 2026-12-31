@@ -23,6 +23,36 @@ export function point(s, t, side = 0) {
         mix(s.h0, s.h1, t),
     ];
 }
+function junction(node) {
+    // Convex envelope of incident carriageway edges at a shared graph node.
+    // An unconnected overpass has no shared point and keeps its own deck.
+    const points = [];
+    for (const s of node.ways) {
+        const w = s.w * 0.5;
+        for (const sign of [-1, 1])
+            points.push([-s.dz * w * sign, s.dx * w * sign]);
+    }
+    points.sort((a, b) => a[0] - b[0] || a[1] - b[1]);
+    function chain(list) {
+        const out = [];
+        for (const p of list) {
+            while (out.length >= 2) {
+                const a = out.at(-2),
+                    b = out.at(-1);
+                if (
+                    (b[0] - a[0]) * (p[1] - a[1]) -
+                        (b[1] - a[1]) * (p[0] - a[0]) >
+                    1e-7
+                )
+                    break;
+                out.pop();
+            }
+            out.push(p);
+        }
+        return out.slice(0, -1);
+    }
+    return chain(points).concat(chain(points.reverse()));
+}
 export function roads(features, grid, size, tiles) {
     const bins = new Map(),
         nodes = new Map(),
@@ -78,6 +108,25 @@ export function roads(features, grid, size, tiles) {
                 segments.push(s);
             }
     }
+    // Carry approach heights through short ways instead of resetting at every node.
+    const queue = [];
+    for (const n of nodes.values()) {
+        n.owner = n.ways.reduce((a, b) => (a.w >= b.w ? a : b));
+        if (n.height) queue.push(n);
+    }
+    for (let i = 0; i < queue.length; i++) {
+        const n = queue[i];
+        for (const s of n.ways) {
+            if (s.bridge) continue;
+            const a = nodes.get(key(s.a)),
+                other = a === n ? nodes.get(key(s.b)) : a;
+            const lift = n.height - s.len * 0.085;
+            if (lift > other.height && !other.ways.some((w) => w.bridge)) {
+                other.height = lift;
+                queue.push(other);
+            }
+        }
+    }
     for (const s of segments) {
         const { a, b, len } = s,
             na = nodes.get(key(a)),
@@ -90,8 +139,8 @@ export function roads(features, grid, size, tiles) {
                   ? mix(na.height, nb.height, t)
                   : Math.max(
                         0,
-                        na.height - len * t * 0.14,
-                        nb.height - len * (1 - t) * 0.14,
+                        na.height - len * t * 0.085,
+                        nb.height - len * (1 - t) * 0.085,
                     );
         const n = Math.ceil(len / 8);
         for (let j = 0; j < n; j++) {
@@ -110,6 +159,17 @@ export function roads(features, grid, size, tiles) {
                 len: len / n,
                 h0: lift(j / n),
                 h1: lift((j + 1) / n),
+                capA:
+                    j === 0 &&
+                    na.owner === s &&
+                    (na.ways.length === 1 ? true : junction(na)),
+                capB:
+                    j === n - 1 &&
+                    nb.owner === s &&
+                    (nb.ways.length === 1 ? true : junction(nb)),
+                trimA: na.ways.length >= 3 ? na.owner.w * 0.5 + 1 : 0,
+                trimB: nb.ways.length >= 3 ? nb.owner.w * 0.5 + 1 : 0,
+                remaining: (len * (n - j - 1)) / n,
                 first: j === 0,
                 last: j === n - 1,
                 offset: (len * j) / n,
@@ -118,14 +178,31 @@ export function roads(features, grid, size, tiles) {
             });
         }
     }
-    function nearest(x, z, range = 40) {
+    // Query small cells around the player rather than scanning nine 250 m tiles.
+    const cells = new Map(),
+        cellSize = 32;
+    for (const parts of bins.values())
+        for (const s of parts) {
+            const id =
+                Math.floor((s.a[0] + s.b[0]) / (2 * cellSize)) +
+                '_' +
+                Math.floor((s.a[1] + s.b[1]) / (2 * cellSize));
+            if (!cells.has(id)) cells.set(id, []);
+            cells.get(id).push(s);
+        }
+    function nearest(x, z, range = 40, collect) {
+        if (!Number.isFinite(range) || range < 0 || range > 12000)
+            throw new RangeError('Invalid query radius');
         let best = null;
-        const r = Math.ceil((range + 5) / size);
+        const r = Math.ceil((range + 5) / cellSize);
         for (let i = -r; i <= r; i++)
             for (let j = -r; j <= r; j++) {
                 const id =
-                    Math.floor(x / size) + i + '_' + (Math.floor(z / size) + j);
-                for (let s of bins.get(id) || []) {
+                    Math.floor(x / cellSize) +
+                    i +
+                    '_' +
+                    (Math.floor(z / cellSize) + j);
+                for (let s of cells.get(id) || []) {
                     const t = clamp(
                         ((x - s.a[0]) * s.dx + (z - s.a[1]) * s.dz) / s.len,
                         0,
@@ -135,8 +212,8 @@ export function roads(features, grid, size, tiles) {
                         distance = Math.hypot(x - px, z - pz);
                     if (
                         distance <= range &&
-                        (!best || distance < best.distance)
-                    )
+                        (collect || !best || distance < best.distance)
+                    ) {
                         best = {
                             x: px,
                             y:
@@ -150,7 +227,13 @@ export function roads(features, grid, size, tiles) {
                             id: s.id,
                             name: s.tags.name,
                             bridge: s.bridge,
+                            layer: Number(s.tags.layer) || 0,
+                            surface: s.tags.surface || 'asphalt',
+                            highway: s.tags.highway,
+                            lift: h,
                         };
+                        if (collect) collect.push(best);
+                    }
                 }
             }
         return best;
@@ -197,13 +280,24 @@ export function buildRoads(info, network, grid, materials) {
         strip(-w, w, materials.asphalt, 0.22);
         // Round joins belong to the original way nodes, not artificial tile cuts.
         for (const t of [0, 1])
-            if (t ? s.last : s.first) {
+            if (t ? s.capB : s.capA) {
                 const [x, z, h] = point(s, t);
+                const cap = t ? s.capB : s.capA;
+                if (cap !== true) {
+                    if (cap.length >= 3)
+                        paint(
+                            s,
+                            cap.map(([a, b]) => [x + a, z + b, h]),
+                            materials.asphalt,
+                            0.22,
+                        );
+                    continue;
+                }
                 paint(
                     s,
-                    Array.from({ length: 12 }, (_, i) => [
-                        x + w * Math.cos((i * Math.PI) / 6),
-                        z + w * Math.sin((i * Math.PI) / 6),
+                    Array.from({ length: 8 }, (_, i) => [
+                        x + w * Math.cos((i * Math.PI) / 4),
+                        z + w * Math.sin((i * Math.PI) / 4),
                         h,
                     ]),
                     materials.asphalt,
@@ -211,36 +305,66 @@ export function buildRoads(info, network, grid, materials) {
                 );
             }
         if (s.w < 5) continue;
-        if (!s.junction && !s.endJunction) {
+        const start = clamp((s.trimA - s.offset) / s.len, 0, 1);
+        const end = clamp(1 - (s.trimB - s.remaining) / s.len, 0, 1);
+        if (start >= end) continue;
+        const zebra =
+            s.w >= 7 &&
+            !s.bridge &&
+            s.tags.junction !== 'roundabout' &&
+            ((s.trimA && start > 0) || (s.trimB && end < 1)) &&
+            (end - start) * s.len > 3;
+        {
             for (const side of [-1, 1]) {
-                strip(side * w, side * (w + 1.35), materials.paving, 0.34);
+                strip(
+                    side * w,
+                    side * (w + 1.35),
+                    materials.paving,
+                    0.34,
+                    start,
+                    end,
+                );
                 strip(
                     side * (w - 0.26),
                     side * (w - 0.14),
                     materials.marking,
                     0.245,
+                    start,
+                    end,
                 );
             }
-            for (let a = -(s.offset % 6); a < s.len; a += 6) {
-                if (a + 2.7 > 0)
+            if (s.w >= 11 && !zebra && !s.tags.oneway) {
+                for (const side of [-1, 1])
                     strip(
-                        -0.068,
-                        0.068,
+                        side * 0.11,
+                        side * 0.2,
                         materials.marking,
                         0.247,
-                        Math.max(a, 0) / s.len,
-                        Math.min(1, (a + 2.7) / s.len),
+                        start,
+                        end,
                     );
-            }
-        } else if (s.len >= 5 && s.w >= 7 && !s.bridge) {
+            } else if (!zebra)
+                for (let a = -(s.offset % 6); a < s.len; a += 6) {
+                    if (a + 2.7 > start * s.len && a < end * s.len)
+                        strip(
+                            -0.068,
+                            0.068,
+                            materials.marking,
+                            0.247,
+                            Math.max(a, start * s.len) / s.len,
+                            Math.min(end, (a + 2.7) / s.len),
+                        );
+                }
+        }
+        if (zebra) {
             for (let x = -w + 0.45; x < w - 0.5; x += 0.87)
                 strip(
                     x,
                     x + 0.44,
                     materials.marking,
                     0.25,
-                    s.junction ? 0.55 : 0.07,
-                    s.junction ? 0.92 : 0.44,
+                    start > 0 ? start : end - 2.6 / s.len,
+                    start > 0 ? start + 2.6 / s.len : end,
                 );
         }
     }

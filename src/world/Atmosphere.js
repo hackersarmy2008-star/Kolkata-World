@@ -2,7 +2,7 @@ import * as T from 'three';
 import { HDRLoader } from 'three/addons/loaders/HDRLoader.js';
 import { Reflector } from 'three/addons/objects/Reflector.js';
 import { upgradeMaterials, upgradeLighting } from './Realism.js';
-export function materials() {
+export function materials(level = 1, base = '') {
     const std = (options) =>
         new T.MeshStandardMaterial({
             side: T.DoubleSide,
@@ -24,11 +24,11 @@ export function materials() {
         marking: std({ color: 0xe9dfbd }),
         railway: std({ color: 0x524e47 }),
     };
-    const queue = [];
+    const maps = [];
+    let generation = 0;
     function map(file, color = false, repeat = 1) {
         const c = document.createElement('canvas');
-        c.width = c.height =
-            color && !matchMedia('(pointer:coarse)').matches ? 1024 : 512;
+        c.width = c.height = 1;
         const ctx = c.getContext('2d');
         ctx.fillStyle = color
             ? '#b8b0a5'
@@ -41,13 +41,7 @@ export function materials() {
         texture.wrapT = texture.wrapS = T.RepeatWrapping;
         texture.repeat.set(repeat, repeat);
         texture.anisotropy = 4;
-        queue.push(async () => {
-            let img = new Image();
-            img.src = '/assets/textures/' + file;
-            await img.decode();
-            ctx.drawImage(img, 0, 0, c.width, c.height);
-            texture.needsUpdate = true;
-        });
+        maps.push({ file, texture, color });
         return texture;
     }
     m.water = std({
@@ -121,12 +115,86 @@ export function materials() {
  diffuseColor.rgb*=1.-wetness*(.33+pooling*.22);`,
             );
     };
-    async function load() {
-        while (queue.length) await queue.shift()();
+    const slots = [];
+    for (const mat of Object.values(m))
+        for (const key of [
+            'normalMap',
+            'roughnessMap',
+            'aoMap',
+            'displacementMap',
+        ])
+            if (mat[key]) slots.push({ mat, key, tex: mat[key] });
+    let current = -1;
+    const assets = {
+        m,
+        clock,
+        wet,
+        setTier,
+        dispose() {
+            generation++;
+            maps.forEach(({ texture }) => texture.dispose());
+            Object.values(m).forEach((mat) => mat.dispose());
+        },
+    };
+    function setTier(tier) {
+        if (current === tier) return;
+        current = tier;
+        const ticket = ++generation;
+        const skipped = new Set();
+        for (const { mat, key, tex } of slots) {
+            const skip =
+                (!tier && mat !== m.water) ||
+                (tier < 2 && key === 'displacementMap');
+            if (skip) {
+                skipped.add(tex);
+                tex.dispose();
+                tex.image.width = tex.image.height = 1;
+            }
+            mat[key] = skip ? null : tex;
+            mat.needsUpdate = true;
+        }
+        const queue = maps.filter((a) => !skipped.has(a.texture));
+        async function worker() {
+            while (queue.length && ticket === generation) {
+                const { file, texture, color } = queue.shift();
+                const n = [256, 512, 1024, color ? 2048 : 1024][tier];
+                const img = new Image();
+                img.src =
+                    base +
+                    (n <= 512
+                        ? '/v5/' +
+                          n +
+                          '-' +
+                          file.split('/').pop().replace('.jpg', '.webp')
+                        : '/assets/textures/' + file);
+                await img.decode();
+                if (ticket !== generation) return;
+                texture.dispose();
+                const c = texture.image;
+                c.width = c.height = Math.min(n, img.width);
+                c.getContext('2d').drawImage(img, 0, 0, c.width, c.height);
+                texture.anisotropy = tier + 1;
+                texture.needsUpdate = true;
+            }
+        }
+        assets.textures = Promise.all([worker(), worker()]);
+        assets.textures.catch((e) => {
+            assets.error = e;
+            console.error(e);
+        });
     }
-    return { m, clock, wet, textures: Promise.all([load(), load()]) };
+    setTier(level);
+    return assets;
 }
-export function atmosphere(scene, renderer, camera, sun, ambient, assets) {
+export function atmosphere(
+    scene,
+    renderer,
+    camera,
+    sun,
+    ambient,
+    assets,
+    base = '',
+) {
     upgradeLighting(scene, renderer, sun);
     let env,
         variant,
@@ -138,17 +206,22 @@ export function atmosphere(scene, renderer, camera, sun, ambient, assets) {
         'cloudy/kloofendal_48d_partly_cloudy_puresky',
         'sunset/lilienstein',
     ];
-    function sky(i) {
-        if (i === variant) return;
-        variant = i;
+    function sky(i, low) {
+        const key = i + (low ? 10 : 0);
+        if (key === variant) return;
+        variant = key;
         let ticket = ++request;
-        hdr.load(
-            '/assets/hdri/' + skies[i] + '_2k.hdr',
+        (low ? new T.TextureLoader() : hdr).load(
+            base +
+                (low
+                    ? '/v5/sky' + i + '.jpg'
+                    : '/assets/hdri/' + skies[i] + '_2k.hdr'),
             (t) => {
                 if (ticket !== request) {
                     t.dispose();
                     return;
                 }
+                if (low) t.colorSpace = T.SRGBColorSpace;
                 t.mapping = T.EquirectangularReflectionMapping;
                 scene.environment = scene.background = t;
                 env?.dispose();
@@ -203,35 +276,70 @@ export function atmosphere(scene, renderer, camera, sun, ambient, assets) {
             )
             .replace('color ), 1.0', 'color ), fade*.47');
     scene.add(mirror);
-    return function tick(state, target, t, dt) {
+    // Fill the background below the haze line without drawing over opaque terrain.
+    const horizon = new T.Mesh(
+        new T.SphereGeometry(1, 32, 16),
+        new T.ShaderMaterial({
+            side: T.BackSide,
+            depthWrite: false,
+            transparent: true,
+            toneMapped: false,
+            uniforms: { haze: { value: scene.fog.color } },
+            vertexShader: `varying float altitude;
+        void main(){
+            altitude=position.y;
+            vec4 clip=projectionMatrix*vec4(mat3(viewMatrix)*position,1.);
+            gl_Position=clip.xyww;
+        }`,
+            fragmentShader: `uniform vec3 haze;
+        varying float altitude;
+        void main(){
+            gl_FragColor=vec4(haze,1.-smoothstep(.018,.19,altitude));
+            #include <colorspace_fragment>
+        }`,
+        }),
+    );
+    horizon.frustumCulled = false;
+    horizon.renderOrder = -1;
+    scene.add(horizon);
+    let storm = 0;
+    function tick(state, target, t, dt) {
         const angle = ((state.hour - 6) * Math.PI) / 12;
         const day = T.MathUtils.clamp(Math.sin(angle) * 2.5 + 0.2, 0, 1),
             rain = state.rain;
+        storm += ((rain ? 1 : 0) - storm) * (1 - Math.exp(-dt * 1.2));
         for (const key of ['brick', 'plaster', 'concrete'])
             assets.m[key].userData.darkness.value = 1 - day;
         assets.m.lantern.emissiveIntensity = (1 - day) * 4;
         assets.m.lattice.emissive
             .set(0x5589c2)
             .multiplyScalar((1 - day) * 0.64);
-        sky(day < 0.12 ? 0 : state.hour < 7.8 ? 1 : state.hour > 16.8 ? 3 : 2);
+        sky(
+            day < 0.12 ? 0 : state.hour < 7.8 ? 1 : state.hour > 16.8 ? 3 : 2,
+            state.level < 2,
+        );
         assets.clock.value = t;
         assets.wet.value +=
             ((rain ? 1 : 0) - assets.wet.value) *
             (1 - Math.exp(-dt * (rain ? 0.44 : 0.09)));
         assets.m.water.normalMap.offset.set(0.018 * t, 0.011 * t);
-        scene.backgroundIntensity = (0.25 + day * 0.71) * (rain ? 0.53 : 1);
-        scene.environmentIntensity = (0.21 + day * 0.58) * (rain ? 0.69 : 1);
-        scene.fog.color.set(
-            day < 0.28
-                ? 0x182339
-                : rain
-                  ? 0x8398a4
-                  : state.hour > 16.8
-                    ? 0xedb887
-                    : 0xc2d0d5,
+        scene.backgroundIntensity = (0.25 + day * 0.71) * (1 - 0.47 * storm);
+        scene.environmentIntensity = (0.21 + day * 0.58) * (1 - 0.31 * storm);
+        scene.fog.color.lerp(
+            new T.Color(
+                day < 0.28
+                    ? 0x182339
+                    : rain
+                      ? 0x8398a4
+                      : state.hour > 16.8
+                        ? 0xedb887
+                        : 0xc2d0d5,
+            ),
+            1 - Math.exp(-dt * 3),
         );
         scene.fog.density =
-            (rain ? 1.63 : 1) * [0.00225, 0.00172, 0.00122, 0.001][state.level];
+            (1 + 0.63 * storm) *
+            [0.00225, 0.00172, 0.00122, 0.001][state.level];
         sun.target.position.copy(target);
         sun.position
             .copy(target)
@@ -242,13 +350,16 @@ export function atmosphere(scene, renderer, camera, sun, ambient, assets) {
                     -96,
                 ),
             );
-        sun.intensity = (rain ? 0.52 : 2.7) * day;
+        sun.intensity = (2.7 - 2.18 * storm) * day;
         sun.color.set(Math.sin(angle) < 0.52 ? 0xffbf84 : 0xffefd9);
         ambient.intensity = 0.39 + day * 0.84;
         mirror.visible =
-            state.level === 3 && target.distanceTo(mirror.position) < 445;
-        drops.visible = rain;
-        if (rain) {
+            state.level >= 2 &&
+            target.distanceTo(mirror.position) <
+                (state.level === 3 ? 445 : 225);
+        drops.material.opacity = 0.46 * storm;
+        drops.visible = storm > 0.01;
+        if (drops.visible) {
             drops.position.copy(camera.position);
             const n = [800, 1600, 2700, 4500][state.level];
             g.setDrawRange(0, 2 * n);
@@ -261,5 +372,21 @@ export function atmosphere(scene, renderer, camera, sun, ambient, assets) {
             }
             a.needsUpdate = true;
         }
+    }
+    tick.dispose = () => {
+        request++;
+        env?.dispose();
+        horizon.removeFromParent();
+        horizon.geometry.dispose();
+        horizon.material.dispose();
+        mirror.removeFromParent();
+        mirror.geometry.dispose();
+        mirror.dispose();
+        drops.removeFromParent();
+        g.dispose();
+        drops.material.dispose();
+        sun.shadow.dispose();
+        sun.target.removeFromParent();
     };
+    return tick;
 }

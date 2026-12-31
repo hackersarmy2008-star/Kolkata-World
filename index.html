@@ -6,7 +6,7 @@
             name="viewport"
             content="width=device-width,initial-scale=1,viewport-fit=cover"
         />
-        <title>Kolkata World • V4</title>
+        <title>Kolkata World • V5</title>
         <link rel="icon" href="data:," />
     </head>
     <body>
@@ -21,10 +21,12 @@
                     KOLKATA <span>WORLD</span
                     ><small id="coords">HOOGHLY RIVER · INDIA</small>
                 </div>
-                <b>V4</b>
+                <b>V5</b>
             </div>
+            <button id="inspect" aria-label="Diagnostics">Stats</button>
             <output id="status" role="status">Preparing map…</output>
         </header>
+        <pre id="debug" hidden></pre>
         <nav aria-label="World controls">
             <label class="place"
                 >LOCATION<select id="place" aria-label="Location"></select
