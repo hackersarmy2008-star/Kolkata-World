@@ -1,0 +1,10364 @@
+{
+"type": "FeatureCollection",
+"features": [
+{
+  "type": "Feature",
+  "id": "way/325369042",
+  "properties": {
+    "alt_name": "Rabindra Setu",
+    "alt_name:bn": "রবীন্দ্র সেতু",
+    "alt_name:en": "Rabindra Setu",
+    "area": "yes",
+    "bridge": "cantilever",
+    "bridge:structure": "suspension",
+    "layer": "1",
+    "man_made": "bridge",
+    "name": "Howrah Bridge",
+    "name:bn": "হাওড়া সেতু",
+    "name:en": "Howrah Bridge",
+    "tourism": "attraction",
+    "wikidata": "Q739641",
+    "wikimedia_commons": "Category:Howrah Bridge",
+    "wikipedia": "en:Howrah Bridge",
+    "id": "way/325369042"
+  },
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          88.3436479,
+          22.5857463
+        ],
+        [
+          88.3498908,
+          22.5842227
+        ],
+        [
+          88.349952,
+          22.5844365
+        ],
+        [
+          88.3445359,
+          22.5857835
+        ],
+        [
+          88.3437091,
+          22.5859601
+        ],
+        [
+          88.3436479,
+          22.5857463
+        ]
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1005831088",
+  "properties": {
+    "bridge:structure": "truss",
+    "layer": "1",
+    "man_made": "bridge",
+    "name": "Bangal Babu Bridge",
+    "name:bn": "বাঙালিবাবু ব্রিজ",
+    "wikidata": "Q110602708",
+    "wikimedia_commons": "Category:Chandmari Bridge",
+    "id": "way/1005831088"
+  },
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          88.335308,
+          22.5867605
+        ],
+        [
+          88.335355,
+          22.5867401
+        ],
+        [
+          88.335402,
+          22.5867197
+        ],
+        [
+          88.3358847,
+          22.5876667
+        ],
+        [
+          88.3358376,
+          22.5876871
+        ],
+        [
+          88.3357906,
+          22.5877075
+        ],
+        [
+          88.335308,
+          22.5867605
+        ]
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/22828588",
+  "properties": {
+    "bicycle": "yes",
+    "bridge": "yes",
+    "foot": "no",
+    "highway": "trunk",
+    "lanes": "3",
+    "layer": "1",
+    "maxspeed": "60",
+    "maxspeed:motorcycle": "40",
+    "name": "Vidyasagar Flyover",
+    "name:bn": "বিদ্যাসাগর সেতু",
+    "name:etymology:wikidata": "Q964111",
+    "name:zh": "维德亚萨格尔大桥",
+    "oneway": "yes",
+    "ref": "NH12",
+    "surface": "asphalt",
+    "id": "way/22828588"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3318162,
+        22.5538942
+      ],
+      [
+        88.3307236,
+        22.5548301
+      ],
+      [
+        88.3299744,
+        22.5554027
+      ],
+      [
+        88.3278599,
+        22.5570951
+      ],
+      [
+        88.3263243,
+        22.5582718
+      ],
+      [
+        88.3251929,
+        22.5591289
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/36166905",
+  "properties": {
+    "bicycle": "yes",
+    "bridge": "yes",
+    "highway": "trunk",
+    "layer": "1",
+    "maxspeed": "40",
+    "name": "Vidyasagar Flyover",
+    "name:bn": "বিদ্যাসাগর সেতু",
+    "name:etymology:wikidata": "Q964111",
+    "oneway": "yes",
+    "ref": "NH12",
+    "ref:old": "NH117",
+    "id": "way/36166905"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.331698,
+        22.5422422
+      ],
+      [
+        88.3313503,
+        22.5424266
+      ],
+      [
+        88.3310375,
+        22.5425922
+      ],
+      [
+        88.3307193,
+        22.5427895
+      ],
+      [
+        88.3303918,
+        22.5430519
+      ],
+      [
+        88.3300652,
+        22.5434052
+      ],
+      [
+        88.3298522,
+        22.5437871
+      ],
+      [
+        88.3297712,
+        22.5439947
+      ],
+      [
+        88.3296878,
+        22.5443994
+      ],
+      [
+        88.3296548,
+        22.5446993
+      ],
+      [
+        88.3296516,
+        22.5449533
+      ],
+      [
+        88.329661,
+        22.5451792
+      ],
+      [
+        88.3298817,
+        22.5464353
+      ],
+      [
+        88.3299973,
+        22.5473676
+      ],
+      [
+        88.3300681,
+        22.5476487
+      ],
+      [
+        88.3301832,
+        22.5479472
+      ],
+      [
+        88.3303256,
+        22.5481833
+      ],
+      [
+        88.3305662,
+        22.5485902
+      ],
+      [
+        88.3308067,
+        22.548997
+      ],
+      [
+        88.3310517,
+        22.5493511
+      ],
+      [
+        88.3315099,
+        22.5500868
+      ],
+      [
+        88.3319469,
+        22.5508633
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/36920279",
+  "properties": {
+    "bicycle": "yes",
+    "bridge": "yes",
+    "highway": "motorway_link",
+    "layer": "1",
+    "maxspeed": "40",
+    "name": "Vidyasagar Flyover Ramp",
+    "name:etymology:wikidata": "Q1145433",
+    "oneway": "yes",
+    "id": "way/36920279"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3310016,
+        22.5487981
+      ],
+      [
+        88.3309027,
+        22.5483428
+      ],
+      [
+        88.33086,
+        22.5479775
+      ],
+      [
+        88.3309188,
+        22.5475095
+      ],
+      [
+        88.3311002,
+        22.5470948
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/44607146",
+  "properties": {
+    "bridge": "yes",
+    "highway": "secondary",
+    "layer": "1",
+    "name": "Bamungachi Bridge",
+    "name:bn": "বামুনগাছি ব্রিজ",
+    "source": "Yahoo hires",
+    "id": "way/44607146"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3345625,
+        22.6037828
+      ],
+      [
+        88.33469,
+        22.6038188
+      ],
+      [
+        88.3347977,
+        22.6038205
+      ],
+      [
+        88.3349271,
+        22.6038026
+      ],
+      [
+        88.3354887,
+        22.6036463
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/51765564",
+  "properties": {
+    "bridge": "yes",
+    "highway": "primary",
+    "lane_markings": "no",
+    "layer": "1",
+    "maxspeed": "40",
+    "name": "J.B.S. Haldane Avenue",
+    "name:etymology:wikidata": "Q156333",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "id": "way/51765564"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3719866,
+        22.5394511
+      ],
+      [
+        88.3725964,
+        22.5392661
+      ],
+      [
+        88.3728742,
+        22.5392078
+      ],
+      [
+        88.3732336,
+        22.5391716
+      ],
+      [
+        88.3742487,
+        22.5390806
+      ],
+      [
+        88.3749768,
+        22.539027
+      ],
+      [
+        88.3751076,
+        22.5390222
+      ],
+      [
+        88.3752141,
+        22.5390341
+      ],
+      [
+        88.3757474,
+        22.5391497
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/51765571",
+  "properties": {
+    "bridge": "yes",
+    "gauge": "1676",
+    "layer": "1",
+    "name": "Kolkata Circular Railway",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "source": "Yahoo hires",
+    "usage": "main",
+    "id": "way/51765571"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3749601,
+        22.5500271
+      ],
+      [
+        88.3747277,
+        22.549855
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/51765714",
+  "properties": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "50",
+    "gauge": "1676",
+    "layer": "1",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "usage": "main",
+    "voltage": "25000",
+    "id": "way/51765714"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3773068,
+        22.5704914
+      ],
+      [
+        88.3777353,
+        22.5706945
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/51765721",
+  "properties": {
+    "bridge": "yes",
+    "gauge": "1676",
+    "layer": "1",
+    "railway": "rail",
+    "service": "yard",
+    "source": "Yahoo hires",
+    "id": "way/51765721"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3777471,
+        22.5694829
+      ],
+      [
+        88.3783045,
+        22.5697905
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/51765738",
+  "properties": {
+    "bridge": "yes",
+    "gauge": "1676",
+    "layer": "1",
+    "railway": "rail",
+    "service": "yard",
+    "source": "Yahoo hires",
+    "id": "way/51765738"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3777274,
+        22.5695271
+      ],
+      [
+        88.3782742,
+        22.5698278
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/52087237",
+  "properties": {
+    "bridge": "yes",
+    "highway": "primary",
+    "lanes": "6",
+    "layer": "1",
+    "maxspeed": "40",
+    "name": "Bankim Setu",
+    "name:bn": "বঙ্কিম সেতু",
+    "name:en": "Bankim Setu",
+    "name:etymology:wikidata": "Q377881",
+    "oneway": "yes",
+    "id": "way/52087237"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.334227,
+        22.5818517
+      ],
+      [
+        88.3351287,
+        22.5818372
+      ],
+      [
+        88.335858,
+        22.5818597
+      ],
+      [
+        88.3361553,
+        22.5819211
+      ],
+      [
+        88.3363917,
+        22.5820252
+      ],
+      [
+        88.3366849,
+        22.5822278
+      ],
+      [
+        88.3368713,
+        22.5824155
+      ],
+      [
+        88.3369549,
+        22.5825789
+      ],
+      [
+        88.3373433,
+        22.5831845
+      ],
+      [
+        88.3376326,
+        22.5837165
+      ],
+      [
+        88.3377303,
+        22.583879
+      ],
+      [
+        88.3378643,
+        22.5841095
+      ],
+      [
+        88.3379651,
+        22.5842871
+      ],
+      [
+        88.3380833,
+        22.5844524
+      ],
+      [
+        88.3382672,
+        22.584684
+      ],
+      [
+        88.3386622,
+        22.5852135
+      ],
+      [
+        88.338735,
+        22.5853114
+      ],
+      [
+        88.339052,
+        22.5857378
+      ],
+      [
+        88.3391846,
+        22.5858402
+      ],
+      [
+        88.3393477,
+        22.5859152
+      ],
+      [
+        88.3397633,
+        22.586068
+      ],
+      [
+        88.3400308,
+        22.5861779
+      ],
+      [
+        88.3401606,
+        22.5862662
+      ],
+      [
+        88.3402193,
+        22.5863397
+      ],
+      [
+        88.3402815,
+        22.5865124
+      ],
+      [
+        88.3403551,
+        22.5868475
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/52097406",
+  "properties": {
+    "bicycle": "yes",
+    "bridge": "yes",
+    "highway": "trunk",
+    "lanes": "3",
+    "layer": "1",
+    "maxspeed": "60",
+    "maxspeed:motorcycle": "40",
+    "name": "Vidyasagar Flyover",
+    "name:bn": "বিদ্যাসাগর সেতু",
+    "name:etymology:wikidata": "Q964111",
+    "name:zh": "维德亚萨格尔大桥",
+    "oneway": "yes",
+    "ref": "NH12",
+    "ref:old": "NH117",
+    "surface": "asphalt",
+    "id": "way/52097406"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3253126,
+        22.5592091
+      ],
+      [
+        88.3264805,
+        22.5583427
+      ],
+      [
+        88.3280896,
+        22.5570855
+      ],
+      [
+        88.3297357,
+        22.5557677
+      ],
+      [
+        88.3308765,
+        22.5548519
+      ],
+      [
+        88.3314094,
+        22.5544065
+      ],
+      [
+        88.3318794,
+        22.5540084
+      ],
+      [
+        88.3321143,
+        22.5536927
+      ],
+      [
+        88.3324031,
+        22.5532044
+      ],
+      [
+        88.332532,
+        22.5528375
+      ],
+      [
+        88.3325863,
+        22.5523353
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/52152259",
+  "properties": {
+    "bridge": "yes",
+    "highway": "secondary",
+    "layer": "1",
+    "maxspeed": "40",
+    "name": "Brabourne Road Flyover",
+    "oneway": "yes",
+    "id": "way/52152259"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3494769,
+        22.5829369
+      ],
+      [
+        88.3494581,
+        22.5822077
+      ],
+      [
+        88.3493927,
+        22.5819517
+      ],
+      [
+        88.3492843,
+        22.5817226
+      ],
+      [
+        88.3492204,
+        22.5815895
+      ],
+      [
+        88.3491776,
+        22.5814499
+      ],
+      [
+        88.3492009,
+        22.5813413
+      ],
+      [
+        88.3492639,
+        22.5812613
+      ],
+      [
+        88.3493681,
+        22.5811915
+      ],
+      [
+        88.3499595,
+        22.5809317
+      ],
+      [
+        88.3506668,
+        22.5806011
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/52153175",
+  "properties": {
+    "alt_name": "Bangal Babu Bridge",
+    "alt_name:bn": "বাঙালিবাবু ব্রিজ",
+    "bridge": "yes",
+    "highway": "primary",
+    "layer": "1",
+    "maxspeed": "40",
+    "name": "Grand Trunk Road",
+    "name:bn": "গ্র্যান্ড ট্রাঙ্ক রোড",
+    "ref": "SH6",
+    "id": "way/52153175"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.335355,
+        22.5867401
+      ],
+      [
+        88.3358376,
+        22.5876871
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/52153230",
+  "properties": {
+    "bridge": "yes",
+    "highway": "primary_link",
+    "layer": "1",
+    "maxspeed": "40",
+    "oneway": "yes",
+    "id": "way/52153230"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3415355,
+        22.5850194
+      ],
+      [
+        88.3391962,
+        22.5856921
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/52153293",
+  "properties": {
+    "bridge": "yes",
+    "highway": "primary",
+    "layer": "1",
+    "maxspeed": "40",
+    "name": "Rishi Bankim Chandra Road",
+    "name:bn": "ঋষি বঙ্কিম চন্দ্র রোড",
+    "name:etymology:wikidata": "Q377881",
+    "oneway": "yes",
+    "id": "way/52153293"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3373733,
+        22.583011
+      ],
+      [
+        88.3374005,
+        22.5828526
+      ],
+      [
+        88.3374523,
+        22.5827055
+      ],
+      [
+        88.337523,
+        22.5826122
+      ],
+      [
+        88.3375584,
+        22.5825722
+      ],
+      [
+        88.3376195,
+        22.5825033
+      ],
+      [
+        88.3377912,
+        22.5822655
+      ],
+      [
+        88.3378012,
+        22.5821055
+      ],
+      [
+        88.3377741,
+        22.5819815
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/52153387",
+  "properties": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "50",
+    "gauge": "1676",
+    "layer": "1",
+    "name": "Howrah - Chennai Main Line",
+    "name:ur": "ہاوڑہ - چنئی مین لائن",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "usage": "main",
+    "voltage": "25000",
+    "id": "way/52153387"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3093857,
+        22.5981769
+      ],
+      [
+        88.3091633,
+        22.5981687
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/52155080",
+  "properties": {
+    "bridge": "yes",
+    "bridge:structure": "beam",
+    "highway": "footway",
+    "layer": "1",
+    "id": "way/52155080"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3321467,
+        22.5937905
+      ],
+      [
+        88.3322066,
+        22.5936316
+      ],
+      [
+        88.333673,
+        22.5937772
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/92642039",
+  "properties": {
+    "bicycle": "yes",
+    "bridge": "yes",
+    "highway": "trunk",
+    "layer": "1",
+    "maxspeed": "40",
+    "name": "Vidyasagar Flyover",
+    "name:bn": "বিদ্যাসাগর সেতু",
+    "name:etymology:wikidata": "Q964111",
+    "oneway": "yes",
+    "ref": "NH12",
+    "ref:old": "NH117",
+    "id": "way/92642039"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3325863,
+        22.5523353
+      ],
+      [
+        88.33258,
+        22.5521209
+      ],
+      [
+        88.3325507,
+        22.551916
+      ],
+      [
+        88.3324698,
+        22.5516062
+      ],
+      [
+        88.3323396,
+        22.5512949
+      ],
+      [
+        88.3315017,
+        22.5497438
+      ],
+      [
+        88.3312471,
+        22.5493045
+      ],
+      [
+        88.3311035,
+        22.5490097
+      ],
+      [
+        88.3310016,
+        22.5487981
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/92642062",
+  "properties": {
+    "bridge": "yes",
+    "layer": "1",
+    "name": "Kolkata Circular Railway",
+    "railway": "rail",
+    "usage": "main",
+    "id": "way/92642062"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3168777,
+        22.5230314
+      ],
+      [
+        88.3167628,
+        22.5231871
+      ],
+      [
+        88.31663,
+        22.5234796
+      ],
+      [
+        88.3165863,
+        22.5236455
+      ],
+      [
+        88.3165368,
+        22.5238997
+      ],
+      [
+        88.3165368,
+        22.5241958
+      ],
+      [
+        88.3165501,
+        22.5243447
+      ],
+      [
+        88.3165861,
+        22.5245129
+      ],
+      [
+        88.3167075,
+        22.5259855
+      ],
+      [
+        88.3168305,
+        22.5273347
+      ],
+      [
+        88.3167833,
+        22.5277534
+      ],
+      [
+        88.3157635,
+        22.5321489
+      ],
+      [
+        88.3157069,
+        22.5325239
+      ],
+      [
+        88.3157163,
+        22.533335
+      ],
+      [
+        88.3157171,
+        22.5342762
+      ],
+      [
+        88.3157297,
+        22.5350374
+      ],
+      [
+        88.3157709,
+        22.5360694
+      ],
+      [
+        88.3158155,
+        22.5372143
+      ],
+      [
+        88.3158197,
+        22.5374904
+      ],
+      [
+        88.3158211,
+        22.5376181
+      ],
+      [
+        88.3158371,
+        22.5377605
+      ],
+      [
+        88.3158614,
+        22.5378629
+      ],
+      [
+        88.3158964,
+        22.5379615
+      ],
+      [
+        88.3159496,
+        22.5381069
+      ],
+      [
+        88.3160243,
+        22.5382664
+      ],
+      [
+        88.3162801,
+        22.5387032
+      ],
+      [
+        88.3166575,
+        22.5393392
+      ],
+      [
+        88.3169983,
+        22.5399355
+      ],
+      [
+        88.3172676,
+        22.5404132
+      ],
+      [
+        88.3180862,
+        22.541865
+      ],
+      [
+        88.3181573,
+        22.5420168
+      ],
+      [
+        88.3182114,
+        22.5421672
+      ],
+      [
+        88.3182714,
+        22.5424147
+      ],
+      [
+        88.3182878,
+        22.5425347
+      ],
+      [
+        88.3182923,
+        22.5428227
+      ],
+      [
+        88.3182845,
+        22.5430927
+      ],
+      [
+        88.3182862,
+        22.5434208
+      ],
+      [
+        88.3183027,
+        22.5435886
+      ],
+      [
+        88.3183307,
+        22.5437517
+      ],
+      [
+        88.3183722,
+        22.5438894
+      ],
+      [
+        88.3184352,
+        22.5440681
+      ],
+      [
+        88.318516,
+        22.5442585
+      ],
+      [
+        88.3185894,
+        22.5444162
+      ],
+      [
+        88.3186571,
+        22.5445382
+      ],
+      [
+        88.3187217,
+        22.5446325
+      ],
+      [
+        88.3188049,
+        22.5447421
+      ],
+      [
+        88.3189113,
+        22.5448619
+      ],
+      [
+        88.3190218,
+        22.5449578
+      ],
+      [
+        88.3192347,
+        22.5451147
+      ],
+      [
+        88.3194311,
+        22.5452288
+      ],
+      [
+        88.3197631,
+        22.5453616
+      ],
+      [
+        88.3207338,
+        22.54563
+      ],
+      [
+        88.3211517,
+        22.5458259
+      ],
+      [
+        88.321486,
+        22.5460931
+      ],
+      [
+        88.3218395,
+        22.5465562
+      ],
+      [
+        88.3220131,
+        22.5468827
+      ],
+      [
+        88.322214,
+        22.5473405
+      ],
+      [
+        88.3223043,
+        22.5474682
+      ],
+      [
+        88.3224307,
+        22.5476333
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/103045825",
+  "properties": {
+    "bridge": "yes",
+    "railway": "rail",
+    "usage": "main",
+    "id": "way/103045825"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3303358,
+        22.5971148
+      ],
+      [
+        88.3305502,
+        22.5963122
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/105833303",
+  "properties": {
+    "alt_name": "Parikshit Roy Lane Flyover",
+    "bridge": "yes",
+    "highway": "secondary",
+    "layer": "1",
+    "name": "Sealdah Beliaghata Flyover",
+    "oneway": "yes",
+    "source": "Yahoo hires",
+    "id": "way/105833303"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3731549,
+        22.5633221
+      ],
+      [
+        88.3732288,
+        22.5633112
+      ],
+      [
+        88.3732795,
+        22.5633014
+      ],
+      [
+        88.3733938,
+        22.5633006
+      ],
+      [
+        88.3737505,
+        22.5633296
+      ],
+      [
+        88.3739167,
+        22.5633486
+      ],
+      [
+        88.3741264,
+        22.563367
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/105833316",
+  "properties": {
+    "alt_name": "Acharya Jagadish Chandra Bose Road",
+    "bridge": "viaduct",
+    "bridge:name": "Sealdah Flyover",
+    "highway": "primary",
+    "layer": "1",
+    "maxspeed": "40",
+    "name": "Vidyapati Flyover",
+    "name:etymology:wikidata": "Q314267",
+    "oneway": "yes",
+    "ref": "SH1",
+    "source": "Yahoo hires",
+    "id": "way/105833316"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3701484,
+        22.5685761
+      ],
+      [
+        88.3695029,
+        22.5672592
+      ],
+      [
+        88.3694882,
+        22.5672264
+      ],
+      [
+        88.369081,
+        22.5663208
+      ],
+      [
+        88.3688709,
+        22.5658624
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/105874642",
+  "properties": {
+    "bridge": "yes",
+    "highway": "tertiary",
+    "layer": "1",
+    "surface": "asphalt",
+    "id": "way/105874642"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3756755,
+        22.5595928
+      ],
+      [
+        88.3753639,
+        22.5595385
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/112044477",
+  "properties": {
+    "bridge": "yes",
+    "highway": "motorway_link",
+    "layer": "1",
+    "maxspeed": "40",
+    "name": "Vidyasagar Flyover Ramp",
+    "name:etymology:wikidata": "Q1145433",
+    "oneway": "yes",
+    "id": "way/112044477"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3311002,
+        22.5470948
+      ],
+      [
+        88.3312895,
+        22.5468184
+      ],
+      [
+        88.3313387,
+        22.5467465
+      ],
+      [
+        88.3314943,
+        22.5465781
+      ],
+      [
+        88.3317062,
+        22.5463849
+      ],
+      [
+        88.3318484,
+        22.5462412
+      ],
+      [
+        88.3319342,
+        22.5460975
+      ],
+      [
+        88.3320308,
+        22.5458894
+      ],
+      [
+        88.3320522,
+        22.5457606
+      ],
+      [
+        88.3320549,
+        22.5456714
+      ],
+      [
+        88.3320468,
+        22.5455352
+      ],
+      [
+        88.3320254,
+        22.5454138
+      ],
+      [
+        88.3319369,
+        22.5452132
+      ],
+      [
+        88.3318591,
+        22.5450893
+      ],
+      [
+        88.3317277,
+        22.5449407
+      ],
+      [
+        88.3315828,
+        22.5448267
+      ],
+      [
+        88.3314997,
+        22.5447821
+      ],
+      [
+        88.3311109,
+        22.5445606
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/112044495",
+  "properties": {
+    "bridge": "yes",
+    "highway": "secondary",
+    "layer": "1",
+    "maxspeed": "40",
+    "name": "Vidyasagar Flyover Ramp",
+    "oneway": "yes",
+    "id": "way/112044495"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3311109,
+        22.5445606
+      ],
+      [
+        88.3306772,
+        22.5442712
+      ],
+      [
+        88.3303963,
+        22.5440723
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/112044507",
+  "properties": {
+    "bridge": "yes",
+    "highway": "residential",
+    "layer": "1",
+    "id": "way/112044507"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3247488,
+        22.5494093
+      ],
+      [
+        88.3253426,
+        22.5496538
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/112044522",
+  "properties": {
+    "bicycle": "yes",
+    "bridge": "yes",
+    "highway": "motorway_link",
+    "layer": "1",
+    "maxspeed": "40",
+    "name": "Vidyasagar Flyover Ramp",
+    "name:etymology:wikidata": "Q1145433",
+    "oneway": "yes",
+    "id": "way/112044522"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.329661,
+        22.5451792
+      ],
+      [
+        88.3296468,
+        22.5454826
+      ],
+      [
+        88.3296785,
+        22.5459725
+      ],
+      [
+        88.3296598,
+        22.5465234
+      ],
+      [
+        88.3296262,
+        22.5469169
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/112389441",
+  "properties": {
+    "bridge": "yes",
+    "highway": "motorway_link",
+    "layer": "1",
+    "maxspeed": "40",
+    "name": "Vidyasagar Flyover Ramp",
+    "name:etymology:wikidata": "Q1145433",
+    "oneway": "yes",
+    "id": "way/112389441"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3307459,
+        22.5446209
+      ],
+      [
+        88.3309658,
+        22.5447861
+      ],
+      [
+        88.3311002,
+        22.5449066
+      ],
+      [
+        88.3312003,
+        22.5450268
+      ],
+      [
+        88.3312698,
+        22.5451641
+      ],
+      [
+        88.331295,
+        22.5453303
+      ],
+      [
+        88.331242,
+        22.5454982
+      ],
+      [
+        88.3311391,
+        22.5456526
+      ],
+      [
+        88.330968,
+        22.5457328
+      ],
+      [
+        88.3307824,
+        22.545742
+      ],
+      [
+        88.3306252,
+        22.5457053
+      ],
+      [
+        88.3304935,
+        22.5456261
+      ],
+      [
+        88.3303592,
+        22.5454408
+      ],
+      [
+        88.3301389,
+        22.5450518
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/112389448",
+  "properties": {
+    "bicycle": "yes",
+    "bridge": "yes",
+    "highway": "motorway_link",
+    "layer": "1",
+    "maxspeed": "40",
+    "name": "Vidyasagar Flyover Ramp",
+    "name:etymology:wikidata": "Q1145433",
+    "oneway": "yes",
+    "id": "way/112389448"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3307896,
+        22.5463957
+      ],
+      [
+        88.3307134,
+        22.5464855
+      ],
+      [
+        88.3305948,
+        22.5466253
+      ],
+      [
+        88.3304656,
+        22.5468305
+      ],
+      [
+        88.3303754,
+        22.5470951
+      ],
+      [
+        88.330338,
+        22.5473585
+      ],
+      [
+        88.3303428,
+        22.5476019
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/113114054",
+  "properties": {
+    "bridge": "yes",
+    "highway": "tertiary",
+    "layer": "1",
+    "maxweight:signed": "no",
+    "id": "way/113114054"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3753098,
+        22.5555578
+      ],
+      [
+        88.3755091,
+        22.555533
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/113119612",
+  "properties": {
+    "bridge": "yes",
+    "highway": "tertiary",
+    "layer": "1",
+    "maxweight:signed": "no",
+    "name": "Christopher Rd",
+    "surface": "compacted",
+    "id": "way/113119612"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3751499,
+        22.5513195
+      ],
+      [
+        88.3748924,
+        22.5513244
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/113119631",
+  "properties": {
+    "bridge": "yes",
+    "gauge": "1676",
+    "layer": "1",
+    "name": "Kolkata Circular Railway",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "source": "Yahoo hires",
+    "usage": "main",
+    "id": "way/113119631"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3775998,
+        22.5518952
+      ],
+      [
+        88.377289,
+        22.5516736
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/113198892",
+  "properties": {
+    "bridge": "yes",
+    "gauge": "1676",
+    "layer": "1",
+    "name": "Kolkata Circular Railway",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "source": "Yahoo hires",
+    "usage": "main",
+    "id": "way/113198892"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3736494,
+        22.5489284
+      ],
+      [
+        88.3735844,
+        22.5488356
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/113279128",
+  "properties": {
+    "bridge": "yes",
+    "gauge": "1676",
+    "layer": "1",
+    "name": "Kolkata Circular Railway",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "source": "Yahoo hires",
+    "usage": "main",
+    "id": "way/113279128"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3729667,
+        22.5460072
+      ],
+      [
+        88.3729925,
+        22.5458922
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/113382310",
+  "properties": {
+    "bridge": "yes",
+    "highway": "secondary",
+    "layer": "1",
+    "id": "way/113382310"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3773745,
+        22.5756024
+      ],
+      [
+        88.3778441,
+        22.575478
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/113611888",
+  "properties": {
+    "bridge": "yes",
+    "gauge": "1676",
+    "layer": "1",
+    "railway": "rail",
+    "service": "siding",
+    "id": "way/113611888"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3774278,
+        22.5702625
+      ],
+      [
+        88.3778474,
+        22.5704727
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/116002560",
+  "properties": {
+    "bridge": "yes",
+    "highway": "primary",
+    "layer": "1",
+    "oneway": "yes",
+    "id": "way/116002560"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3184136,
+        22.566182
+      ],
+      [
+        88.3176783,
+        22.5667039
+      ],
+      [
+        88.3166104,
+        22.5674487
+      ],
+      [
+        88.3163984,
+        22.5675926
+      ],
+      [
+        88.3162177,
+        22.5676992
+      ],
+      [
+        88.3160465,
+        22.5677702
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/123689382",
+  "properties": {
+    "bridge": "yes",
+    "highway": "residential",
+    "layer": "1",
+    "name": "Garden Reach Road",
+    "id": "way/123689382"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3167965,
+        22.545157
+      ],
+      [
+        88.3172398,
+        22.5450519
+      ],
+      [
+        88.3177503,
+        22.5449338
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/142486545",
+  "properties": {
+    "bridge": "yes",
+    "highway": "secondary",
+    "layer": "1",
+    "maxspeed": "40",
+    "oneway": "yes",
+    "id": "way/142486545"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3283477,
+        22.5427656
+      ],
+      [
+        88.3281679,
+        22.5426566
+      ],
+      [
+        88.3274223,
+        22.5421908
+      ],
+      [
+        88.3271165,
+        22.5419976
+      ],
+      [
+        88.326682,
+        22.5417301
+      ],
+      [
+        88.3264728,
+        22.5416037
+      ],
+      [
+        88.3260408,
+        22.5413089
+      ],
+      [
+        88.3259675,
+        22.5412552
+      ],
+      [
+        88.3258049,
+        22.5411479
+      ],
+      [
+        88.3256353,
+        22.5410304
+      ],
+      [
+        88.3254513,
+        22.5408978
+      ],
+      [
+        88.3252328,
+        22.5407471
+      ],
+      [
+        88.3250563,
+        22.5406407
+      ],
+      [
+        88.3248357,
+        22.5405242
+      ],
+      [
+        88.3246006,
+        22.5403602
+      ],
+      [
+        88.3244237,
+        22.5402442
+      ],
+      [
+        88.3241097,
+        22.5399791
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/203446115",
+  "properties": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "50",
+    "gauge": "1676",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "usage": "main",
+    "voltage": "25000",
+    "id": "way/203446115"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3773575,
+        22.5703996
+      ],
+      [
+        88.3777759,
+        22.5705977
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/203446116",
+  "properties": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "50",
+    "gauge": "1676",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "usage": "main",
+    "voltage": "25000",
+    "id": "way/203446116"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3778027,
+        22.5705532
+      ],
+      [
+        88.3773736,
+        22.570355
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/203446117",
+  "properties": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "50",
+    "gauge": "1676",
+    "railway": "rail",
+    "usage": "main",
+    "voltage": "25000",
+    "id": "way/203446117"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3777545,
+        22.5706398
+      ],
+      [
+        88.3773307,
+        22.5704442
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/204145249",
+  "properties": {
+    "bridge": "yes",
+    "highway": "secondary",
+    "layer": "1",
+    "maxspeed": "40",
+    "name": "Brabourne Road Flyover",
+    "oneway": "yes",
+    "id": "way/204145249"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3497494,
+        22.5837308
+      ],
+      [
+        88.349792,
+        22.5832596
+      ],
+      [
+        88.3498215,
+        22.5828658
+      ],
+      [
+        88.3497999,
+        22.5826106
+      ],
+      [
+        88.3497568,
+        22.582461
+      ],
+      [
+        88.3496819,
+        22.5823079
+      ],
+      [
+        88.3494237,
+        22.5818524
+      ],
+      [
+        88.3493366,
+        22.5816787
+      ],
+      [
+        88.3492774,
+        22.5815171
+      ],
+      [
+        88.3492737,
+        22.5814125
+      ],
+      [
+        88.3493193,
+        22.5813289
+      ],
+      [
+        88.3493936,
+        22.581265
+      ],
+      [
+        88.3496641,
+        22.5811341
+      ],
+      [
+        88.3502695,
+        22.5808845
+      ],
+      [
+        88.3507089,
+        22.5806782
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/204283631",
+  "properties": {
+    "alt_name": "Rabindra Setu",
+    "alt_name:bn": "রবীন্দ্র সেতু",
+    "alt_name:en": "Rabindra Setu",
+    "alt_name:hi": "रवीन्द्र सेतू",
+    "bridge": "yes",
+    "highway": "primary",
+    "layer": "1",
+    "maxspeed": "40",
+    "name": "Howrah Bridge",
+    "name:bn": "হাওড়া সেতু",
+    "name:en": "Howrah Bridge",
+    "name:hi": "हावड़ा ब्रिज",
+    "name:zh": "拉宾德拉大桥",
+    "tourism": "attraction",
+    "wikidata": "Q739641",
+    "wikipedia": "en:Howrah Bridge",
+    "id": "way/204283631"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.349294,
+        22.5844844
+      ],
+      [
+        88.3446582,
+        22.5856212
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/205078950",
+  "properties": {
+    "alt_name": "Mahatma Gandhi Road",
+    "bridge": "viaduct",
+    "bridge:name": "Sealdah Flyover",
+    "highway": "primary",
+    "layer": "1",
+    "name": "Vidyapati Flyover",
+    "name:etymology:wikidata": "Q1001",
+    "oneway": "yes",
+    "id": "way/205078950"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3701484,
+        22.5685761
+      ],
+      [
+        88.3701034,
+        22.5686587
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/205161174",
+  "properties": {
+    "bridge": "yes",
+    "highway": "secondary",
+    "layer": "1",
+    "maxspeed": "40",
+    "name": "Vidyasagar Flyover Ramp",
+    "oneway": "yes",
+    "id": "way/205161174"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3305773,
+        22.5475668
+      ],
+      [
+        88.3308549,
+        22.5471159
+      ],
+      [
+        88.331035,
+        22.5468853
+      ],
+      [
+        88.3312128,
+        22.5466816
+      ],
+      [
+        88.3314464,
+        22.5464821
+      ],
+      [
+        88.3316917,
+        22.5462651
+      ],
+      [
+        88.3318564,
+        22.5460381
+      ],
+      [
+        88.3319315,
+        22.5458399
+      ],
+      [
+        88.3319503,
+        22.5456789
+      ],
+      [
+        88.3319342,
+        22.5454782
+      ],
+      [
+        88.3318806,
+        22.5453395
+      ],
+      [
+        88.3317947,
+        22.5451611
+      ],
+      [
+        88.3316418,
+        22.5449852
+      ],
+      [
+        88.3314621,
+        22.5448391
+      ],
+      [
+        88.3311109,
+        22.5445606
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/205161175",
+  "properties": {
+    "bridge": "yes",
+    "highway": "motorway_link",
+    "layer": "1",
+    "maxspeed": "40",
+    "name": "Vidyasagar Flyover Ramp",
+    "name:etymology:wikidata": "Q1145433",
+    "oneway": "yes",
+    "id": "way/205161175"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3312732,
+        22.5458804
+      ],
+      [
+        88.3310274,
+        22.5461522
+      ],
+      [
+        88.3307896,
+        22.5463957
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/205161177",
+  "properties": {
+    "bicycle": "yes",
+    "bridge": "yes",
+    "highway": "motorway_link",
+    "layer": "1",
+    "maxspeed": "40",
+    "name": "Vidyasagar Flyover Ramp",
+    "name:etymology:wikidata": "Q1145433",
+    "oneway": "yes",
+    "id": "way/205161177"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3314673,
+        22.5460135
+      ],
+      [
+        88.3312227,
+        22.546116
+      ],
+      [
+        88.3310607,
+        22.5462117
+      ],
+      [
+        88.3307896,
+        22.5463957
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/205161180",
+  "properties": {
+    "bridge": "yes",
+    "highway": "motorway_link",
+    "layer": "1",
+    "maxspeed": "40",
+    "name": "Vidyasagar Flyover Ramp",
+    "name:etymology:wikidata": "Q1145433",
+    "oneway": "yes",
+    "id": "way/205161180"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3301253,
+        22.5475741
+      ],
+      [
+        88.3301897,
+        22.5472695
+      ],
+      [
+        88.3302698,
+        22.5467945
+      ],
+      [
+        88.3303099,
+        22.5463559
+      ],
+      [
+        88.3302972,
+        22.5461347
+      ],
+      [
+        88.330264,
+        22.5459026
+      ],
+      [
+        88.3301322,
+        22.5454191
+      ],
+      [
+        88.3299952,
+        22.5449087
+      ],
+      [
+        88.3299463,
+        22.5447042
+      ],
+      [
+        88.3299176,
+        22.5445022
+      ],
+      [
+        88.3299059,
+        22.5442844
+      ],
+      [
+        88.3299291,
+        22.544033
+      ],
+      [
+        88.3299904,
+        22.5438211
+      ],
+      [
+        88.3300989,
+        22.5435621
+      ],
+      [
+        88.3302066,
+        22.5433951
+      ],
+      [
+        88.3303431,
+        22.5432278
+      ],
+      [
+        88.3304908,
+        22.543076
+      ],
+      [
+        88.3307505,
+        22.5428696
+      ],
+      [
+        88.3309887,
+        22.5427283
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/205161181",
+  "properties": {
+    "bicycle": "yes",
+    "bridge": "yes",
+    "highway": "trunk",
+    "layer": "1",
+    "maxspeed": "40",
+    "name": "Vidyasagar Flyover",
+    "name:bn": "বিদ্যাসাগর সেতু",
+    "name:etymology:wikidata": "Q964111",
+    "oneway": "yes",
+    "ref": "NH12",
+    "ref:old": "NH117",
+    "id": "way/205161181"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3301389,
+        22.5450518
+      ],
+      [
+        88.3300768,
+        22.5448562
+      ],
+      [
+        88.3300151,
+        22.5445926
+      ],
+      [
+        88.3300077,
+        22.5443569
+      ],
+      [
+        88.3300314,
+        22.5440303
+      ],
+      [
+        88.3301037,
+        22.5437658
+      ],
+      [
+        88.330266,
+        22.5434505
+      ],
+      [
+        88.3304078,
+        22.5432641
+      ],
+      [
+        88.3305632,
+        22.5431195
+      ],
+      [
+        88.330863,
+        22.5429051
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/206346786",
+  "properties": {
+    "bridge": "yes",
+    "highway": "motorway_link",
+    "layer": "2",
+    "maxspeed": "40",
+    "name": "Vidyasagar Flyover Ramp",
+    "name:etymology:wikidata": "Q1145433",
+    "oneway": "yes",
+    "id": "way/206346786"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3303428,
+        22.5476019
+      ],
+      [
+        88.3303859,
+        22.5478176
+      ],
+      [
+        88.3304983,
+        22.5481901
+      ],
+      [
+        88.3306756,
+        22.5485756
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/206366988",
+  "properties": {
+    "bridge": "yes",
+    "highway": "motorway_link",
+    "layer": "1",
+    "oneway": "yes",
+    "id": "way/206366988"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.315074,
+        22.5655642
+      ],
+      [
+        88.3148647,
+        22.5657747
+      ],
+      [
+        88.3147467,
+        22.5658345
+      ],
+      [
+        88.3145186,
+        22.5658891
+      ],
+      [
+        88.3143201,
+        22.5659361
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/206368169",
+  "properties": {
+    "bridge": "yes",
+    "highway": "primary",
+    "layer": "1",
+    "oneway": "yes",
+    "id": "way/206368169"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3162163,
+        22.5678178
+      ],
+      [
+        88.3170175,
+        22.5672587
+      ],
+      [
+        88.3184621,
+        22.5662505
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/207346956",
+  "properties": {
+    "bridge": "yes",
+    "highway": "secondary",
+    "layer": "1",
+    "maxspeed": "40",
+    "name": "Karl Marx Sarani",
+    "name:etymology:wikidata": "Q9061",
+    "oneway": "yes",
+    "id": "way/207346956"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3276314,
+        22.5424639
+      ],
+      [
+        88.3281525,
+        22.5427646
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/207356277",
+  "properties": {
+    "bridge": "yes",
+    "gauge": "1676",
+    "layer": "1",
+    "name": "Kolkata Circular Railway",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "usage": "main",
+    "id": "way/207356277"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3735424,
+        22.5488422
+      ],
+      [
+        88.3736049,
+        22.5489386
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/207356279",
+  "properties": {
+    "bridge": "yes",
+    "gauge": "1676",
+    "layer": "1",
+    "name": "Kolkata Circular Railway",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "usage": "main",
+    "id": "way/207356279"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3729437,
+        22.5458945
+      ],
+      [
+        88.37292,
+        22.5460046
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/207356281",
+  "properties": {
+    "bridge": "yes",
+    "gauge": "1676",
+    "layer": "1",
+    "name": "Kolkata Circular Railway",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "usage": "main",
+    "id": "way/207356281"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.373842,
+        22.5429021
+      ],
+      [
+        88.3738365,
+        22.5430132
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/207356286",
+  "properties": {
+    "bridge": "yes",
+    "gauge": "1676",
+    "layer": "1",
+    "name": "Kolkata Circular Railway",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "source": "Yahoo hires",
+    "usage": "main",
+    "id": "way/207356286"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3738894,
+        22.5430127
+      ],
+      [
+        88.3738939,
+        22.5429057
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/207357789",
+  "properties": {
+    "bridge": "yes",
+    "gauge": "1676",
+    "layer": "1",
+    "name": "Kolkata Circular Railway",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "usage": "main",
+    "id": "way/207357789"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3747355,
+        22.5499088
+      ],
+      [
+        88.3749665,
+        22.5500867
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/213866835",
+  "properties": {
+    "bridge": "yes",
+    "highway": "footway",
+    "layer": "1",
+    "id": "way/213866835"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3427156,
+        22.5462939
+      ],
+      [
+        88.3426585,
+        22.5459989
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/213866845",
+  "properties": {
+    "bridge": "yes",
+    "highway": "footway",
+    "layer": "1",
+    "id": "way/213866845"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3429134,
+        22.5462559
+      ],
+      [
+        88.3428622,
+        22.5459774
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/218973630",
+  "properties": {
+    "bridge": "yes",
+    "highway": "primary",
+    "layer": "1",
+    "name": "Radha Gobinda Kar Road",
+    "name:etymology:wikidata": "Q7280172",
+    "oneway": "yes",
+    "source": "Yahoo hires",
+    "id": "way/218973630"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3766681,
+        22.6029511
+      ],
+      [
+        88.3772339,
+        22.6031342
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/218973635",
+  "properties": {
+    "bridge": "yes",
+    "disused:railway": "tram",
+    "disused:reason": "reduce burden of Belgachia bridge to increase lifespan of the bridge",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "railway": "disused",
+    "voltage": "550",
+    "id": "way/218973635"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3772579,
+        22.6030743
+      ],
+      [
+        88.3767062,
+        22.6028843
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/218973636",
+  "properties": {
+    "bridge": "yes",
+    "disused:railway": "tram",
+    "disused:reason": "reduce burden of Belgachia bridge to increase lifespan of the bridge",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "railway": "disused",
+    "voltage": "550",
+    "id": "way/218973636"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.376698,
+        22.6029054
+      ],
+      [
+        88.3772499,
+        22.6030946
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/219065342",
+  "properties": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "railway": "tram",
+    "voltage": "550",
+    "id": "way/219065342"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3276366,
+        22.5424551
+      ],
+      [
+        88.3281594,
+        22.5427532
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/219065343",
+  "properties": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "railway": "tram",
+    "voltage": "550",
+    "id": "way/219065343"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3276236,
+        22.5424741
+      ],
+      [
+        88.3281464,
+        22.5427722
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/219177865",
+  "properties": {
+    "alt_name": "Jawaharlal Nehru Road",
+    "alt_name:etymology:wikidata": "Q1047",
+    "bridge": "yes",
+    "highway": "primary",
+    "lanes": "4",
+    "layer": "1",
+    "maxspeed": "40",
+    "name": "Park Street Flyover",
+    "oneway": "yes",
+    "id": "way/219177865"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3492371,
+        22.5519311
+      ],
+      [
+        88.3493746,
+        22.5525143
+      ],
+      [
+        88.3496513,
+        22.5536127
+      ],
+      [
+        88.349787,
+        22.5541643
+      ],
+      [
+        88.3500149,
+        22.5550784
+      ],
+      [
+        88.3500886,
+        22.5554528
+      ],
+      [
+        88.3501478,
+        22.5559144
+      ],
+      [
+        88.3502966,
+        22.557268
+      ],
+      [
+        88.3504884,
+        22.559217
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/225198941",
+  "properties": {
+    "bridge": "yes",
+    "highway": "primary",
+    "layer": "1",
+    "maxspeed": "40",
+    "name": "State Highway 1",
+    "oneway": "yes",
+    "ref": "SH1",
+    "source": "Yahoo hires",
+    "id": "way/225198941"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3741049,
+        22.6055976
+      ],
+      [
+        88.373956,
+        22.605319
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/225905993",
+  "properties": {
+    "bridge": "yes",
+    "highway": "footway",
+    "layer": "1",
+    "name": "Wight Avenue",
+    "name:bn": "ব্যাইট এভিনিউ",
+    "id": "way/225905993"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.2995854,
+        22.5563101
+      ],
+      [
+        88.299733,
+        22.5563448
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/225950356",
+  "properties": {
+    "bridge": "yes",
+    "highway": "footway",
+    "layer": "1",
+    "name": "Kyd Avenue",
+    "name:bn": "কে ওয়াই ডি এভিনিউ",
+    "id": "way/225950356"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.2984683,
+        22.5552024
+      ],
+      [
+        88.2986173,
+        22.5551702
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/239266480",
+  "properties": {
+    "bridge": "yes",
+    "highway": "primary",
+    "layer": "1",
+    "name": "Rabindra Setu",
+    "name:bn": "রবীন্দ্র সেতু",
+    "oneway": "yes",
+    "id": "way/239266480"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3441397,
+        22.5859094
+      ],
+      [
+        88.3443357,
+        22.585749
+      ],
+      [
+        88.3446582,
+        22.5856212
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/239266483",
+  "properties": {
+    "bridge": "yes",
+    "highway": "primary",
+    "layer": "1",
+    "oneway": "yes",
+    "id": "way/239266483"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3446582,
+        22.5856212
+      ],
+      [
+        88.3442716,
+        22.5856716
+      ],
+      [
+        88.3441141,
+        22.5856454
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/325369045",
+  "properties": {
+    "bridge": "yes",
+    "highway": "service",
+    "layer": "1",
+    "name": "Old Cab Road",
+    "id": "way/325369045"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.338735,
+        22.5853114
+      ],
+      [
+        88.3388341,
+        22.5852268
+      ],
+      [
+        88.3389321,
+        22.585167
+      ],
+      [
+        88.3397556,
+        22.5848504
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/325369050",
+  "properties": {
+    "bridge": "yes",
+    "highway": "secondary",
+    "layer": "1",
+    "maxspeed": "40",
+    "id": "way/325369050"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.342991,
+        22.5905951
+      ],
+      [
+        88.3424592,
+        22.5890803
+      ],
+      [
+        88.3423975,
+        22.5889726
+      ],
+      [
+        88.3422869,
+        22.5888741
+      ],
+      [
+        88.3408405,
+        22.5879598
+      ],
+      [
+        88.3407537,
+        22.5878891
+      ],
+      [
+        88.3407015,
+        22.5877707
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/366433883",
+  "properties": {
+    "bridge": "yes",
+    "highway": "footway",
+    "id": "way/366433883"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.2962669,
+        22.5889565
+      ],
+      [
+        88.2963578,
+        22.5889041
+      ],
+      [
+        88.2965002,
+        22.5888221
+      ],
+      [
+        88.2966237,
+        22.588751
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/379070258",
+  "properties": {
+    "bridge": "yes",
+    "highway": "primary",
+    "layer": "1",
+    "name": "Grand Trunk Road",
+    "name:bn": "গ্র্যান্ড ট্রাঙ্ক রোড",
+    "oneway": "yes",
+    "id": "way/379070258"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3116616,
+        22.563504
+      ],
+      [
+        88.3117248,
+        22.5634347
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/381449938",
+  "properties": {
+    "bridge": "yes",
+    "railway": "abandoned",
+    "id": "way/381449938"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3175431,
+        22.5528869
+      ],
+      [
+        88.3173847,
+        22.5530844
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/381449939",
+  "properties": {
+    "bridge": "yes",
+    "railway": "abandoned",
+    "id": "way/381449939"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3175569,
+        22.5525965
+      ],
+      [
+        88.3172286,
+        22.5529808
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/383731248",
+  "properties": {
+    "bridge": "yes",
+    "gauge": "1676",
+    "railway": "rail",
+    "service": "yard",
+    "id": "way/383731248"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.378228,
+        22.5698724
+      ],
+      [
+        88.3776902,
+        22.5695701
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/411844682",
+  "properties": {
+    "bicycle": "yes",
+    "bridge": "yes",
+    "highway": "trunk",
+    "layer": "1",
+    "maxspeed": "40",
+    "name": "Vidyasagar Flyover",
+    "name:bn": "বিদ্যাসাগর সেতু",
+    "oneway": "yes",
+    "ref": "NH12",
+    "ref:old": "NH117",
+    "id": "way/411844682"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3251929,
+        22.5591289
+      ],
+      [
+        88.3245565,
+        22.5596037
+      ],
+      [
+        88.3240081,
+        22.5599997
+      ],
+      [
+        88.321488,
+        22.5614115
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/430755533",
+  "properties": {
+    "bridge": "yes",
+    "highway": "primary",
+    "layer": "1",
+    "maxspeed": "40",
+    "name": "JBS Haldane Avenue",
+    "name:etymology:wikidata": "Q156333",
+    "oneway": "yes",
+    "id": "way/430755533"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3757755,
+        22.5390668
+      ],
+      [
+        88.3752965,
+        22.5389466
+      ],
+      [
+        88.3751417,
+        22.5389184
+      ],
+      [
+        88.3750642,
+        22.5389165
+      ],
+      [
+        88.3748596,
+        22.5389249
+      ],
+      [
+        88.3738524,
+        22.5390089
+      ],
+      [
+        88.3731119,
+        22.5390707
+      ],
+      [
+        88.3728075,
+        22.5391176
+      ],
+      [
+        88.3725285,
+        22.5391758
+      ],
+      [
+        88.37194,
+        22.5393534
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/431499958",
+  "properties": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "maxspeed": "40",
+    "name": "Maa Flyover",
+    "oneway": "yes",
+    "id": "way/431499958"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3674318,
+        22.5422458
+      ],
+      [
+        88.3675502,
+        22.5420591
+      ],
+      [
+        88.3675829,
+        22.5420008
+      ],
+      [
+        88.3676094,
+        22.5419463
+      ],
+      [
+        88.3677071,
+        22.5417391
+      ],
+      [
+        88.3678232,
+        22.5414786
+      ],
+      [
+        88.3679439,
+        22.5412324
+      ],
+      [
+        88.3679848,
+        22.5411665
+      ],
+      [
+        88.3680981,
+        22.5410317
+      ],
+      [
+        88.368195,
+        22.5409234
+      ],
+      [
+        88.3683276,
+        22.5408262
+      ],
+      [
+        88.368508,
+        22.5407152
+      ],
+      [
+        88.3687634,
+        22.5406111
+      ],
+      [
+        88.3689805,
+        22.5405257
+      ],
+      [
+        88.3693543,
+        22.5403987
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/434847452",
+  "properties": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Acharya Jagadish Chandra Bose Flyover",
+    "name:etymology:wikidata": "Q314267",
+    "oneway": "yes",
+    "id": "way/434847452"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.359479,
+        22.5409783
+      ],
+      [
+        88.3591768,
+        22.5409871
+      ],
+      [
+        88.3588549,
+        22.5409872
+      ],
+      [
+        88.3585966,
+        22.5409928
+      ],
+      [
+        88.3582353,
+        22.5410154
+      ],
+      [
+        88.3576722,
+        22.5410368
+      ],
+      [
+        88.3573208,
+        22.5410601
+      ],
+      [
+        88.3566653,
+        22.5410964
+      ],
+      [
+        88.3561406,
+        22.5411271
+      ],
+      [
+        88.3559305,
+        22.5411379
+      ],
+      [
+        88.3553895,
+        22.5411595
+      ],
+      [
+        88.354894,
+        22.5411777
+      ],
+      [
+        88.3542991,
+        22.5412141
+      ],
+      [
+        88.3538472,
+        22.5412439
+      ],
+      [
+        88.3534223,
+        22.5412701
+      ],
+      [
+        88.3529336,
+        22.5412919
+      ],
+      [
+        88.3526318,
+        22.5413108
+      ],
+      [
+        88.3523458,
+        22.5413301
+      ],
+      [
+        88.3520022,
+        22.5413419
+      ],
+      [
+        88.351474,
+        22.5413827
+      ],
+      [
+        88.3509868,
+        22.5414104
+      ],
+      [
+        88.3506683,
+        22.5414289
+      ],
+      [
+        88.3502928,
+        22.5414457
+      ],
+      [
+        88.349821,
+        22.5414608
+      ],
+      [
+        88.3492017,
+        22.5414915
+      ],
+      [
+        88.348691,
+        22.5415093
+      ],
+      [
+        88.3482011,
+        22.5415485
+      ],
+      [
+        88.347858,
+        22.541567
+      ],
+      [
+        88.3474701,
+        22.5415952
+      ],
+      [
+        88.3472992,
+        22.5416125
+      ],
+      [
+        88.3472027,
+        22.5416199
+      ],
+      [
+        88.3470002,
+        22.5416261
+      ],
+      [
+        88.3468205,
+        22.541636
+      ],
+      [
+        88.3467266,
+        22.5416409
+      ],
+      [
+        88.3463497,
+        22.5416657
+      ],
+      [
+        88.3461352,
+        22.5416756
+      ],
+      [
+        88.3459394,
+        22.5416781
+      ],
+      [
+        88.3457637,
+        22.541667
+      ],
+      [
+        88.345639,
+        22.5416595
+      ],
+      [
+        88.3455019,
+        22.5416462
+      ],
+      [
+        88.3453117,
+        22.5416224
+      ],
+      [
+        88.3450757,
+        22.5415914
+      ],
+      [
+        88.3448102,
+        22.5415542
+      ],
+      [
+        88.3447002,
+        22.5415431
+      ],
+      [
+        88.34455,
+        22.5415245
+      ],
+      [
+        88.3444668,
+        22.5415171
+      ],
+      [
+        88.3444038,
+        22.5415109
+      ],
+      [
+        88.3442308,
+        22.541496
+      ],
+      [
+        88.3439344,
+        22.5414725
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/434847453",
+  "properties": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "lane_markings": "no",
+    "layer": "1",
+    "maxspeed": "40",
+    "name": "Acharya Jagadish Chandra Bose Flyover",
+    "name:etymology:wikidata": "Q314267",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "id": "way/434847453"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3416948,
+        22.5411181
+      ],
+      [
+        88.3424069,
+        22.5412737
+      ],
+      [
+        88.342714,
+        22.5413511
+      ],
+      [
+        88.3430587,
+        22.5414217
+      ],
+      [
+        88.3432759,
+        22.5414651
+      ],
+      [
+        88.3434851,
+        22.5415084
+      ],
+      [
+        88.343626,
+        22.541522
+      ],
+      [
+        88.3437493,
+        22.5415369
+      ],
+      [
+        88.3439264,
+        22.541553
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/434847822",
+  "properties": {
+    "bridge": "yes",
+    "highway": "trunk_link",
+    "layer": "1",
+    "name": "Acharya Jagadish Chandra Bose Flyover",
+    "name:etymology:wikidata": "Q314267",
+    "oneway": "yes",
+    "id": "way/434847822"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3579977,
+        22.5410897
+      ],
+      [
+        88.3581129,
+        22.5410992
+      ],
+      [
+        88.3583677,
+        22.5411008
+      ],
+      [
+        88.3585854,
+        22.5411041
+      ],
+      [
+        88.3587464,
+        22.5411123
+      ],
+      [
+        88.3588614,
+        22.5411384
+      ],
+      [
+        88.3589552,
+        22.5411646
+      ],
+      [
+        88.3590366,
+        22.5411972
+      ],
+      [
+        88.359095,
+        22.541225
+      ],
+      [
+        88.3591516,
+        22.541261
+      ],
+      [
+        88.3592153,
+        22.5413051
+      ],
+      [
+        88.3592932,
+        22.5413721
+      ],
+      [
+        88.359341,
+        22.5414179
+      ],
+      [
+        88.3593905,
+        22.5414702
+      ],
+      [
+        88.3594365,
+        22.5415356
+      ],
+      [
+        88.3594772,
+        22.5415977
+      ],
+      [
+        88.3595657,
+        22.5418003
+      ],
+      [
+        88.3596347,
+        22.541967
+      ],
+      [
+        88.3597604,
+        22.5422612
+      ],
+      [
+        88.3598418,
+        22.5424688
+      ],
+      [
+        88.3599515,
+        22.5427695
+      ],
+      [
+        88.3600187,
+        22.5429493
+      ],
+      [
+        88.3601161,
+        22.5431994
+      ],
+      [
+        88.3602063,
+        22.5434494
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/439787358",
+  "properties": {
+    "bridge": "yes",
+    "highway": "trunk",
+    "layer": "1",
+    "name": "Belvedere Road",
+    "name:etymology:wikidata": "Q2887571",
+    "oneway": "yes",
+    "ref": "NH12",
+    "ref:old": "NH117",
+    "id": "way/439787358"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3337325,
+        22.5391127
+      ],
+      [
+        88.3339191,
+        22.539492
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/439787359",
+  "properties": {
+    "bridge": "yes",
+    "highway": "trunk",
+    "layer": "1",
+    "name": "Belvedere Road",
+    "name:etymology:wikidata": "Q2887571",
+    "oneway": "yes",
+    "ref": "NH12",
+    "ref:old": "NH117",
+    "id": "way/439787359"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3340244,
+        22.5394562
+      ],
+      [
+        88.3338643,
+        22.5390177
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/439787375",
+  "properties": {
+    "bridge": "yes",
+    "layer": "1",
+    "name": "Kolkata Circular Railway",
+    "passenger_lines": "1",
+    "railway": "rail",
+    "usage": "main",
+    "id": "way/439787375"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3247983,
+        22.5500226
+      ],
+      [
+        88.3251687,
+        22.550358
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/447166886",
+  "properties": {
+    "bridge": "yes",
+    "highway": "tertiary",
+    "layer": "1",
+    "id": "way/447166886"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3107777,
+        22.561426
+      ],
+      [
+        88.3100912,
+        22.5622938
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/449226781",
+  "properties": {
+    "bridge": "yes",
+    "highway": "trunk",
+    "layer": "1",
+    "maxspeed": "40",
+    "name": "Vidyasagar Flyover",
+    "name:bn": "বিদ্যাসাগর সেতু",
+    "oneway": "yes",
+    "ref": "NH12",
+    "ref:old": "NH117",
+    "id": "way/449226781"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3215706,
+        22.5615075
+      ],
+      [
+        88.3218875,
+        22.5613288
+      ],
+      [
+        88.3240443,
+        22.5600997
+      ],
+      [
+        88.3246429,
+        22.5597107
+      ],
+      [
+        88.3253126,
+        22.5592091
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/455979086",
+  "properties": {
+    "bicycle": "no",
+    "bridge": "yes",
+    "foot": "yes",
+    "highway": "footway",
+    "layer": "1",
+    "id": "way/455979086"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3489549,
+        22.5824613
+      ],
+      [
+        88.3486465,
+        22.5825609
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/493270713",
+  "properties": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "lanes": "1",
+    "layer": "1",
+    "maxspeed": "40",
+    "maxspeed:motorcycle": "30",
+    "name": "Acharya Jagadish Chandra Bose Flyover Ramp",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "id": "way/493270713"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3623358,
+        22.5415148
+      ],
+      [
+        88.3624408,
+        22.5416623
+      ],
+      [
+        88.3625733,
+        22.541719
+      ],
+      [
+        88.3629252,
+        22.5418719
+      ],
+      [
+        88.3633127,
+        22.54205
+      ],
+      [
+        88.3636666,
+        22.5422217
+      ],
+      [
+        88.364001,
+        22.5423813
+      ],
+      [
+        88.3643364,
+        22.5425375
+      ],
+      [
+        88.3646986,
+        22.5427225
+      ],
+      [
+        88.3650368,
+        22.5428879
+      ],
+      [
+        88.3652735,
+        22.5429903
+      ],
+      [
+        88.3655596,
+        22.5431142
+      ],
+      [
+        88.3657122,
+        22.5431545
+      ],
+      [
+        88.3657769,
+        22.5431703
+      ],
+      [
+        88.3658416,
+        22.5431788
+      ],
+      [
+        88.3659677,
+        22.5431862
+      ],
+      [
+        88.3660657,
+        22.5431834
+      ],
+      [
+        88.366212,
+        22.5431686
+      ],
+      [
+        88.3663509,
+        22.5431416
+      ],
+      [
+        88.3664109,
+        22.5431264
+      ],
+      [
+        88.3664736,
+        22.543108
+      ],
+      [
+        88.3666139,
+        22.5430496
+      ],
+      [
+        88.3666727,
+        22.5430035
+      ],
+      [
+        88.3668477,
+        22.542877
+      ],
+      [
+        88.3669617,
+        22.5427906
+      ],
+      [
+        88.3670718,
+        22.5426911
+      ],
+      [
+        88.367268,
+        22.542519
+      ],
+      [
+        88.3674845,
+        22.5422558
+      ],
+      [
+        88.3676018,
+        22.5420791
+      ],
+      [
+        88.3677808,
+        22.5417436
+      ],
+      [
+        88.368004,
+        22.5412565
+      ],
+      [
+        88.3681528,
+        22.5410224
+      ],
+      [
+        88.3684061,
+        22.5408243
+      ],
+      [
+        88.3686312,
+        22.5407235
+      ],
+      [
+        88.3688684,
+        22.5406365
+      ],
+      [
+        88.369057,
+        22.5405612
+      ],
+      [
+        88.3693543,
+        22.5403987
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/549861282",
+  "properties": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "lane_markings": "yes",
+    "lanes": "2",
+    "layer": "1",
+    "maxspeed": "40",
+    "name": "Maa Flyover",
+    "oneway": "yes",
+    "id": "way/549861282"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3950702,
+        22.5428803
+      ],
+      [
+        88.3948931,
+        22.5428394
+      ],
+      [
+        88.393898,
+        22.5426041
+      ],
+      [
+        88.3930183,
+        22.5424059
+      ],
+      [
+        88.3920366,
+        22.542173
+      ],
+      [
+        88.3907679,
+        22.5418757
+      ],
+      [
+        88.3895716,
+        22.5415859
+      ],
+      [
+        88.3893463,
+        22.5415413
+      ],
+      [
+        88.3891693,
+        22.5415091
+      ],
+      [
+        88.3889387,
+        22.5414728
+      ],
+      [
+        88.3888005,
+        22.5414522
+      ],
+      [
+        88.3886541,
+        22.5414428
+      ],
+      [
+        88.3884691,
+        22.5414353
+      ],
+      [
+        88.3882557,
+        22.5414278
+      ],
+      [
+        88.3880707,
+        22.5414297
+      ],
+      [
+        88.3877679,
+        22.541439
+      ],
+      [
+        88.3875951,
+        22.5414559
+      ],
+      [
+        88.3874833,
+        22.5414653
+      ],
+      [
+        88.3873288,
+        22.5414897
+      ],
+      [
+        88.3872434,
+        22.5415048
+      ],
+      [
+        88.3867637,
+        22.5416043
+      ],
+      [
+        88.3865502,
+        22.5416512
+      ],
+      [
+        88.3863897,
+        22.5416812
+      ],
+      [
+        88.3862433,
+        22.5417
+      ],
+      [
+        88.3860929,
+        22.5417169
+      ],
+      [
+        88.3858937,
+        22.5417263
+      ],
+      [
+        88.3856904,
+        22.5417244
+      ],
+      [
+        88.385477,
+        22.5417094
+      ],
+      [
+        88.385296,
+        22.5416925
+      ],
+      [
+        88.3851009,
+        22.5416643
+      ],
+      [
+        88.384905,
+        22.541622
+      ],
+      [
+        88.3847463,
+        22.5415788
+      ],
+      [
+        88.3844661,
+        22.5415012
+      ],
+      [
+        88.3841975,
+        22.54143
+      ],
+      [
+        88.3839851,
+        22.5413545
+      ],
+      [
+        88.3837819,
+        22.5412726
+      ],
+      [
+        88.3836045,
+        22.5411971
+      ],
+      [
+        88.382925,
+        22.5408952
+      ],
+      [
+        88.3812368,
+        22.5401382
+      ],
+      [
+        88.37985,
+        22.53951
+      ],
+      [
+        88.3793458,
+        22.539296
+      ],
+      [
+        88.3791812,
+        22.5392396
+      ],
+      [
+        88.3790184,
+        22.5391958
+      ],
+      [
+        88.3786283,
+        22.5391072
+      ],
+      [
+        88.3783616,
+        22.5390689
+      ],
+      [
+        88.3780158,
+        22.5390353
+      ],
+      [
+        88.377682,
+        22.5390293
+      ],
+      [
+        88.3773375,
+        22.5390523
+      ],
+      [
+        88.3769821,
+        22.5390871
+      ],
+      [
+        88.376741,
+        22.5391118
+      ],
+      [
+        88.3763443,
+        22.5391606
+      ],
+      [
+        88.375984,
+        22.5391964
+      ],
+      [
+        88.3756868,
+        22.5391809
+      ],
+      [
+        88.3753647,
+        22.53913
+      ],
+      [
+        88.3751649,
+        22.5391098
+      ],
+      [
+        88.3750427,
+        22.5391083
+      ],
+      [
+        88.3746732,
+        22.539145
+      ],
+      [
+        88.3742877,
+        22.5391984
+      ],
+      [
+        88.3732854,
+        22.5392907
+      ],
+      [
+        88.3730849,
+        22.5392966
+      ],
+      [
+        88.3728816,
+        22.5393214
+      ],
+      [
+        88.3726925,
+        22.5393691
+      ],
+      [
+        88.3724059,
+        22.5394607
+      ],
+      [
+        88.3720848,
+        22.5395433
+      ],
+      [
+        88.3717879,
+        22.539596
+      ],
+      [
+        88.3714623,
+        22.5396582
+      ],
+      [
+        88.371006,
+        22.5397541
+      ],
+      [
+        88.3707869,
+        22.5398188
+      ],
+      [
+        88.3704102,
+        22.5399431
+      ],
+      [
+        88.3701587,
+        22.5400363
+      ],
+      [
+        88.3699427,
+        22.5401206
+      ],
+      [
+        88.3695602,
+        22.5402718
+      ],
+      [
+        88.3690994,
+        22.5404362
+      ],
+      [
+        88.3690016,
+        22.5404683
+      ],
+      [
+        88.3688621,
+        22.5405024
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/549863818",
+  "properties": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "lane_markings": "yes",
+    "lanes": "2",
+    "layer": "1",
+    "maxspeed": "40",
+    "name": "Maa Flyover",
+    "oneway": "yes",
+    "id": "way/549863818"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3693543,
+        22.5403987
+      ],
+      [
+        88.3696349,
+        22.5403034
+      ],
+      [
+        88.369985,
+        22.5401669
+      ],
+      [
+        88.3703543,
+        22.5400331
+      ],
+      [
+        88.3706948,
+        22.5399275
+      ],
+      [
+        88.3711212,
+        22.5398009
+      ],
+      [
+        88.3717555,
+        22.5396751
+      ],
+      [
+        88.3721329,
+        22.5396083
+      ],
+      [
+        88.3727421,
+        22.539437
+      ],
+      [
+        88.372944,
+        22.5393949
+      ],
+      [
+        88.373101,
+        22.5393759
+      ],
+      [
+        88.3732593,
+        22.5393672
+      ],
+      [
+        88.3735049,
+        22.5393498
+      ],
+      [
+        88.3737754,
+        22.5393229
+      ],
+      [
+        88.3739502,
+        22.539308
+      ],
+      [
+        88.3743493,
+        22.5392692
+      ],
+      [
+        88.374794,
+        22.5392036
+      ],
+      [
+        88.3749565,
+        22.5391923
+      ],
+      [
+        88.3750838,
+        22.5391834
+      ],
+      [
+        88.37528,
+        22.5392069
+      ],
+      [
+        88.3754762,
+        22.5392305
+      ],
+      [
+        88.3756852,
+        22.5392639
+      ],
+      [
+        88.375874,
+        22.5392743
+      ],
+      [
+        88.3761863,
+        22.5392501
+      ],
+      [
+        88.3765544,
+        22.5392028
+      ],
+      [
+        88.3768121,
+        22.5391812
+      ],
+      [
+        88.3771784,
+        22.5391463
+      ],
+      [
+        88.3773955,
+        22.5391251
+      ],
+      [
+        88.3777399,
+        22.5391124
+      ],
+      [
+        88.3781175,
+        22.5391212
+      ],
+      [
+        88.378428,
+        22.5391619
+      ],
+      [
+        88.3787435,
+        22.5392156
+      ],
+      [
+        88.3790132,
+        22.5392843
+      ],
+      [
+        88.3791941,
+        22.5393334
+      ],
+      [
+        88.3793304,
+        22.5393834
+      ],
+      [
+        88.3794548,
+        22.539429
+      ],
+      [
+        88.3795634,
+        22.5394786
+      ],
+      [
+        88.3800885,
+        22.5397047
+      ],
+      [
+        88.3809767,
+        22.5401031
+      ],
+      [
+        88.382198,
+        22.5406487
+      ],
+      [
+        88.3828117,
+        22.5409245
+      ],
+      [
+        88.3831483,
+        22.5410757
+      ],
+      [
+        88.3833462,
+        22.5411616
+      ],
+      [
+        88.383725,
+        22.5413259
+      ],
+      [
+        88.3840613,
+        22.541451
+      ],
+      [
+        88.3843648,
+        22.5415523
+      ],
+      [
+        88.384645,
+        22.54163
+      ],
+      [
+        88.3849042,
+        22.541699
+      ],
+      [
+        88.385021,
+        22.5417292
+      ],
+      [
+        88.3851598,
+        22.5417577
+      ],
+      [
+        88.3853002,
+        22.5417766
+      ],
+      [
+        88.3854483,
+        22.5417925
+      ],
+      [
+        88.3856532,
+        22.5418122
+      ],
+      [
+        88.3857775,
+        22.5418138
+      ],
+      [
+        88.3859488,
+        22.5418145
+      ],
+      [
+        88.3861094,
+        22.5418057
+      ],
+      [
+        88.3862385,
+        22.5417933
+      ],
+      [
+        88.3863429,
+        22.5417742
+      ],
+      [
+        88.3864417,
+        22.541756
+      ],
+      [
+        88.3865387,
+        22.5417356
+      ],
+      [
+        88.3867718,
+        22.5416793
+      ],
+      [
+        88.3868984,
+        22.5416493
+      ],
+      [
+        88.3870384,
+        22.5416256
+      ],
+      [
+        88.3872439,
+        22.5415847
+      ],
+      [
+        88.3875912,
+        22.541537
+      ],
+      [
+        88.3877669,
+        22.5415243
+      ],
+      [
+        88.3879608,
+        22.5415155
+      ],
+      [
+        88.3882652,
+        22.5415041
+      ],
+      [
+        88.3884474,
+        22.541509
+      ],
+      [
+        88.3886683,
+        22.5415097
+      ],
+      [
+        88.3890137,
+        22.5415629
+      ],
+      [
+        88.38915,
+        22.5415841
+      ],
+      [
+        88.3892615,
+        22.5416038
+      ],
+      [
+        88.3893606,
+        22.5416234
+      ],
+      [
+        88.3902577,
+        22.5418342
+      ],
+      [
+        88.391316,
+        22.5420892
+      ],
+      [
+        88.3924202,
+        22.5423458
+      ],
+      [
+        88.393333,
+        22.5425414
+      ],
+      [
+        88.393484,
+        22.542578
+      ],
+      [
+        88.3938766,
+        22.5426776
+      ],
+      [
+        88.3948746,
+        22.5429113
+      ],
+      [
+        88.3950704,
+        22.542956
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/549863819",
+  "properties": {
+    "bridge": "yes",
+    "highway": "trunk",
+    "layer": "1",
+    "maxspeed": "40",
+    "name": "Maa Flyover",
+    "oneway": "yes",
+    "id": "way/549863819"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3688621,
+        22.5405024
+      ],
+      [
+        88.3684534,
+        22.5406716
+      ],
+      [
+        88.3682855,
+        22.5407657
+      ],
+      [
+        88.3681523,
+        22.540869
+      ],
+      [
+        88.3680599,
+        22.5409576
+      ],
+      [
+        88.3679591,
+        22.5410805
+      ],
+      [
+        88.3678686,
+        22.5412265
+      ],
+      [
+        88.3677454,
+        22.5414752
+      ],
+      [
+        88.3676425,
+        22.5417122
+      ],
+      [
+        88.3675953,
+        22.5418253
+      ],
+      [
+        88.3675535,
+        22.5419171
+      ],
+      [
+        88.367498,
+        22.5420206
+      ],
+      [
+        88.3674206,
+        22.5421483
+      ],
+      [
+        88.3673679,
+        22.5422274
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/549867988",
+  "properties": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "lanes": "3",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "50",
+    "maxweight:signed": "no",
+    "name": "Acharya Jagadish Chandra Bose Flyover",
+    "name:etymology:wikidata": "Q314267",
+    "oneway": "yes",
+    "id": "way/549867988"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3439264,
+        22.541553
+      ],
+      [
+        88.3441611,
+        22.5415679
+      ],
+      [
+        88.3444387,
+        22.5415852
+      ],
+      [
+        88.3445996,
+        22.5416075
+      ],
+      [
+        88.3447552,
+        22.5416236
+      ],
+      [
+        88.3449805,
+        22.5416546
+      ],
+      [
+        88.3452255,
+        22.5416806
+      ],
+      [
+        88.3454686,
+        22.5417069
+      ],
+      [
+        88.3457062,
+        22.5417311
+      ],
+      [
+        88.3458988,
+        22.541749
+      ],
+      [
+        88.346104,
+        22.5417444
+      ],
+      [
+        88.3463178,
+        22.5417404
+      ],
+      [
+        88.3466315,
+        22.5417175
+      ],
+      [
+        88.3471342,
+        22.5416913
+      ],
+      [
+        88.3474978,
+        22.5416625
+      ],
+      [
+        88.3479966,
+        22.5416291
+      ],
+      [
+        88.3485221,
+        22.5415981
+      ],
+      [
+        88.3489168,
+        22.5415752
+      ],
+      [
+        88.3493645,
+        22.5415525
+      ],
+      [
+        88.3499272,
+        22.5415344
+      ],
+      [
+        88.3504811,
+        22.5415146
+      ],
+      [
+        88.351028,
+        22.5414851
+      ],
+      [
+        88.3517151,
+        22.541449
+      ],
+      [
+        88.3520437,
+        22.5414254
+      ],
+      [
+        88.3523905,
+        22.5414038
+      ],
+      [
+        88.3527818,
+        22.5413807
+      ],
+      [
+        88.3532887,
+        22.5413541
+      ],
+      [
+        88.3537025,
+        22.541335
+      ],
+      [
+        88.3543603,
+        22.5412798
+      ],
+      [
+        88.35487,
+        22.5412488
+      ],
+      [
+        88.3552893,
+        22.5412292
+      ],
+      [
+        88.3560781,
+        22.541192
+      ],
+      [
+        88.3565458,
+        22.5411647
+      ],
+      [
+        88.3568198,
+        22.5411488
+      ],
+      [
+        88.3571133,
+        22.5411311
+      ],
+      [
+        88.3577172,
+        22.5410968
+      ],
+      [
+        88.3579977,
+        22.5410897
+      ],
+      [
+        88.3582318,
+        22.5410844
+      ],
+      [
+        88.3588813,
+        22.541061
+      ],
+      [
+        88.3592385,
+        22.5410548
+      ],
+      [
+        88.3595859,
+        22.5410466
+      ],
+      [
+        88.3602566,
+        22.5410227
+      ],
+      [
+        88.3604813,
+        22.5410239
+      ],
+      [
+        88.3606757,
+        22.5410362
+      ],
+      [
+        88.3609644,
+        22.5410673
+      ],
+      [
+        88.361221,
+        22.541118
+      ],
+      [
+        88.3614652,
+        22.5411834
+      ],
+      [
+        88.3616121,
+        22.5412324
+      ],
+      [
+        88.3618192,
+        22.541306
+      ],
+      [
+        88.3622616,
+        22.5414841
+      ],
+      [
+        88.3623358,
+        22.5415148
+      ],
+      [
+        88.3626049,
+        22.5416263
+      ],
+      [
+        88.3630773,
+        22.5418372
+      ],
+      [
+        88.3635587,
+        22.5420578
+      ],
+      [
+        88.3641143,
+        22.5423275
+      ],
+      [
+        88.3645921,
+        22.5425645
+      ],
+      [
+        88.3646581,
+        22.5425939
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/549867995",
+  "properties": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "lane_markings": "no",
+    "layer": "1",
+    "maxspeed": "40",
+    "name": "Acharya Jagadish Chandra Bose Flyover",
+    "name:etymology:wikidata": "Q314267",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "id": "way/549867995"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3439344,
+        22.5414725
+      ],
+      [
+        88.3437534,
+        22.5414601
+      ],
+      [
+        88.3436018,
+        22.5414415
+      ],
+      [
+        88.3434422,
+        22.5414205
+      ],
+      [
+        88.3432451,
+        22.5413833
+      ],
+      [
+        88.3430453,
+        22.5413412
+      ],
+      [
+        88.3428401,
+        22.5412941
+      ],
+      [
+        88.3425048,
+        22.5412148
+      ],
+      [
+        88.342309,
+        22.5411665
+      ],
+      [
+        88.3420582,
+        22.5411158
+      ],
+      [
+        88.3417203,
+        22.541039
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/563188458",
+  "properties": {
+    "bridge": "yes",
+    "highway": "primary",
+    "layer": "1",
+    "name": "Bankim Setu",
+    "name:bn": "বঙ্কিম সেতু",
+    "name:etymology:wikidata": "Q377881",
+    "oneway": "yes",
+    "id": "way/563188458"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3391962,
+        22.5856921
+      ],
+      [
+        88.3388341,
+        22.5852268
+      ],
+      [
+        88.3386236,
+        22.5849592
+      ],
+      [
+        88.3381655,
+        22.5843742
+      ],
+      [
+        88.3378327,
+        22.5837939
+      ],
+      [
+        88.3377382,
+        22.5836548
+      ],
+      [
+        88.3373733,
+        22.583011
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/563188460",
+  "properties": {
+    "bridge": "yes",
+    "highway": "service",
+    "layer": "1",
+    "id": "way/563188460"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3377303,
+        22.583879
+      ],
+      [
+        88.3378327,
+        22.5837939
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/563188464",
+  "properties": {
+    "bridge": "yes",
+    "highway": "primary",
+    "layer": "1",
+    "name": "Bankim Setu",
+    "name:bn": "বঙ্কিম সেতু",
+    "name:etymology:wikidata": "Q377881",
+    "oneway": "yes",
+    "id": "way/563188464"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3363974,
+        22.581908
+      ],
+      [
+        88.3361761,
+        22.5818331
+      ],
+      [
+        88.3361371,
+        22.5818193
+      ],
+      [
+        88.3358681,
+        22.5817575
+      ],
+      [
+        88.335386,
+        22.581744
+      ],
+      [
+        88.3346798,
+        22.581731
+      ],
+      [
+        88.3342132,
+        22.5817311
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/563189622",
+  "properties": {
+    "bridge": "yes",
+    "highway": "service",
+    "layer": "1",
+    "name": "Cab Road",
+    "oneway": "yes",
+    "id": "way/563189622"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3395483,
+        22.5823526
+      ],
+      [
+        88.3391899,
+        22.5826188
+      ],
+      [
+        88.3389636,
+        22.5828062
+      ],
+      [
+        88.3378327,
+        22.5837939
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/563515054",
+  "properties": {
+    "alt_name": "Jawaharlal Nehru Road",
+    "alt_name:etymology:wikidata": "Q1047",
+    "bridge": "yes",
+    "highway": "primary",
+    "layer": "1",
+    "name": "Park Street Flyover",
+    "oneway": "yes",
+    "id": "way/563515054"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3505871,
+        22.559217
+      ],
+      [
+        88.3504897,
+        22.5583852
+      ],
+      [
+        88.3504001,
+        22.5575188
+      ],
+      [
+        88.3503744,
+        22.5572705
+      ],
+      [
+        88.3502242,
+        22.5559119
+      ],
+      [
+        88.3501585,
+        22.5554437
+      ],
+      [
+        88.3500855,
+        22.5550682
+      ],
+      [
+        88.3498594,
+        22.5541395
+      ],
+      [
+        88.3497148,
+        22.5535705
+      ],
+      [
+        88.349486,
+        22.5526503
+      ],
+      [
+        88.3493138,
+        22.5519128
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/610018731",
+  "properties": {
+    "bridge": "yes",
+    "gauge": "1676",
+    "layer": "1",
+    "name": "Kolkata Circular Railway",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "source": "Yahoo hires",
+    "usage": "main",
+    "id": "way/610018731"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3772519,
+        22.5517179
+      ],
+      [
+        88.3775628,
+        22.5519395
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/638594616",
+  "properties": {
+    "bridge": "yes",
+    "highway": "tertiary",
+    "layer": "1",
+    "oneway": "yes",
+    "id": "way/638594616"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3144783,
+        22.5665686
+      ],
+      [
+        88.3145385,
+        22.5664603
+      ],
+      [
+        88.314597,
+        22.5663611
+      ],
+      [
+        88.3146746,
+        22.5662696
+      ],
+      [
+        88.3148162,
+        22.5661505
+      ],
+      [
+        88.3152216,
+        22.5659434
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/638600081",
+  "properties": {
+    "bridge": "yes",
+    "highway": "primary",
+    "layer": "1",
+    "oneway": "yes",
+    "id": "way/638600081"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3098384,
+        22.5622202
+      ],
+      [
+        88.3100416,
+        22.5623549
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/638600084",
+  "properties": {
+    "bridge": "yes",
+    "highway": "primary",
+    "layer": "1",
+    "oneway": "yes",
+    "id": "way/638600084"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3122321,
+        22.5640092
+      ],
+      [
+        88.3123843,
+        22.5642357
+      ],
+      [
+        88.3125365,
+        22.5645251
+      ],
+      [
+        88.3126031,
+        22.5647264
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/638600088",
+  "properties": {
+    "bridge": "yes",
+    "highway": "primary",
+    "layer": "1",
+    "oneway": "yes",
+    "id": "way/638600088"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3127778,
+        22.5652538
+      ],
+      [
+        88.3128335,
+        22.5654221
+      ],
+      [
+        88.3128937,
+        22.5656356
+      ],
+      [
+        88.3129149,
+        22.5658461
+      ],
+      [
+        88.3129149,
+        22.5660894
+      ],
+      [
+        88.3129312,
+        22.5667485
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/638600093",
+  "properties": {
+    "bridge": "yes",
+    "highway": "motorway_link",
+    "layer": "1",
+    "oneway": "yes",
+    "id": "way/638600093"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3172322,
+        22.569255
+      ],
+      [
+        88.3170754,
+        22.5691097
+      ],
+      [
+        88.3169233,
+        22.5690006
+      ],
+      [
+        88.3167598,
+        22.5689188
+      ],
+      [
+        88.3152467,
+        22.5681926
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/638600096",
+  "properties": {
+    "bridge": "yes",
+    "highway": "motorway_link",
+    "layer": "1",
+    "oneway": "yes",
+    "id": "way/638600096"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3131738,
+        22.5670593
+      ],
+      [
+        88.3133582,
+        22.5670204
+      ],
+      [
+        88.3135514,
+        22.5670228
+      ],
+      [
+        88.3137418,
+        22.5670649
+      ],
+      [
+        88.3139108,
+        22.5671442
+      ],
+      [
+        88.3140234,
+        22.5672185
+      ],
+      [
+        88.3141388,
+        22.5673349
+      ],
+      [
+        88.3145009,
+        22.5678228
+      ],
+      [
+        88.3146484,
+        22.5679591
+      ],
+      [
+        88.3148174,
+        22.5680705
+      ],
+      [
+        88.3149676,
+        22.5681597
+      ],
+      [
+        88.316432,
+        22.5688631
+      ],
+      [
+        88.316778,
+        22.569034
+      ],
+      [
+        88.3170194,
+        22.5691975
+      ],
+      [
+        88.3171616,
+        22.5693238
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/638600099",
+  "properties": {
+    "bridge": "yes",
+    "highway": "primary_link",
+    "layer": "1",
+    "oneway": "yes",
+    "id": "way/638600099"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3156218,
+        22.5680197
+      ],
+      [
+        88.3155164,
+        22.567988
+      ],
+      [
+        88.3152306,
+        22.567902
+      ],
+      [
+        88.3151402,
+        22.5678629
+      ],
+      [
+        88.3150441,
+        22.5678043
+      ],
+      [
+        88.3149941,
+        22.5677564
+      ],
+      [
+        88.314865,
+        22.5675936
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/638600101",
+  "properties": {
+    "bridge": "yes",
+    "highway": "primary_link",
+    "layer": "1",
+    "oneway": "yes",
+    "id": "way/638600101"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3133714,
+        22.567677
+      ],
+      [
+        88.3137025,
+        22.5679612
+      ],
+      [
+        88.3139468,
+        22.5681317
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/638600102",
+  "properties": {
+    "bridge": "yes",
+    "highway": "primary_link",
+    "layer": "1",
+    "oneway": "yes",
+    "id": "way/638600102"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3172322,
+        22.569255
+      ],
+      [
+        88.3171102,
+        22.5690853
+      ],
+      [
+        88.3169679,
+        22.5689415
+      ],
+      [
+        88.3168833,
+        22.5688669
+      ],
+      [
+        88.3165179,
+        22.5686183
+      ],
+      [
+        88.3164448,
+        22.5685579
+      ],
+      [
+        88.3163756,
+        22.568478
+      ],
+      [
+        88.3163179,
+        22.568375
+      ],
+      [
+        88.3162871,
+        22.5682649
+      ],
+      [
+        88.3162775,
+        22.5681779
+      ],
+      [
+        88.3162775,
+        22.5681015
+      ],
+      [
+        88.3162929,
+        22.5680092
+      ],
+      [
+        88.3163179,
+        22.5679382
+      ],
+      [
+        88.3163583,
+        22.56786
+      ],
+      [
+        88.3164198,
+        22.5677783
+      ],
+      [
+        88.3164679,
+        22.5677286
+      ],
+      [
+        88.3170175,
+        22.5672587
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/638600103",
+  "properties": {
+    "bridge": "yes",
+    "highway": "motorway_link",
+    "layer": "1",
+    "oneway": "yes",
+    "id": "way/638600103"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3152467,
+        22.5681926
+      ],
+      [
+        88.315044,
+        22.568041
+      ],
+      [
+        88.3149094,
+        22.5679203
+      ],
+      [
+        88.3147921,
+        22.5677907
+      ],
+      [
+        88.3147037,
+        22.5676557
+      ],
+      [
+        88.314644,
+        22.5675491
+      ],
+      [
+        88.3145902,
+        22.5674195
+      ],
+      [
+        88.3145537,
+        22.5672952
+      ],
+      [
+        88.3145248,
+        22.5671478
+      ],
+      [
+        88.3145113,
+        22.5670217
+      ],
+      [
+        88.3145133,
+        22.5668956
+      ],
+      [
+        88.3145306,
+        22.56675
+      ],
+      [
+        88.3145652,
+        22.5666204
+      ],
+      [
+        88.3146287,
+        22.5664854
+      ],
+      [
+        88.3146979,
+        22.5663771
+      ],
+      [
+        88.3147806,
+        22.5662865
+      ],
+      [
+        88.3148998,
+        22.5661835
+      ],
+      [
+        88.3152216,
+        22.5659434
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/638600104",
+  "properties": {
+    "bicycle": "yes",
+    "bridge": "yes",
+    "highway": "motorway_link",
+    "layer": "1",
+    "oneway": "yes",
+    "id": "way/638600104"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3148169,
+        22.5656791
+      ],
+      [
+        88.3146177,
+        22.5657512
+      ],
+      [
+        88.314434,
+        22.5658009
+      ],
+      [
+        88.3140095,
+        22.5658828
+      ],
+      [
+        88.3135946,
+        22.5659794
+      ],
+      [
+        88.3134298,
+        22.5660408
+      ],
+      [
+        88.3132778,
+        22.5661315
+      ],
+      [
+        88.3131764,
+        22.5662134
+      ],
+      [
+        88.3130877,
+        22.5663304
+      ],
+      [
+        88.3130225,
+        22.5664738
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/638600105",
+  "properties": {
+    "bridge": "yes",
+    "highway": "primary_link",
+    "layer": "1",
+    "oneway": "yes",
+    "id": "way/638600105"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3139468,
+        22.5681317
+      ],
+      [
+        88.3141237,
+        22.5682205
+      ],
+      [
+        88.3142718,
+        22.5682879
+      ],
+      [
+        88.3144545,
+        22.5683519
+      ],
+      [
+        88.3146436,
+        22.5684063
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/638600106",
+  "properties": {
+    "bridge": "yes",
+    "highway": "motorway_link",
+    "layer": "2",
+    "oneway": "yes",
+    "id": "way/638600106"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3139635,
+        22.5660995
+      ],
+      [
+        88.3137244,
+        22.5659125
+      ],
+      [
+        88.3136225,
+        22.5658538
+      ],
+      [
+        88.3135148,
+        22.565813
+      ],
+      [
+        88.3134033,
+        22.5657917
+      ],
+      [
+        88.3133244,
+        22.5657899
+      ],
+      [
+        88.3131725,
+        22.5658041
+      ],
+      [
+        88.3130148,
+        22.5658617
+      ],
+      [
+        88.3129459,
+        22.5659094
+      ],
+      [
+        88.3128516,
+        22.5659858
+      ],
+      [
+        88.3127497,
+        22.566087
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/638600107",
+  "properties": {
+    "bridge": "yes",
+    "highway": "primary",
+    "layer": "1",
+    "oneway": "yes",
+    "id": "way/638600107"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3130308,
+        22.5671024
+      ],
+      [
+        88.3131216,
+        22.5673121
+      ],
+      [
+        88.3132533,
+        22.567526
+      ],
+      [
+        88.3133714,
+        22.567677
+      ],
+      [
+        88.3136622,
+        22.5680021
+      ],
+      [
+        88.3139006,
+        22.5681929
+      ],
+      [
+        88.3140891,
+        22.5683125
+      ],
+      [
+        88.3143594,
+        22.5684194
+      ],
+      [
+        88.3147233,
+        22.5685197
+      ],
+      [
+        88.3160196,
+        22.568841
+      ],
+      [
+        88.3162513,
+        22.568906
+      ],
+      [
+        88.3165102,
+        22.5690088
+      ],
+      [
+        88.3167714,
+        22.5691409
+      ],
+      [
+        88.3169848,
+        22.5692667
+      ],
+      [
+        88.3171234,
+        22.5693753
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/638600109",
+  "properties": {
+    "bridge": "yes",
+    "highway": "motorway_link",
+    "layer": "1",
+    "oneway": "yes",
+    "id": "way/638600109"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3126935,
+        22.565226
+      ],
+      [
+        88.3126828,
+        22.5654489
+      ],
+      [
+        88.3126613,
+        22.5656124
+      ],
+      [
+        88.3126184,
+        22.5658279
+      ],
+      [
+        88.3125352,
+        22.5660879
+      ],
+      [
+        88.3124548,
+        22.5662935
+      ],
+      [
+        88.3123528,
+        22.5664917
+      ],
+      [
+        88.3122241,
+        22.5666601
+      ],
+      [
+        88.31209,
+        22.5667889
+      ],
+      [
+        88.3119344,
+        22.5668954
+      ],
+      [
+        88.3117654,
+        22.5669746
+      ],
+      [
+        88.3112156,
+        22.5671554
+      ],
+      [
+        88.3107704,
+        22.5672495
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/638600111",
+  "properties": {
+    "bridge": "yes",
+    "highway": "motorway_link",
+    "layer": "1",
+    "oneway": "yes",
+    "id": "way/638600111"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3125544,
+        22.5664315
+      ],
+      [
+        88.312455,
+        22.5666188
+      ],
+      [
+        88.3123401,
+        22.5667849
+      ],
+      [
+        88.3122689,
+        22.5668595
+      ],
+      [
+        88.3121574,
+        22.5669376
+      ],
+      [
+        88.3120228,
+        22.5670015
+      ],
+      [
+        88.3119189,
+        22.5670282
+      ],
+      [
+        88.3117415,
+        22.5670652
+      ],
+      [
+        88.3112156,
+        22.5671554
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/638600112",
+  "properties": {
+    "bridge": "yes",
+    "highway": "motorway_link",
+    "layer": "1",
+    "oneway": "yes",
+    "id": "way/638600112"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3148169,
+        22.5656791
+      ],
+      [
+        88.3145509,
+        22.5657293
+      ],
+      [
+        88.314364,
+        22.5657469
+      ],
+      [
+        88.3142278,
+        22.5657352
+      ],
+      [
+        88.3140314,
+        22.5656884
+      ],
+      [
+        88.3138572,
+        22.565627
+      ],
+      [
+        88.3137019,
+        22.565548
+      ],
+      [
+        88.3135341,
+        22.5654573
+      ],
+      [
+        88.313401,
+        22.5653666
+      ],
+      [
+        88.3132141,
+        22.5652145
+      ],
+      [
+        88.3130969,
+        22.5650946
+      ],
+      [
+        88.3129829,
+        22.5649542
+      ],
+      [
+        88.3125838,
+        22.5642317
+      ],
+      [
+        88.3123747,
+        22.5639352
+      ],
+      [
+        88.3121125,
+        22.5637212
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/638600113",
+  "properties": {
+    "bridge": "yes",
+    "highway": "primary",
+    "layer": "1",
+    "oneway": "yes",
+    "id": "way/638600113"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.312494,
+        22.5642393
+      ],
+      [
+        88.3123047,
+        22.5639431
+      ],
+      [
+        88.3121125,
+        22.5637212
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/638600114",
+  "properties": {
+    "bridge": "yes",
+    "highway": "primary",
+    "layer": "1",
+    "name": "Grand Trunk Road",
+    "name:bn": "গ্র্যান্ড ট্রাঙ্ক রোড",
+    "oneway": "yes",
+    "ref": "SH6",
+    "id": "way/638600114"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3117248,
+        22.5634347
+      ],
+      [
+        88.3117911,
+        22.5633663
+      ],
+      [
+        88.3118741,
+        22.5632561
+      ],
+      [
+        88.3123541,
+        22.5626653
+      ],
+      [
+        88.3125224,
+        22.5624121
+      ],
+      [
+        88.3126867,
+        22.5621365
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/638600115",
+  "properties": {
+    "bridge": "yes",
+    "highway": "primary_link",
+    "layer": "1",
+    "oneway": "yes",
+    "id": "way/638600115"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3121125,
+        22.5637212
+      ],
+      [
+        88.3119174,
+        22.5634822
+      ],
+      [
+        88.3118828,
+        22.5634058
+      ],
+      [
+        88.3118693,
+        22.5633632
+      ],
+      [
+        88.3118674,
+        22.5633117
+      ],
+      [
+        88.3118741,
+        22.5632561
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/638600574",
+  "properties": {
+    "bicycle": "yes",
+    "bridge": "yes",
+    "highway": "motorway_link",
+    "layer": "1",
+    "oneway": "yes",
+    "id": "way/638600574"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3130225,
+        22.5664738
+      ],
+      [
+        88.3129907,
+        22.5665807
+      ],
+      [
+        88.3129839,
+        22.5666982
+      ],
+      [
+        88.3129885,
+        22.566823
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/638600575",
+  "properties": {
+    "bridge": "yes",
+    "highway": "primary_link",
+    "layer": "1",
+    "oneway": "yes",
+    "id": "way/638600575"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3160465,
+        22.5677702
+      ],
+      [
+        88.3159023,
+        22.5678199
+      ],
+      [
+        88.3157561,
+        22.5678572
+      ],
+      [
+        88.3156234,
+        22.5678732
+      ],
+      [
+        88.3155023,
+        22.5678697
+      ],
+      [
+        88.3153676,
+        22.5678501
+      ],
+      [
+        88.3152503,
+        22.5678199
+      ],
+      [
+        88.3151407,
+        22.567772
+      ],
+      [
+        88.3150369,
+        22.5677169
+      ],
+      [
+        88.314865,
+        22.5675936
+      ],
+      [
+        88.3148234,
+        22.5675323
+      ],
+      [
+        88.3147638,
+        22.5674186
+      ],
+      [
+        88.3147061,
+        22.567273
+      ],
+      [
+        88.3146657,
+        22.5671114
+      ],
+      [
+        88.3146446,
+        22.5669391
+      ],
+      [
+        88.3146561,
+        22.5667882
+      ],
+      [
+        88.314685,
+        22.5666621
+      ],
+      [
+        88.3147253,
+        22.5665449
+      ],
+      [
+        88.3147965,
+        22.5663957
+      ],
+      [
+        88.3148734,
+        22.5662767
+      ],
+      [
+        88.3152216,
+        22.5659434
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/638600576",
+  "properties": {
+    "bridge": "yes",
+    "highway": "primary",
+    "layer": "1",
+    "oneway": "yes",
+    "id": "way/638600576"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3135637,
+        22.5657053
+      ],
+      [
+        88.3131504,
+        22.5653508
+      ],
+      [
+        88.3130164,
+        22.5651914
+      ],
+      [
+        88.3129301,
+        22.5650677
+      ],
+      [
+        88.312837,
+        22.5648831
+      ],
+      [
+        88.312494,
+        22.5642393
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/638600702",
+  "properties": {
+    "bridge": "yes",
+    "highway": "primary",
+    "layer": "1",
+    "name": "Grand Trunk Road",
+    "name:bn": "গ্র্যান্ড ট্রাঙ্ক রোড",
+    "oneway": "yes",
+    "ref": "SH6",
+    "id": "way/638600702"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3126116,
+        22.5620969
+      ],
+      [
+        88.3124466,
+        22.5623768
+      ],
+      [
+        88.3122964,
+        22.5626009
+      ],
+      [
+        88.3117868,
+        22.5632115
+      ],
+      [
+        88.3116291,
+        22.5633679
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/654652023",
+  "properties": {
+    "access": "military",
+    "bridge": "yes",
+    "highway": "service",
+    "layer": "1",
+    "id": "way/654652023"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3374964,
+        22.5548739
+      ],
+      [
+        88.3374543,
+        22.5542022
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/654652025",
+  "properties": {
+    "access": "military",
+    "bridge": "yes",
+    "highway": "service",
+    "layer": "1",
+    "id": "way/654652025"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3410137,
+        22.557785
+      ],
+      [
+        88.3403483,
+        22.5576953
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/654652036",
+  "properties": {
+    "access": "military",
+    "bridge": "yes",
+    "highway": "service",
+    "layer": "1",
+    "id": "way/654652036"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3362487,
+        22.5602943
+      ],
+      [
+        88.335869,
+        22.5603928
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/654652039",
+  "properties": {
+    "access": "military",
+    "bridge": "yes",
+    "highway": "service",
+    "layer": "1",
+    "id": "way/654652039"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3394542,
+        22.5601081
+      ],
+      [
+        88.3390375,
+        22.5594517
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/654652045",
+  "properties": {
+    "access": "military",
+    "bridge": "yes",
+    "highway": "service",
+    "layer": "1",
+    "id": "way/654652045"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3396459,
+        22.5556945
+      ],
+      [
+        88.3402732,
+        22.5551316
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/654652047",
+  "properties": {
+    "access": "military",
+    "bridge": "yes",
+    "highway": "service",
+    "layer": "1",
+    "id": "way/654652047"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3354853,
+        22.5559504
+      ],
+      [
+        88.3353193,
+        22.5558502
+      ],
+      [
+        88.3348948,
+        22.555597
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/659299355",
+  "properties": {
+    "bridge": "yes",
+    "highway": "primary",
+    "layer": "1",
+    "oneway": "yes",
+    "id": "way/659299355"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3100912,
+        22.5622938
+      ],
+      [
+        88.3098384,
+        22.5622202
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/682277611",
+  "properties": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "lanes": "1",
+    "layer": "1",
+    "maxspeed": "40",
+    "name": "Acharya Jagadish Chandra Bose Flyover Ramp",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "id": "way/682277611"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3688621,
+        22.5405024
+      ],
+      [
+        88.3685466,
+        22.5405668
+      ],
+      [
+        88.3682854,
+        22.5406283
+      ],
+      [
+        88.3680939,
+        22.5406686
+      ],
+      [
+        88.3678342,
+        22.5407265
+      ],
+      [
+        88.3675159,
+        22.5408081
+      ],
+      [
+        88.3673413,
+        22.5408519
+      ],
+      [
+        88.3666373,
+        22.5410068
+      ],
+      [
+        88.3664086,
+        22.541053
+      ],
+      [
+        88.3647967,
+        22.5413698
+      ],
+      [
+        88.3641626,
+        22.5414875
+      ],
+      [
+        88.3632348,
+        22.5416593
+      ],
+      [
+        88.3630876,
+        22.5416644
+      ],
+      [
+        88.3629108,
+        22.5416398
+      ],
+      [
+        88.3627319,
+        22.5415851
+      ],
+      [
+        88.3620391,
+        22.541267
+      ],
+      [
+        88.3616414,
+        22.5410942
+      ],
+      [
+        88.3610739,
+        22.5409627
+      ],
+      [
+        88.3607283,
+        22.5409146
+      ],
+      [
+        88.3601069,
+        22.5409113
+      ],
+      [
+        88.359479,
+        22.5409783
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/693440065",
+  "properties": {
+    "bridge": "yes",
+    "highway": "service",
+    "layer": "1",
+    "name": "Kasai Bustee Cross Ln",
+    "id": "way/693440065"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3777732,
+        22.5770679
+      ],
+      [
+        88.3780863,
+        22.5770072
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/738138353",
+  "properties": {
+    "bridge": "yes",
+    "highway": "track",
+    "layer": "1",
+    "id": "way/738138353"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3397461,
+        22.5626369
+      ],
+      [
+        88.3396844,
+        22.5625381
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/808626123",
+  "properties": {
+    "bridge": "yes",
+    "highway": "primary",
+    "layer": "1",
+    "oneway": "yes",
+    "id": "way/808626123"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3152467,
+        22.5681926
+      ],
+      [
+        88.3150264,
+        22.5680668
+      ],
+      [
+        88.3148628,
+        22.5679514
+      ],
+      [
+        88.3147402,
+        22.5678403
+      ],
+      [
+        88.3146107,
+        22.5676809
+      ],
+      [
+        88.3144995,
+        22.5674984
+      ],
+      [
+        88.3143904,
+        22.5672551
+      ],
+      [
+        88.3143246,
+        22.567037
+      ],
+      [
+        88.3142496,
+        22.5667224
+      ],
+      [
+        88.3141929,
+        22.5665379
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/808626125",
+  "properties": {
+    "bridge": "yes",
+    "highway": "motorway_link",
+    "layer": "1",
+    "oneway": "yes",
+    "id": "way/808626125"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3133582,
+        22.5670204
+      ],
+      [
+        88.3135503,
+        22.5670594
+      ],
+      [
+        88.3137085,
+        22.5671238
+      ],
+      [
+        88.3138534,
+        22.5672105
+      ],
+      [
+        88.3139553,
+        22.567317
+      ],
+      [
+        88.314025,
+        22.5674136
+      ],
+      [
+        88.3142825,
+        22.5679832
+      ],
+      [
+        88.3143791,
+        22.5681071
+      ],
+      [
+        88.3145132,
+        22.5682309
+      ],
+      [
+        88.3146634,
+        22.5683176
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/810424734",
+  "properties": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "50",
+    "gauge": "1676",
+    "layer": "1",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "usage": "main",
+    "voltage": "25000",
+    "id": "way/810424734"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3094677,
+        22.5979761
+      ],
+      [
+        88.3090348,
+        22.5979608
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/810424735",
+  "properties": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "50",
+    "gauge": "1676",
+    "layer": "1",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "usage": "main",
+    "voltage": "25000",
+    "id": "way/810424735"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3093903,
+        22.5981211
+      ],
+      [
+        88.3091228,
+        22.5981088
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/810424737",
+  "properties": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "50",
+    "gauge": "1676",
+    "layer": "1",
+    "name": "Howrah - Chennai Main Line",
+    "name:ur": "ہاوڑہ - چنئی مین لائن",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "usage": "main",
+    "voltage": "25000",
+    "id": "way/810424737"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3091648,
+        22.5982049
+      ],
+      [
+        88.3093835,
+        22.598215
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/810449232",
+  "properties": {
+    "bridge": "yes",
+    "highway": "steps",
+    "layer": "1",
+    "id": "way/810449232"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3415705,
+        22.583095
+      ],
+      [
+        88.3416411,
+        22.5832309
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/810449233",
+  "properties": {
+    "bridge": "yes",
+    "highway": "footway",
+    "layer": "1",
+    "id": "way/810449233"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3410001,
+        22.5821511
+      ],
+      [
+        88.341153,
+        22.5820768
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/810449237",
+  "properties": {
+    "bridge": "yes",
+    "highway": "steps",
+    "layer": "1",
+    "id": "way/810449237"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.340925,
+        22.5821845
+      ],
+      [
+        88.3410001,
+        22.5821511
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/810449238",
+  "properties": {
+    "bridge": "yes",
+    "highway": "footway",
+    "layer": "1",
+    "id": "way/810449238"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3410001,
+        22.5821511
+      ],
+      [
+        88.3411141,
+        22.5823789
+      ],
+      [
+        88.3411838,
+        22.5823505
+      ],
+      [
+        88.3415705,
+        22.583095
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/875639101",
+  "properties": {
+    "bridge": "yes",
+    "highway": "trunk",
+    "layer": "1",
+    "maxspeed": "40",
+    "name": "Maa Flyover",
+    "oneway": "yes",
+    "id": "way/875639101"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3673679,
+        22.5422274
+      ],
+      [
+        88.3672867,
+        22.542322
+      ],
+      [
+        88.3671282,
+        22.542487
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/875641793",
+  "properties": {
+    "bridge": "yes",
+    "highway": "primary",
+    "layer": "1",
+    "maxspeed": "40",
+    "oneway": "yes",
+    "id": "way/875641793"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.349294,
+        22.5844844
+      ],
+      [
+        88.3495172,
+        22.5844307
+      ],
+      [
+        88.3496332,
+        22.5843563
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/875641794",
+  "properties": {
+    "bridge": "yes",
+    "highway": "primary",
+    "layer": "1",
+    "maxspeed": "40",
+    "oneway": "yes",
+    "id": "way/875641794"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3495563,
+        22.5841671
+      ],
+      [
+        88.3495172,
+        22.5843044
+      ],
+      [
+        88.349294,
+        22.5844844
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1005831089",
+  "properties": {
+    "bridge": "yes",
+    "highway": "primary",
+    "layer": "1",
+    "oneway": "yes",
+    "id": "way/1005831089"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3117248,
+        22.5634347
+      ],
+      [
+        88.3116291,
+        22.5633679
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1005831090",
+  "properties": {
+    "bridge": "yes",
+    "highway": "primary",
+    "layer": "1",
+    "oneway": "yes",
+    "id": "way/1005831090"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3116616,
+        22.563504
+      ],
+      [
+        88.3118778,
+        22.563661
+      ],
+      [
+        88.3120913,
+        22.5638456
+      ],
+      [
+        88.3122321,
+        22.5640092
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1029504350",
+  "properties": {
+    "bridge": "yes",
+    "highway": "primary",
+    "layer": "1",
+    "maxspeed": "40",
+    "name": "State Highway 1",
+    "oneway": "yes",
+    "ref": "SH1",
+    "id": "way/1029504350"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3738638,
+        22.6053409
+      ],
+      [
+        88.374014,
+        22.6056368
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1032449342",
+  "properties": {
+    "bridge": "yes",
+    "highway": "primary",
+    "layer": "1",
+    "maxspeed": "40",
+    "name": "Radha Gobinda Kar Road",
+    "name:etymology:wikidata": "Q7280172",
+    "oneway": "yes",
+    "id": "way/1032449342"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3772488,
+        22.6030703
+      ],
+      [
+        88.3767311,
+        22.6028969
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1035917938",
+  "properties": {
+    "bridge": "yes",
+    "highway": "tertiary",
+    "layer": "1",
+    "id": "way/1035917938"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3004281,
+        22.5547833
+      ],
+      [
+        88.3005398,
+        22.5547081
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1112048557",
+  "properties": {
+    "bridge": "yes",
+    "highway": "secondary",
+    "layer": "1",
+    "name": "Lower Foreshore Road",
+    "id": "way/1112048557"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3368492,
+        22.578678
+      ],
+      [
+        88.3367838,
+        22.5787362
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1124102305",
+  "properties": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "railway": "tram",
+    "voltage": "550",
+    "id": "way/1124102305"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.352792,
+        22.5721415
+      ],
+      [
+        88.3523312,
+        22.5722894
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1124102306",
+  "properties": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "railway": "tram",
+    "voltage": "550",
+    "id": "way/1124102306"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3519217,
+        22.5724207
+      ],
+      [
+        88.3518199,
+        22.5724534
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1124379136",
+  "properties": {
+    "bridge": "yes",
+    "highway": "primary",
+    "lanes": "2",
+    "layer": "1",
+    "maxspeed": "60",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "id": "way/1124379136"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.360702,
+        22.5787893
+      ],
+      [
+        88.3607212,
+        22.5788496
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1124391490",
+  "properties": {
+    "bridge": "yes",
+    "highway": "primary",
+    "layer": "1",
+    "maxspeed": "40",
+    "name": "Acharya Prafulla Chandra Bose Road",
+    "name:etymology:wikidata": "Q3351086",
+    "oneway": "yes",
+    "ref": "SH1",
+    "source": "Yahoo hires",
+    "id": "way/1124391490"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3747739,
+        22.5851431
+      ],
+      [
+        88.3747661,
+        22.5850807
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1124391494",
+  "properties": {
+    "bridge": "yes",
+    "highway": "primary",
+    "layer": "1",
+    "maxspeed": "40",
+    "name": "Vivekananda Road",
+    "name:etymology:wikidata": "Q47478",
+    "name:zh": "辩喜路",
+    "oneway": "yes",
+    "id": "way/1124391494"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3748757,
+        22.5853109
+      ],
+      [
+        88.374942,
+        22.5852897
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1124391496",
+  "properties": {
+    "bridge": "yes",
+    "highway": "primary",
+    "layer": "1",
+    "maxspeed": "40",
+    "name": "Acharya Prafulla Chandra Bose Road",
+    "name:etymology:wikidata": "Q3351086",
+    "oneway": "yes",
+    "ref": "SH1",
+    "id": "way/1124391496"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3746599,
+        22.5850985
+      ],
+      [
+        88.3746683,
+        22.585161
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1126633515",
+  "properties": {
+    "alt_name": "Acharya Jagadish Chandra Bose Road",
+    "bridge": "viaduct",
+    "bridge:name": "Sealdah Flyover",
+    "highway": "primary",
+    "layer": "1",
+    "maxspeed": "40",
+    "name": "Vidyapati Flyover",
+    "name:etymology:wikidata": "Q314267",
+    "oneway": "yes",
+    "ref": "SH1",
+    "source": "Yahoo hires",
+    "id": "way/1126633515"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3707607,
+        22.5698266
+      ],
+      [
+        88.3705253,
+        22.5693476
+      ],
+      [
+        88.3701989,
+        22.5686726
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1126703026",
+  "properties": {
+    "bridge": "yes",
+    "highway": "primary",
+    "layer": "1",
+    "name": "Bankim Setu",
+    "name:bn": "বঙ্কিম সেতু",
+    "name:etymology:wikidata": "Q377881",
+    "oneway": "yes",
+    "id": "way/1126703026"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3404807,
+        22.5868164
+      ],
+      [
+        88.3404141,
+        22.5865214
+      ],
+      [
+        88.340308,
+        22.5862651
+      ],
+      [
+        88.3402028,
+        22.5861477
+      ],
+      [
+        88.3400231,
+        22.5860679
+      ],
+      [
+        88.3396457,
+        22.5859162
+      ],
+      [
+        88.3392971,
+        22.585767
+      ],
+      [
+        88.3391962,
+        22.5856921
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1126703028",
+  "properties": {
+    "alt_name": "Mahatma Gandhi Road",
+    "bridge": "viaduct",
+    "bridge:name": "Sealdah Flyover",
+    "highway": "primary",
+    "layer": "1",
+    "name": "Vidyapati Flyover",
+    "name:etymology:wikidata": "Q1001",
+    "oneway": "yes",
+    "id": "way/1126703028"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3701034,
+        22.5686587
+      ],
+      [
+        88.3695961,
+        22.5695524
+      ],
+      [
+        88.3694714,
+        22.5697292
+      ],
+      [
+        88.3693162,
+        22.5699924
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1126703029",
+  "properties": {
+    "alt_name": "Acharya Jagadish Chandra Bose Road",
+    "bridge": "yes",
+    "highway": "primary",
+    "layer": "1",
+    "maxspeed": "40",
+    "name": "Vidyapati Flyover",
+    "name:etymology:wikidata": "Q314267",
+    "oneway": "yes",
+    "id": "way/1126703029"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3701034,
+        22.5686587
+      ],
+      [
+        88.3701488,
+        22.5687567
+      ],
+      [
+        88.3706759,
+        22.5698221
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1126703030",
+  "properties": {
+    "alt_name": "Mahatma Gandhi Road",
+    "bridge": "viaduct",
+    "bridge:name": "Sealdah Flyover",
+    "highway": "primary",
+    "layer": "1",
+    "name": "Vidyapati Flyover",
+    "name:etymology:wikidata": "Q1001",
+    "oneway": "yes",
+    "id": "way/1126703030"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3693993,
+        22.5700377
+      ],
+      [
+        88.3694101,
+        22.5700193
+      ],
+      [
+        88.3701488,
+        22.5687567
+      ],
+      [
+        88.3701989,
+        22.5686726
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1126703032",
+  "properties": {
+    "alt_name": "Acharya Jagadish Chandra Bose Road",
+    "bridge": "yes",
+    "highway": "primary",
+    "layer": "1",
+    "maxspeed": "40",
+    "name": "Vidyapati Flyover",
+    "name:etymology:wikidata": "Q314267",
+    "oneway": "yes",
+    "id": "way/1126703032"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3685731,
+        22.5653879
+      ],
+      [
+        88.3685807,
+        22.5654045
+      ],
+      [
+        88.3685898,
+        22.5654245
+      ],
+      [
+        88.368765,
+        22.5658464
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1126703033",
+  "properties": {
+    "alt_name": "Acharya Jagadish Chandra Bose Road",
+    "bridge": "yes",
+    "highway": "primary",
+    "lanes": "4",
+    "layer": "1",
+    "maxspeed": "40",
+    "name": "Vidyapati Flyover",
+    "name:bn": "আচার্য জগদীশচন্দ্র বসু রোড",
+    "name:etymology:wikidata": "Q314267",
+    "oneway": "yes",
+    "ref": "SH1",
+    "source": "Mapbox Satellite",
+    "surface": "asphalt",
+    "id": "way/1126703033"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3688522,
+        22.5658216
+      ],
+      [
+        88.3686779,
+        22.5653598
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1126703034",
+  "properties": {
+    "alt_name": "Acharya Jagadish Chandra Bose Road",
+    "bridge": "yes",
+    "highway": "primary",
+    "layer": "1",
+    "maxspeed": "40",
+    "name": "Vidyapati Flyover",
+    "name:etymology:wikidata": "Q314267",
+    "oneway": "yes",
+    "id": "way/1126703034"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3687844,
+        22.5658905
+      ],
+      [
+        88.36891,
+        22.5661763
+      ],
+      [
+        88.3694717,
+        22.567385
+      ],
+      [
+        88.3701034,
+        22.5686587
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1126704638",
+  "properties": {
+    "bridge": "yes",
+    "highway": "secondary",
+    "layer": "1",
+    "name": "Parikshit Roy Lane Flyover",
+    "oneway": "yes",
+    "source": "Bing;Yahoo hires",
+    "surface": "asphalt",
+    "id": "way/1126704638"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3688522,
+        22.5658216
+      ],
+      [
+        88.368765,
+        22.5658464
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1128136252",
+  "properties": {
+    "alt_name": "Acharya Jagadish Chandra Bose Road",
+    "bridge": "viaduct",
+    "bridge:name": "Sealdah Flyover",
+    "highway": "primary",
+    "layer": "1",
+    "maxspeed": "40",
+    "name": "Vidyapati Flyover",
+    "name:etymology:wikidata": "Q314267",
+    "oneway": "yes",
+    "ref": "SH1",
+    "source": "Yahoo hires",
+    "id": "way/1128136252"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3701989,
+        22.5686726
+      ],
+      [
+        88.3701484,
+        22.5685761
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1132720149",
+  "properties": {
+    "bridge": "yes",
+    "highway": "primary",
+    "layer": "1",
+    "name": "Bankim Setu",
+    "name:bn": "বঙ্কিম সেতু",
+    "name:en": "Bankim Setu",
+    "name:etymology:wikidata": "Q377881",
+    "oneway": "yes",
+    "id": "way/1132720149"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3373733,
+        22.583011
+      ],
+      [
+        88.3373174,
+        22.5829125
+      ],
+      [
+        88.337037,
+        22.5824426
+      ],
+      [
+        88.33665,
+        22.5820548
+      ],
+      [
+        88.3363974,
+        22.581908
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1132720511",
+  "properties": {
+    "bridge": "yes",
+    "highway": "primary",
+    "layer": "1",
+    "oneway": "yes",
+    "id": "way/1132720511"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3116291,
+        22.5633679
+      ],
+      [
+        88.3100912,
+        22.5622938
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1132720512",
+  "properties": {
+    "bridge": "yes",
+    "highway": "primary",
+    "layer": "1",
+    "name": "Grand Trunk Road",
+    "name:bn": "গ্র্যান্ড ট্রাঙ্ক রোড",
+    "oneway": "yes",
+    "ref": "SH6",
+    "id": "way/1132720512"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3116291,
+        22.5633679
+      ],
+      [
+        88.3115568,
+        22.5634327
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1132726742",
+  "properties": {
+    "bridge": "yes",
+    "highway": "primary",
+    "layer": "1",
+    "oneway": "yes",
+    "id": "way/1132726742"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3115568,
+        22.5634327
+      ],
+      [
+        88.3116616,
+        22.563504
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1133065877",
+  "properties": {
+    "bridge": "yes",
+    "highway": "primary",
+    "layer": "1",
+    "oneway": "yes",
+    "id": "way/1133065877"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3126031,
+        22.5647264
+      ],
+      [
+        88.3127778,
+        22.5652538
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1133378197",
+  "properties": {
+    "bridge": "yes",
+    "highway": "primary",
+    "layer": "1",
+    "oneway": "yes",
+    "id": "way/1133378197"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3121125,
+        22.5637212
+      ],
+      [
+        88.3119308,
+        22.5635786
+      ],
+      [
+        88.311823,
+        22.5635053
+      ],
+      [
+        88.3117248,
+        22.5634347
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1133378198",
+  "properties": {
+    "bicycle": "yes",
+    "bridge": "yes",
+    "highway": "motorway_link",
+    "layer": "1",
+    "oneway": "yes",
+    "id": "way/1133378198"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.315074,
+        22.5655642
+      ],
+      [
+        88.3148169,
+        22.5656791
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1133378199",
+  "properties": {
+    "bicycle": "yes",
+    "bridge": "yes",
+    "highway": "trunk",
+    "layer": "1",
+    "name": "Vidyasagar Flyover",
+    "name:bn": "বিদ্যাসাগর সেতু",
+    "oneway": "yes",
+    "ref": "NH12",
+    "ref:old": "NH117",
+    "id": "way/1133378199"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.321488,
+        22.5614115
+      ],
+      [
+        88.3204851,
+        22.5619494
+      ],
+      [
+        88.319418,
+        22.562691
+      ],
+      [
+        88.318322,
+        22.563447
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1133433217",
+  "properties": {
+    "bridge": "yes",
+    "highway": "primary",
+    "layer": "2",
+    "oneway": "yes",
+    "id": "way/1133433217"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3129312,
+        22.5667485
+      ],
+      [
+        88.3129516,
+        22.5668506
+      ],
+      [
+        88.3130308,
+        22.5671024
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1192041936",
+  "properties": {
+    "bridge": "yes",
+    "highway": "path",
+    "layer": "1",
+    "id": "way/1192041936"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.37676,
+        22.5729542
+      ],
+      [
+        88.377349,
+        22.572883
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1192048922",
+  "properties": {
+    "bicycle": "yes",
+    "bridge": "yes",
+    "highway": "trunk",
+    "layer": "1",
+    "oneway": "yes",
+    "ref": "NH12",
+    "ref:old": "NH117",
+    "id": "way/1192048922"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3143471,
+        22.5662536
+      ],
+      [
+        88.3141878,
+        22.5663413
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1192048924",
+  "properties": {
+    "bicycle": "yes",
+    "bridge": "yes",
+    "highway": "trunk",
+    "layer": "1",
+    "oneway": "yes",
+    "ref": "NH12",
+    "ref:old": "NH117",
+    "id": "way/1192048924"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3142625,
+        22.5664244
+      ],
+      [
+        88.3144176,
+        22.5663274
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1192048926",
+  "properties": {
+    "bridge": "yes",
+    "highway": "trunk_link",
+    "layer": "1",
+    "oneway": "yes",
+    "id": "way/1192048926"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3116268,
+        22.5673354
+      ],
+      [
+        88.311818,
+        22.5673211
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1192048928",
+  "properties": {
+    "bicycle": "yes",
+    "bridge": "yes",
+    "highway": "trunk",
+    "layer": "1",
+    "oneway": "yes",
+    "ref": "NH12",
+    "ref:old": "NH117",
+    "id": "way/1192048928"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3116189,
+        22.5673105
+      ],
+      [
+        88.3118109,
+        22.5672838
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1192048930",
+  "properties": {
+    "bicycle": "yes",
+    "bridge": "yes",
+    "highway": "trunk",
+    "layer": "1",
+    "oneway": "yes",
+    "ref": "NH12",
+    "ref:old": "NH117",
+    "id": "way/1192048930"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3117603,
+        22.5671899
+      ],
+      [
+        88.3115803,
+        22.5672213
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1201590982",
+  "properties": {
+    "bridge": "yes",
+    "highway": "motorway_link",
+    "layer": "1",
+    "maxspeed": "40",
+    "name": "Vidyasagar Flyover Ramp",
+    "name:etymology:wikidata": "Q1145433",
+    "oneway": "yes",
+    "id": "way/1201590982"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3306756,
+        22.5485756
+      ],
+      [
+        88.3310517,
+        22.5493511
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1201590986",
+  "properties": {
+    "bicycle": "yes",
+    "bridge": "yes",
+    "highway": "trunk",
+    "layer": "1",
+    "name": "Vidyasagar Flyover",
+    "name:bn": "বিদ্যাসাগর সেতু",
+    "oneway": "yes",
+    "ref": "NH12",
+    "ref:old": "NH117",
+    "id": "way/1201590986"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3184677,
+        22.5635545
+      ],
+      [
+        88.3193712,
+        22.5628814
+      ],
+      [
+        88.3205604,
+        22.5620305
+      ],
+      [
+        88.3215706,
+        22.5615075
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1201600837",
+  "properties": {
+    "bicycle": "yes",
+    "bridge": "yes",
+    "highway": "trunk_link",
+    "layer": "2",
+    "oneway": "yes",
+    "id": "way/1201600837"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3129885,
+        22.566823
+      ],
+      [
+        88.3130308,
+        22.5671024
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1201600840",
+  "properties": {
+    "bridge": "yes",
+    "highway": "motorway_link",
+    "layer": "1",
+    "oneway": "yes",
+    "id": "way/1201600840"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3127497,
+        22.566087
+      ],
+      [
+        88.3126709,
+        22.5661935
+      ],
+      [
+        88.3125544,
+        22.5664315
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1201600842",
+  "properties": {
+    "bridge": "yes",
+    "highway": "primary",
+    "layer": "1",
+    "name": "Andul Road",
+    "name:bn": "আন্দুল রোড",
+    "ref": "SH6",
+    "id": "way/1201600842"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3092372,
+        22.5620902
+      ],
+      [
+        88.3094682,
+        22.5621216
+      ],
+      [
+        88.3096635,
+        22.5621635
+      ],
+      [
+        88.3098384,
+        22.5622202
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1201600844",
+  "properties": {
+    "bridge": "yes",
+    "highway": "primary",
+    "layer": "2",
+    "oneway": "yes",
+    "id": "way/1201600844"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3141929,
+        22.5665379
+      ],
+      [
+        88.3141066,
+        22.566324
+      ],
+      [
+        88.3139635,
+        22.5660995
+      ],
+      [
+        88.3137545,
+        22.5658688
+      ],
+      [
+        88.3135637,
+        22.5657053
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1210692920",
+  "properties": {
+    "bridge": "yes",
+    "highway": "residential",
+    "layer": "1",
+    "id": "way/1210692920"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.317861,
+        22.5386868
+      ],
+      [
+        88.3178898,
+        22.5387675
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1210701002",
+  "properties": {
+    "bridge": "yes",
+    "highway": "service",
+    "layer": "1",
+    "name": "Pitambar Sarkar Lane",
+    "service": "alley",
+    "surface": "asphalt",
+    "id": "way/1210701002"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.321149,
+        22.5389843
+      ],
+      [
+        88.321149,
+        22.5389176
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1225889799",
+  "properties": {
+    "bridge": "yes",
+    "highway": "trunk",
+    "lanes": "2",
+    "layer": "1",
+    "name": "Kona Expressway",
+    "name:bn": "কোনা এক্সপ্রেসওয়ে",
+    "oneway": "yes",
+    "ref": "NH12",
+    "ref:old": "NH117",
+    "id": "way/1225889799"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3016017,
+        22.5757313
+      ],
+      [
+        88.3017191,
+        22.5755856
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1225889801",
+  "properties": {
+    "bridge": "yes",
+    "highway": "trunk",
+    "lanes": "2",
+    "layer": "1",
+    "name": "Kona Expressway",
+    "name:bn": "কোনা এক্সপ্রেসওয়ে",
+    "oneway": "yes",
+    "ref": "NH12",
+    "ref:old": "NH117",
+    "id": "way/1225889801"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.301662,
+        22.575513
+      ],
+      [
+        88.301556,
+        22.5756497
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1228851731",
+  "properties": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "railway": "tram",
+    "voltage": "550",
+    "id": "way/1228851731"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3755678,
+        22.6025348
+      ],
+      [
+        88.37566,
+        22.6025715
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1275565111",
+  "properties": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "railway": "tram",
+    "voltage": "550",
+    "id": "way/1275565111"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3599997,
+        22.5668468
+      ],
+      [
+        88.3600268,
+        22.566952
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1307473984",
+  "properties": {
+    "bridge": "yes",
+    "highway": "secondary",
+    "layer": "1",
+    "name": "Parikshit Roy Lane Flyover",
+    "oneway": "yes",
+    "source": "Bing;Yahoo hires",
+    "surface": "asphalt",
+    "id": "way/1307473984"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3688709,
+        22.5658624
+      ],
+      [
+        88.369267,
+        22.5657103
+      ],
+      [
+        88.369345,
+        22.5656804
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1314809679",
+  "properties": {
+    "bicycle": "yes",
+    "bridge": "yes",
+    "foot": "no",
+    "highway": "trunk",
+    "lanes": "3",
+    "layer": "1",
+    "maxspeed": "60",
+    "maxspeed:motorcycle": "40",
+    "name": "Vidyasagar Flyover",
+    "name:bn": "বিদ্যাসাগর সেতু",
+    "name:etymology:wikidata": "Q964111",
+    "name:zh": "维德亚萨格尔大桥",
+    "oneway": "yes",
+    "ref": "NH12",
+    "surface": "asphalt",
+    "id": "way/1314809679"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3319469,
+        22.5508633
+      ],
+      [
+        88.3322859,
+        22.5515228
+      ],
+      [
+        88.3323883,
+        22.5518062
+      ],
+      [
+        88.3324469,
+        22.5521272
+      ],
+      [
+        88.3324509,
+        22.5523702
+      ],
+      [
+        88.3324254,
+        22.5525929
+      ],
+      [
+        88.3323871,
+        22.5528338
+      ],
+      [
+        88.332301,
+        22.5531003
+      ],
+      [
+        88.332081,
+        22.5534666
+      ],
+      [
+        88.3318162,
+        22.5538942
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1314812922",
+  "properties": {
+    "alt_name": "Mahatma Gandhi Road",
+    "bridge": "yes",
+    "highway": "primary",
+    "layer": "1",
+    "name": "Vidyapati Flyover",
+    "name:etymology:wikidata": "Q314267",
+    "oneway": "yes",
+    "id": "way/1314812922"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3690585,
+        22.5706624
+      ],
+      [
+        88.3693993,
+        22.5700377
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1314812923",
+  "properties": {
+    "alt_name": "Mahatma Gandhi Road",
+    "bridge": "yes",
+    "highway": "primary",
+    "layer": "1",
+    "name": "Vidyapati Flyover",
+    "name:etymology:wikidata": "Q1001",
+    "oneway": "yes",
+    "id": "way/1314812923"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3693162,
+        22.5699924
+      ],
+      [
+        88.3692724,
+        22.5700868
+      ],
+      [
+        88.3689958,
+        22.5705842
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1364680438",
+  "properties": {
+    "bridge": "yes",
+    "highway": "primary",
+    "layer": "1",
+    "maxspeed": "50",
+    "name": "Acharya Jagadish Chandra Bose Flyover",
+    "name:etymology:wikidata": "Q314267",
+    "oneway": "yes",
+    "id": "way/1364680438"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.362436,
+        22.5414931
+      ],
+      [
+        88.3623121,
+        22.5414375
+      ],
+      [
+        88.3619865,
+        22.5412986
+      ],
+      [
+        88.3617388,
+        22.5412038
+      ],
+      [
+        88.3615441,
+        22.5411335
+      ],
+      [
+        88.361284,
+        22.5410632
+      ],
+      [
+        88.3610185,
+        22.5410109
+      ],
+      [
+        88.3608327,
+        22.5409766
+      ],
+      [
+        88.3606487,
+        22.540957
+      ],
+      [
+        88.3603724,
+        22.5409511
+      ],
+      [
+        88.3600778,
+        22.5409544
+      ],
+      [
+        88.3597533,
+        22.5409689
+      ],
+      [
+        88.359479,
+        22.5409783
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1374384282",
+  "properties": {
+    "bridge": "yes",
+    "highway": "residential",
+    "layer": "1",
+    "source": "digitalglobe",
+    "id": "way/1374384282"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.2970862,
+        22.5729599
+      ],
+      [
+        88.2971196,
+        22.5731897
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1388708414",
+  "properties": {
+    "alt_name": "Acharya Jagadish Chandra Bose Road",
+    "bridge": "yes",
+    "highway": "primary",
+    "layer": "1",
+    "maxspeed": "40",
+    "name": "Vidyapati Flyover",
+    "name:etymology:wikidata": "Q314267",
+    "oneway": "yes",
+    "id": "way/1388708414"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.368765,
+        22.5658464
+      ],
+      [
+        88.3687844,
+        22.5658905
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1388709917",
+  "properties": {
+    "alt_name": "Acharya Jagadish Chandra Bose Road",
+    "bridge": "viaduct",
+    "bridge:name": "Sealdah Flyover",
+    "highway": "primary",
+    "layer": "1",
+    "maxspeed": "40",
+    "name": "Vidyapati Flyover",
+    "name:etymology:wikidata": "Q314267",
+    "oneway": "yes",
+    "ref": "SH1",
+    "source": "Yahoo hires",
+    "id": "way/1388709917"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3688709,
+        22.5658624
+      ],
+      [
+        88.3688522,
+        22.5658216
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1388709918",
+  "properties": {
+    "bridge": "yes",
+    "highway": "secondary",
+    "layer": "1",
+    "name": "Parikshit Roy Lane Flyover",
+    "oneway": "yes",
+    "source": "Bing;Yahoo hires",
+    "surface": "asphalt",
+    "id": "way/1388709918"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3687844,
+        22.5658905
+      ],
+      [
+        88.3688709,
+        22.5658624
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1390918213",
+  "properties": {
+    "bridge": "boardwalk",
+    "covered": "yes",
+    "highway": "footway",
+    "layer": "1",
+    "surface": "metal",
+    "id": "way/1390918213"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3737602,
+        22.5410274
+      ],
+      [
+        88.3736572,
+        22.541035
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1390918214",
+  "properties": {
+    "bridge": "boardwalk",
+    "covered": "yes",
+    "highway": "footway",
+    "layer": "1",
+    "surface": "metal",
+    "id": "way/1390918214"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3738106,
+        22.5410228
+      ],
+      [
+        88.3737602,
+        22.5410274
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1390918215",
+  "properties": {
+    "bridge": "boardwalk",
+    "covered": "yes",
+    "highway": "footway",
+    "layer": "1",
+    "surface": "metal",
+    "id": "way/1390918215"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3738538,
+        22.5410203
+      ],
+      [
+        88.3738106,
+        22.5410228
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1390918216",
+  "properties": {
+    "bridge": "boardwalk",
+    "covered": "yes",
+    "highway": "footway",
+    "layer": "1",
+    "surface": "metal",
+    "id": "way/1390918216"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3739848,
+        22.5410783
+      ],
+      [
+        88.3738597,
+        22.5410916
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1394144778",
+  "properties": {
+    "alt_name": "Parikshit Roy Lane Flyover",
+    "bridge": "yes",
+    "highway": "secondary",
+    "lane_markings": "no",
+    "layer": "1",
+    "name": "Sealdah Beliaghata Flyover",
+    "oneway": "yes",
+    "source": "Bing;Yahoo hires",
+    "surface": "asphalt",
+    "id": "way/1394144778"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3741296,
+        22.5633049
+      ],
+      [
+        88.3734491,
+        22.5632373
+      ],
+      [
+        88.373337,
+        22.5632268
+      ],
+      [
+        88.3732778,
+        22.5632338
+      ],
+      [
+        88.3732286,
+        22.5632572
+      ],
+      [
+        88.3731549,
+        22.5633221
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1408487836",
+  "properties": {
+    "bridge": "yes",
+    "highway": "secondary",
+    "layer": "1",
+    "name": "Parikshit Roy Lane Flyover",
+    "oneway": "yes",
+    "source": "Bing;Yahoo hires",
+    "surface": "asphalt",
+    "id": "way/1408487836"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3693271,
+        22.5656419
+      ],
+      [
+        88.3692476,
+        22.5656721
+      ],
+      [
+        88.3688522,
+        22.5658216
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1408487837",
+  "properties": {
+    "alt_name": "Parikshit Roy Lane Flyover",
+    "bridge": "yes",
+    "highway": "secondary",
+    "layer": "1",
+    "name": "Sealdah Beliaghata Flyover",
+    "source": "Yahoo hires",
+    "id": "way/1408487837"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3728261,
+        22.5636551
+      ],
+      [
+        88.3730454,
+        22.5634335
+      ],
+      [
+        88.3731549,
+        22.5633221
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1433511384",
+  "properties": {
+    "bridge": "yes",
+    "highway": "primary",
+    "layer": "1",
+    "oneway": "yes",
+    "id": "way/1433511384"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3100416,
+        22.5623549
+      ],
+      [
+        88.3115568,
+        22.5634327
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1433511385",
+  "properties": {
+    "bridge": "yes",
+    "highway": "tertiary",
+    "layer": "1",
+    "id": "way/1433511385"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3100912,
+        22.5622938
+      ],
+      [
+        88.3100416,
+        22.5623549
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1452329233",
+  "properties": {
+    "bicycle": "yes",
+    "bridge": "yes",
+    "highway": "trunk",
+    "layer": "2",
+    "maxspeed": "40",
+    "name": "Vidyasagar Flyover",
+    "name:bn": "বিদ্যাসাগর সেতু",
+    "name:etymology:wikidata": "Q964111",
+    "oneway": "yes",
+    "ref": "NH12",
+    "ref:old": "NH117",
+    "id": "way/1452329233"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3310016,
+        22.5487981
+      ],
+      [
+        88.3308454,
+        22.5483844
+      ],
+      [
+        88.3307536,
+        22.5479856
+      ],
+      [
+        88.3307092,
+        22.547696
+      ],
+      [
+        88.3306801,
+        22.5468647
+      ],
+      [
+        88.3306414,
+        22.5466179
+      ],
+      [
+        88.3305775,
+        22.546345
+      ],
+      [
+        88.330372,
+        22.545757
+      ],
+      [
+        88.3301389,
+        22.5450518
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1502433798",
+  "properties": {
+    "bridge": "yes",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "1",
+    "name": "Kidderporre Road",
+    "oneway": "yes",
+    "surface": "paved",
+    "id": "way/1502433798"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3312895,
+        22.5468184
+      ],
+      [
+        88.3314931,
+        22.5466838
+      ],
+      [
+        88.3316559,
+        22.5465824
+      ],
+      [
+        88.3318364,
+        22.5464975
+      ],
+      [
+        88.3320169,
+        22.5464321
+      ],
+      [
+        88.3322257,
+        22.5463798
+      ],
+      [
+        88.3324593,
+        22.5463504
+      ],
+      [
+        88.3327035,
+        22.5463406
+      ],
+      [
+        88.3330503,
+        22.5463765
+      ],
+      [
+        88.3333264,
+        22.546432
+      ],
+      [
+        88.333521,
+        22.5464942
+      ],
+      [
+        88.3337369,
+        22.5465824
+      ],
+      [
+        88.3340555,
+        22.5467688
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1506771477",
+  "properties": {
+    "bridge": "yes",
+    "construction": "motorway",
+    "highway": "construction",
+    "lanes": "3",
+    "layer": "1",
+    "name": "Kona Expressway",
+    "id": "way/1506771477"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3085487,
+        22.5678102
+      ],
+      [
+        88.3081786,
+        22.5679386
+      ],
+      [
+        88.3076372,
+        22.5681634
+      ],
+      [
+        88.307282,
+        22.5683652
+      ],
+      [
+        88.3070635,
+        22.5685143
+      ],
+      [
+        88.3067928,
+        22.5686725
+      ],
+      [
+        88.3064004,
+        22.5690211
+      ],
+      [
+        88.3060949,
+        22.5693904
+      ],
+      [
+        88.3055236,
+        22.5702688
+      ],
+      [
+        88.3051809,
+        22.570849
+      ],
+      [
+        88.3044308,
+        22.5720599
+      ],
+      [
+        88.3039813,
+        22.5729153
+      ],
+      [
+        88.3034374,
+        22.5737226
+      ],
+      [
+        88.3031319,
+        22.5740918
+      ],
+      [
+        88.3024389,
+        22.5748005
+      ],
+      [
+        88.3019124,
+        22.5753165
+      ],
+      [
+        88.3017261,
+        22.5754977
+      ],
+      [
+        88.3014703,
+        22.5758073
+      ],
+      [
+        88.3010158,
+        22.5763829
+      ],
+      [
+        88.3006284,
+        22.5768393
+      ],
+      [
+        88.2997814,
+        22.5778116
+      ],
+      [
+        88.299161,
+        22.5786356
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1506771478",
+  "properties": {
+    "bridge": "yes",
+    "construction": "motorway",
+    "highway": "construction",
+    "lanes": "3",
+    "layer": "1",
+    "name": "Kona Expressway",
+    "id": "way/1506771478"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.299161,
+        22.5786356
+      ],
+      [
+        88.2982042,
+        22.5796432
+      ],
+      [
+        88.2972485,
+        22.5804045
+      ],
+      [
+        88.2965866,
+        22.5808524
+      ],
+      [
+        88.294872,
+        22.5820457
+      ],
+      [
+        88.2936366,
+        22.5829835
+      ],
+      [
+        88.2925753,
+        22.5835208
+      ],
+      [
+        88.2912601,
+        22.5839739
+      ],
+      [
+        88.2904781,
+        22.584147
+      ],
+      [
+        88.2900729,
+        22.5841727
+      ],
+      [
+        88.2898064,
+        22.5842365
+      ],
+      [
+        88.2882816,
+        22.5848616
+      ],
+      [
+        88.28744,
+        22.5850566
+      ],
+      [
+        88.2866497,
+        22.5851777
+      ],
+      [
+        88.2861305,
+        22.5852805
+      ],
+      [
+        88.2842418,
+        22.5853252
+      ],
+      [
+        88.283269,
+        22.5853621
+      ],
+      [
+        88.2823731,
+        22.585399
+      ],
+      [
+        88.2795992,
+        22.5855244
+      ],
+      [
+        88.2791711,
+        22.5855862
+      ],
+      [
+        88.278384,
+        22.585718
+      ],
+      [
+        88.2777159,
+        22.5858817
+      ],
+      [
+        88.2761616,
+        22.5865516
+      ],
+      [
+        88.2747983,
+        22.5870751
+      ],
+      [
+        88.2737335,
+        22.5874425
+      ],
+      [
+        88.2730158,
+        22.5876397
+      ],
+      [
+        88.2720521,
+        22.5878186
+      ],
+      [
+        88.2704129,
+        22.5880204
+      ],
+      [
+        88.2697672,
+        22.5881511
+      ],
+      [
+        88.269027,
+        22.5886487
+      ],
+      [
+        88.2682546,
+        22.5894582
+      ],
+      [
+        88.26781,
+        22.589887
+      ],
+      [
+        88.2668663,
+        22.590779
+      ],
+      [
+        88.2657607,
+        22.5918093
+      ],
+      [
+        88.26472,
+        22.5928481
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1506771484",
+  "properties": {
+    "bridge": "yes",
+    "construction": "motorway",
+    "highway": "construction",
+    "lanes": "3",
+    "layer": "1",
+    "name": "Kona Expressway",
+    "id": "way/1506771484"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.2867867,
+        22.5851985
+      ],
+      [
+        88.2873772,
+        22.5851023
+      ],
+      [
+        88.2883943,
+        22.584939
+      ],
+      [
+        88.2888123,
+        22.5847717
+      ],
+      [
+        88.2892987,
+        22.5845518
+      ],
+      [
+        88.2897409,
+        22.5843081
+      ],
+      [
+        88.2903158,
+        22.5842067
+      ],
+      [
+        88.2907908,
+        22.5841422
+      ],
+      [
+        88.2911189,
+        22.5840684
+      ],
+      [
+        88.2913257,
+        22.5840157
+      ],
+      [
+        88.2920618,
+        22.5837523
+      ],
+      [
+        88.292621,
+        22.5835719
+      ],
+      [
+        88.2933128,
+        22.5832176
+      ],
+      [
+        88.2937222,
+        22.5830345
+      ],
+      [
+        88.2939405,
+        22.582833
+      ],
+      [
+        88.2944198,
+        22.5824681
+      ],
+      [
+        88.2948063,
+        22.5821942
+      ],
+      [
+        88.2953598,
+        22.5817938
+      ],
+      [
+        88.2960559,
+        22.5812985
+      ],
+      [
+        88.2967991,
+        22.5807954
+      ],
+      [
+        88.2975466,
+        22.5802224
+      ],
+      [
+        88.2981329,
+        22.5798352
+      ],
+      [
+        88.2986379,
+        22.5794506
+      ],
+      [
+        88.2989018,
+        22.5791793
+      ],
+      [
+        88.2991956,
+        22.5787868
+      ],
+      [
+        88.2995907,
+        22.5782309
+      ],
+      [
+        88.2997448,
+        22.5780162
+      ],
+      [
+        88.3000586,
+        22.5775539
+      ],
+      [
+        88.3003996,
+        22.5772022
+      ],
+      [
+        88.3006463,
+        22.5769256
+      ],
+      [
+        88.3010614,
+        22.5764448
+      ],
+      [
+        88.3012754,
+        22.5762183
+      ],
+      [
+        88.3015479,
+        22.5757678
+      ],
+      [
+        88.3017832,
+        22.5754859
+      ],
+      [
+        88.3019687,
+        22.5752989
+      ],
+      [
+        88.302652,
+        22.5746271
+      ],
+      [
+        88.3031113,
+        22.5741556
+      ],
+      [
+        88.3033438,
+        22.5738764
+      ],
+      [
+        88.3036277,
+        22.573493
+      ],
+      [
+        88.3039643,
+        22.5729872
+      ],
+      [
+        88.3043438,
+        22.5723774
+      ],
+      [
+        88.3047246,
+        22.5717557
+      ],
+      [
+        88.3050709,
+        22.5711646
+      ],
+      [
+        88.305299,
+        22.5707873
+      ],
+      [
+        88.3054428,
+        22.5705457
+      ],
+      [
+        88.3055844,
+        22.5703271
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1506771485",
+  "properties": {
+    "bridge": "yes",
+    "construction": "motorway",
+    "highway": "construction",
+    "lanes": "3",
+    "layer": "1",
+    "name": "Kona Expressway",
+    "id": "way/1506771485"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3055844,
+        22.5703271
+      ],
+      [
+        88.3059272,
+        22.5697731
+      ],
+      [
+        88.3062126,
+        22.5693618
+      ],
+      [
+        88.3065518,
+        22.5689888
+      ],
+      [
+        88.306791,
+        22.5687512
+      ],
+      [
+        88.306995,
+        22.5685923
+      ],
+      [
+        88.3072449,
+        22.5684819
+      ],
+      [
+        88.3078943,
+        22.5681293
+      ],
+      [
+        88.3085419,
+        22.5678408
+      ],
+      [
+        88.3091097,
+        22.5677249
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1506899747",
+  "properties": {
+    "bridge": "yes",
+    "construction": "motorway",
+    "highway": "construction",
+    "lanes": "3",
+    "layer": "1",
+    "name": "Kona Expressway",
+    "id": "way/1506899747"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3088873,
+        22.5677179
+      ],
+      [
+        88.3085487,
+        22.5678102
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1578784901",
+  "properties": {
+    "bridge": "yes",
+    "footway": "path",
+    "highway": "footway",
+    "layer": "1",
+    "level": "1",
+    "id": "way/1578784901"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3426211,
+        22.5675152
+      ],
+      [
+        88.3425816,
+        22.5674886
+      ],
+      [
+        88.3426824,
+        22.5673603
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1578784905",
+  "properties": {
+    "bridge": "yes",
+    "footway": "path",
+    "highway": "footway",
+    "layer": "1",
+    "level": "1",
+    "id": "way/1578784905"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3429509,
+        22.5678646
+      ],
+      [
+        88.3431188,
+        22.5682651
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1579988702",
+  "properties": {
+    "bridge": "yes",
+    "highway": "footway",
+    "layer": "1",
+    "id": "way/1579988702"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.340638,
+        22.5642995
+      ],
+      [
+        88.3408335,
+        22.5645587
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1579989371",
+  "properties": {
+    "bridge": "yes",
+    "footway": "path",
+    "highway": "footway",
+    "layer": "1",
+    "level": "1",
+    "id": "way/1579989371"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [
+        88.3413406,
+        22.5667824
+      ],
+      [
+        88.3413327,
+        22.5667502
+      ]
+    ]
+  }
+}
+]
+}

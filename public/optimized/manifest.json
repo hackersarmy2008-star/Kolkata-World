@@ -1,0 +1,7135 @@
+{
+  "name": "Kolkata Optimized 3D Map",
+  "chunkSize": 250,
+  "totalChunks": 1018,
+  "totalBytes": 57560368,
+  "compression": "meshopt",
+  "chunks": [
+    {
+      "id": "-10_-1",
+      "file": "chunks/chunk_-10_-1.glb",
+      "x": -2500,
+      "z": -250,
+      "bytes": 97324
+    },
+    {
+      "id": "-10_-10",
+      "file": "chunks/chunk_-10_-10.glb",
+      "x": -2500,
+      "z": -2500,
+      "bytes": 82384
+    },
+    {
+      "id": "-10_-11",
+      "file": "chunks/chunk_-10_-11.glb",
+      "x": -2500,
+      "z": -2750,
+      "bytes": 93060
+    },
+    {
+      "id": "-10_-12",
+      "file": "chunks/chunk_-10_-12.glb",
+      "x": -2500,
+      "z": -3000,
+      "bytes": 82328
+    },
+    {
+      "id": "-10_-13",
+      "file": "chunks/chunk_-10_-13.glb",
+      "x": -2500,
+      "z": -3250,
+      "bytes": 105896
+    },
+    {
+      "id": "-10_-14",
+      "file": "chunks/chunk_-10_-14.glb",
+      "x": -2500,
+      "z": -3500,
+      "bytes": 157796
+    },
+    {
+      "id": "-10_-15",
+      "file": "chunks/chunk_-10_-15.glb",
+      "x": -2500,
+      "z": -3750,
+      "bytes": 179648
+    },
+    {
+      "id": "-10_-2",
+      "file": "chunks/chunk_-10_-2.glb",
+      "x": -2500,
+      "z": -500,
+      "bytes": 130668
+    },
+    {
+      "id": "-10_-3",
+      "file": "chunks/chunk_-10_-3.glb",
+      "x": -2500,
+      "z": -750,
+      "bytes": 117028
+    },
+    {
+      "id": "-10_-4",
+      "file": "chunks/chunk_-10_-4.glb",
+      "x": -2500,
+      "z": -1000,
+      "bytes": 118328
+    },
+    {
+      "id": "-10_-5",
+      "file": "chunks/chunk_-10_-5.glb",
+      "x": -2500,
+      "z": -1250,
+      "bytes": 89840
+    },
+    {
+      "id": "-10_-6",
+      "file": "chunks/chunk_-10_-6.glb",
+      "x": -2500,
+      "z": -1500,
+      "bytes": 96604
+    },
+    {
+      "id": "-10_-7",
+      "file": "chunks/chunk_-10_-7.glb",
+      "x": -2500,
+      "z": -1750,
+      "bytes": 108380
+    },
+    {
+      "id": "-10_-8",
+      "file": "chunks/chunk_-10_-8.glb",
+      "x": -2500,
+      "z": -2000,
+      "bytes": 95800
+    },
+    {
+      "id": "-10_-9",
+      "file": "chunks/chunk_-10_-9.glb",
+      "x": -2500,
+      "z": -2250,
+      "bytes": 125140
+    },
+    {
+      "id": "-10_0",
+      "file": "chunks/chunk_-10_0.glb",
+      "x": -2500,
+      "z": 0,
+      "bytes": 116220
+    },
+    {
+      "id": "-10_1",
+      "file": "chunks/chunk_-10_1.glb",
+      "x": -2500,
+      "z": 250,
+      "bytes": 94852
+    },
+    {
+      "id": "-10_10",
+      "file": "chunks/chunk_-10_10.glb",
+      "x": -2500,
+      "z": 2500,
+      "bytes": 2336
+    },
+    {
+      "id": "-10_11",
+      "file": "chunks/chunk_-10_11.glb",
+      "x": -2500,
+      "z": 2750,
+      "bytes": 25000
+    },
+    {
+      "id": "-10_12",
+      "file": "chunks/chunk_-10_12.glb",
+      "x": -2500,
+      "z": 3000,
+      "bytes": 12164
+    },
+    {
+      "id": "-10_13",
+      "file": "chunks/chunk_-10_13.glb",
+      "x": -2500,
+      "z": 3250,
+      "bytes": 9968
+    },
+    {
+      "id": "-10_14",
+      "file": "chunks/chunk_-10_14.glb",
+      "x": -2500,
+      "z": 3500,
+      "bytes": 11896
+    },
+    {
+      "id": "-10_2",
+      "file": "chunks/chunk_-10_2.glb",
+      "x": -2500,
+      "z": 500,
+      "bytes": 38756
+    },
+    {
+      "id": "-10_3",
+      "file": "chunks/chunk_-10_3.glb",
+      "x": -2500,
+      "z": 750,
+      "bytes": 28332
+    },
+    {
+      "id": "-10_4",
+      "file": "chunks/chunk_-10_4.glb",
+      "x": -2500,
+      "z": 1000,
+      "bytes": 19368
+    },
+    {
+      "id": "-10_5",
+      "file": "chunks/chunk_-10_5.glb",
+      "x": -2500,
+      "z": 1250,
+      "bytes": 22872
+    },
+    {
+      "id": "-10_6",
+      "file": "chunks/chunk_-10_6.glb",
+      "x": -2500,
+      "z": 1500,
+      "bytes": 11420
+    },
+    {
+      "id": "-10_7",
+      "file": "chunks/chunk_-10_7.glb",
+      "x": -2500,
+      "z": 1750,
+      "bytes": 11484
+    },
+    {
+      "id": "-10_8",
+      "file": "chunks/chunk_-10_8.glb",
+      "x": -2500,
+      "z": 2000,
+      "bytes": 8152
+    },
+    {
+      "id": "-10_9",
+      "file": "chunks/chunk_-10_9.glb",
+      "x": -2500,
+      "z": 2250,
+      "bytes": 4804
+    },
+    {
+      "id": "-11_-1",
+      "file": "chunks/chunk_-11_-1.glb",
+      "x": -2750,
+      "z": -250,
+      "bytes": 77320
+    },
+    {
+      "id": "-11_-10",
+      "file": "chunks/chunk_-11_-10.glb",
+      "x": -2750,
+      "z": -2500,
+      "bytes": 147636
+    },
+    {
+      "id": "-11_-11",
+      "file": "chunks/chunk_-11_-11.glb",
+      "x": -2750,
+      "z": -2750,
+      "bytes": 64080
+    },
+    {
+      "id": "-11_-12",
+      "file": "chunks/chunk_-11_-12.glb",
+      "x": -2750,
+      "z": -3000,
+      "bytes": 33796
+    },
+    {
+      "id": "-11_-13",
+      "file": "chunks/chunk_-11_-13.glb",
+      "x": -2750,
+      "z": -3250,
+      "bytes": 112120
+    },
+    {
+      "id": "-11_-14",
+      "file": "chunks/chunk_-11_-14.glb",
+      "x": -2750,
+      "z": -3500,
+      "bytes": 120772
+    },
+    {
+      "id": "-11_-15",
+      "file": "chunks/chunk_-11_-15.glb",
+      "x": -2750,
+      "z": -3750,
+      "bytes": 140656
+    },
+    {
+      "id": "-11_-2",
+      "file": "chunks/chunk_-11_-2.glb",
+      "x": -2750,
+      "z": -500,
+      "bytes": 96484
+    },
+    {
+      "id": "-11_-3",
+      "file": "chunks/chunk_-11_-3.glb",
+      "x": -2750,
+      "z": -750,
+      "bytes": 111312
+    },
+    {
+      "id": "-11_-4",
+      "file": "chunks/chunk_-11_-4.glb",
+      "x": -2750,
+      "z": -1000,
+      "bytes": 111280
+    },
+    {
+      "id": "-11_-5",
+      "file": "chunks/chunk_-11_-5.glb",
+      "x": -2750,
+      "z": -1250,
+      "bytes": 94192
+    },
+    {
+      "id": "-11_-6",
+      "file": "chunks/chunk_-11_-6.glb",
+      "x": -2750,
+      "z": -1500,
+      "bytes": 39440
+    },
+    {
+      "id": "-11_-7",
+      "file": "chunks/chunk_-11_-7.glb",
+      "x": -2750,
+      "z": -1750,
+      "bytes": 57720
+    },
+    {
+      "id": "-11_-8",
+      "file": "chunks/chunk_-11_-8.glb",
+      "x": -2750,
+      "z": -2000,
+      "bytes": 51168
+    },
+    {
+      "id": "-11_-9",
+      "file": "chunks/chunk_-11_-9.glb",
+      "x": -2750,
+      "z": -2250,
+      "bytes": 106528
+    },
+    {
+      "id": "-11_0",
+      "file": "chunks/chunk_-11_0.glb",
+      "x": -2750,
+      "z": 0,
+      "bytes": 69272
+    },
+    {
+      "id": "-11_1",
+      "file": "chunks/chunk_-11_1.glb",
+      "x": -2750,
+      "z": 250,
+      "bytes": 75996
+    },
+    {
+      "id": "-11_10",
+      "file": "chunks/chunk_-11_10.glb",
+      "x": -2750,
+      "z": 2500,
+      "bytes": 2096
+    },
+    {
+      "id": "-11_11",
+      "file": "chunks/chunk_-11_11.glb",
+      "x": -2750,
+      "z": 2750,
+      "bytes": 21612
+    },
+    {
+      "id": "-11_12",
+      "file": "chunks/chunk_-11_12.glb",
+      "x": -2750,
+      "z": 3000,
+      "bytes": 26660
+    },
+    {
+      "id": "-11_13",
+      "file": "chunks/chunk_-11_13.glb",
+      "x": -2750,
+      "z": 3250,
+      "bytes": 38452
+    },
+    {
+      "id": "-11_14",
+      "file": "chunks/chunk_-11_14.glb",
+      "x": -2750,
+      "z": 3500,
+      "bytes": 17520
+    },
+    {
+      "id": "-11_2",
+      "file": "chunks/chunk_-11_2.glb",
+      "x": -2750,
+      "z": 500,
+      "bytes": 74600
+    },
+    {
+      "id": "-11_3",
+      "file": "chunks/chunk_-11_3.glb",
+      "x": -2750,
+      "z": 750,
+      "bytes": 18428
+    },
+    {
+      "id": "-11_4",
+      "file": "chunks/chunk_-11_4.glb",
+      "x": -2750,
+      "z": 1000,
+      "bytes": 26388
+    },
+    {
+      "id": "-11_5",
+      "file": "chunks/chunk_-11_5.glb",
+      "x": -2750,
+      "z": 1250,
+      "bytes": 30152
+    },
+    {
+      "id": "-11_6",
+      "file": "chunks/chunk_-11_6.glb",
+      "x": -2750,
+      "z": 1500,
+      "bytes": 6052
+    },
+    {
+      "id": "-11_7",
+      "file": "chunks/chunk_-11_7.glb",
+      "x": -2750,
+      "z": 1750,
+      "bytes": 11056
+    },
+    {
+      "id": "-11_8",
+      "file": "chunks/chunk_-11_8.glb",
+      "x": -2750,
+      "z": 2000,
+      "bytes": 4860
+    },
+    {
+      "id": "-11_9",
+      "file": "chunks/chunk_-11_9.glb",
+      "x": -2750,
+      "z": 2250,
+      "bytes": 4856
+    },
+    {
+      "id": "-12_-1",
+      "file": "chunks/chunk_-12_-1.glb",
+      "x": -3000,
+      "z": -250,
+      "bytes": 57736
+    },
+    {
+      "id": "-12_-10",
+      "file": "chunks/chunk_-12_-10.glb",
+      "x": -3000,
+      "z": -2500,
+      "bytes": 135016
+    },
+    {
+      "id": "-12_-11",
+      "file": "chunks/chunk_-12_-11.glb",
+      "x": -3000,
+      "z": -2750,
+      "bytes": 135168
+    },
+    {
+      "id": "-12_-12",
+      "file": "chunks/chunk_-12_-12.glb",
+      "x": -3000,
+      "z": -3000,
+      "bytes": 53676
+    },
+    {
+      "id": "-12_-13",
+      "file": "chunks/chunk_-12_-13.glb",
+      "x": -3000,
+      "z": -3250,
+      "bytes": 29944
+    },
+    {
+      "id": "-12_-14",
+      "file": "chunks/chunk_-12_-14.glb",
+      "x": -3000,
+      "z": -3500,
+      "bytes": 22036
+    },
+    {
+      "id": "-12_-15",
+      "file": "chunks/chunk_-12_-15.glb",
+      "x": -3000,
+      "z": -3750,
+      "bytes": 101632
+    },
+    {
+      "id": "-12_-2",
+      "file": "chunks/chunk_-12_-2.glb",
+      "x": -3000,
+      "z": -500,
+      "bytes": 105724
+    },
+    {
+      "id": "-12_-3",
+      "file": "chunks/chunk_-12_-3.glb",
+      "x": -3000,
+      "z": -750,
+      "bytes": 48260
+    },
+    {
+      "id": "-12_-4",
+      "file": "chunks/chunk_-12_-4.glb",
+      "x": -3000,
+      "z": -1000,
+      "bytes": 32348
+    },
+    {
+      "id": "-12_-5",
+      "file": "chunks/chunk_-12_-5.glb",
+      "x": -3000,
+      "z": -1250,
+      "bytes": 52572
+    },
+    {
+      "id": "-12_-6",
+      "file": "chunks/chunk_-12_-6.glb",
+      "x": -3000,
+      "z": -1500,
+      "bytes": 45292
+    },
+    {
+      "id": "-12_-7",
+      "file": "chunks/chunk_-12_-7.glb",
+      "x": -3000,
+      "z": -1750,
+      "bytes": 54580
+    },
+    {
+      "id": "-12_-8",
+      "file": "chunks/chunk_-12_-8.glb",
+      "x": -3000,
+      "z": -2000,
+      "bytes": 48016
+    },
+    {
+      "id": "-12_-9",
+      "file": "chunks/chunk_-12_-9.glb",
+      "x": -3000,
+      "z": -2250,
+      "bytes": 194036
+    },
+    {
+      "id": "-12_0",
+      "file": "chunks/chunk_-12_0.glb",
+      "x": -3000,
+      "z": 0,
+      "bytes": 74920
+    },
+    {
+      "id": "-12_1",
+      "file": "chunks/chunk_-12_1.glb",
+      "x": -3000,
+      "z": 250,
+      "bytes": 98484
+    },
+    {
+      "id": "-12_10",
+      "file": "chunks/chunk_-12_10.glb",
+      "x": -3000,
+      "z": 2500,
+      "bytes": 2236
+    },
+    {
+      "id": "-12_11",
+      "file": "chunks/chunk_-12_11.glb",
+      "x": -3000,
+      "z": 2750,
+      "bytes": 10640
+    },
+    {
+      "id": "-12_12",
+      "file": "chunks/chunk_-12_12.glb",
+      "x": -3000,
+      "z": 3000,
+      "bytes": 18864
+    },
+    {
+      "id": "-12_13",
+      "file": "chunks/chunk_-12_13.glb",
+      "x": -3000,
+      "z": 3250,
+      "bytes": 19644
+    },
+    {
+      "id": "-12_14",
+      "file": "chunks/chunk_-12_14.glb",
+      "x": -3000,
+      "z": 3500,
+      "bytes": 34860
+    },
+    {
+      "id": "-12_2",
+      "file": "chunks/chunk_-12_2.glb",
+      "x": -3000,
+      "z": 500,
+      "bytes": 109736
+    },
+    {
+      "id": "-12_3",
+      "file": "chunks/chunk_-12_3.glb",
+      "x": -3000,
+      "z": 750,
+      "bytes": 20104
+    },
+    {
+      "id": "-12_4",
+      "file": "chunks/chunk_-12_4.glb",
+      "x": -3000,
+      "z": 1000,
+      "bytes": 15636
+    },
+    {
+      "id": "-12_5",
+      "file": "chunks/chunk_-12_5.glb",
+      "x": -3000,
+      "z": 1250,
+      "bytes": 24156
+    },
+    {
+      "id": "-12_6",
+      "file": "chunks/chunk_-12_6.glb",
+      "x": -3000,
+      "z": 1500,
+      "bytes": 14076
+    },
+    {
+      "id": "-12_7",
+      "file": "chunks/chunk_-12_7.glb",
+      "x": -3000,
+      "z": 1750,
+      "bytes": 19412
+    },
+    {
+      "id": "-12_8",
+      "file": "chunks/chunk_-12_8.glb",
+      "x": -3000,
+      "z": 2000,
+      "bytes": 4128
+    },
+    {
+      "id": "-12_9",
+      "file": "chunks/chunk_-12_9.glb",
+      "x": -3000,
+      "z": 2250,
+      "bytes": 3688
+    },
+    {
+      "id": "-13_-1",
+      "file": "chunks/chunk_-13_-1.glb",
+      "x": -3250,
+      "z": -250,
+      "bytes": 73436
+    },
+    {
+      "id": "-13_-10",
+      "file": "chunks/chunk_-13_-10.glb",
+      "x": -3250,
+      "z": -2500,
+      "bytes": 128352
+    },
+    {
+      "id": "-13_-11",
+      "file": "chunks/chunk_-13_-11.glb",
+      "x": -3250,
+      "z": -2750,
+      "bytes": 118928
+    },
+    {
+      "id": "-13_-12",
+      "file": "chunks/chunk_-13_-12.glb",
+      "x": -3250,
+      "z": -3000,
+      "bytes": 62960
+    },
+    {
+      "id": "-13_-13",
+      "file": "chunks/chunk_-13_-13.glb",
+      "x": -3250,
+      "z": -3250,
+      "bytes": 67740
+    },
+    {
+      "id": "-13_-14",
+      "file": "chunks/chunk_-13_-14.glb",
+      "x": -3250,
+      "z": -3500,
+      "bytes": 55576
+    },
+    {
+      "id": "-13_-15",
+      "file": "chunks/chunk_-13_-15.glb",
+      "x": -3250,
+      "z": -3750,
+      "bytes": 67724
+    },
+    {
+      "id": "-13_-2",
+      "file": "chunks/chunk_-13_-2.glb",
+      "x": -3250,
+      "z": -500,
+      "bytes": 92180
+    },
+    {
+      "id": "-13_-3",
+      "file": "chunks/chunk_-13_-3.glb",
+      "x": -3250,
+      "z": -750,
+      "bytes": 82392
+    },
+    {
+      "id": "-13_-4",
+      "file": "chunks/chunk_-13_-4.glb",
+      "x": -3250,
+      "z": -1000,
+      "bytes": 8636
+    },
+    {
+      "id": "-13_-5",
+      "file": "chunks/chunk_-13_-5.glb",
+      "x": -3250,
+      "z": -1250,
+      "bytes": 43428
+    },
+    {
+      "id": "-13_-6",
+      "file": "chunks/chunk_-13_-6.glb",
+      "x": -3250,
+      "z": -1500,
+      "bytes": 57056
+    },
+    {
+      "id": "-13_-7",
+      "file": "chunks/chunk_-13_-7.glb",
+      "x": -3250,
+      "z": -1750,
+      "bytes": 77748
+    },
+    {
+      "id": "-13_-8",
+      "file": "chunks/chunk_-13_-8.glb",
+      "x": -3250,
+      "z": -2000,
+      "bytes": 50668
+    },
+    {
+      "id": "-13_-9",
+      "file": "chunks/chunk_-13_-9.glb",
+      "x": -3250,
+      "z": -2250,
+      "bytes": 128072
+    },
+    {
+      "id": "-13_0",
+      "file": "chunks/chunk_-13_0.glb",
+      "x": -3250,
+      "z": 0,
+      "bytes": 94904
+    },
+    {
+      "id": "-13_1",
+      "file": "chunks/chunk_-13_1.glb",
+      "x": -3250,
+      "z": 250,
+      "bytes": 49980
+    },
+    {
+      "id": "-13_10",
+      "file": "chunks/chunk_-13_10.glb",
+      "x": -3250,
+      "z": 2500,
+      "bytes": 2096
+    },
+    {
+      "id": "-13_11",
+      "file": "chunks/chunk_-13_11.glb",
+      "x": -3250,
+      "z": 2750,
+      "bytes": 8636
+    },
+    {
+      "id": "-13_12",
+      "file": "chunks/chunk_-13_12.glb",
+      "x": -3250,
+      "z": 3000,
+      "bytes": 11568
+    },
+    {
+      "id": "-13_13",
+      "file": "chunks/chunk_-13_13.glb",
+      "x": -3250,
+      "z": 3250,
+      "bytes": 21948
+    },
+    {
+      "id": "-13_14",
+      "file": "chunks/chunk_-13_14.glb",
+      "x": -3250,
+      "z": 3500,
+      "bytes": 34284
+    },
+    {
+      "id": "-13_2",
+      "file": "chunks/chunk_-13_2.glb",
+      "x": -3250,
+      "z": 500,
+      "bytes": 26352
+    },
+    {
+      "id": "-13_3",
+      "file": "chunks/chunk_-13_3.glb",
+      "x": -3250,
+      "z": 750,
+      "bytes": 2016
+    },
+    {
+      "id": "-13_4",
+      "file": "chunks/chunk_-13_4.glb",
+      "x": -3250,
+      "z": 1000,
+      "bytes": 8348
+    },
+    {
+      "id": "-13_5",
+      "file": "chunks/chunk_-13_5.glb",
+      "x": -3250,
+      "z": 1250,
+      "bytes": 7612
+    },
+    {
+      "id": "-13_6",
+      "file": "chunks/chunk_-13_6.glb",
+      "x": -3250,
+      "z": 1500,
+      "bytes": 21708
+    },
+    {
+      "id": "-13_7",
+      "file": "chunks/chunk_-13_7.glb",
+      "x": -3250,
+      "z": 1750,
+      "bytes": 20388
+    },
+    {
+      "id": "-13_8",
+      "file": "chunks/chunk_-13_8.glb",
+      "x": -3250,
+      "z": 2000,
+      "bytes": 9812
+    },
+    {
+      "id": "-13_9",
+      "file": "chunks/chunk_-13_9.glb",
+      "x": -3250,
+      "z": 2250,
+      "bytes": 2036
+    },
+    {
+      "id": "-14_-1",
+      "file": "chunks/chunk_-14_-1.glb",
+      "x": -3500,
+      "z": -250,
+      "bytes": 50836
+    },
+    {
+      "id": "-14_-10",
+      "file": "chunks/chunk_-14_-10.glb",
+      "x": -3500,
+      "z": -2500,
+      "bytes": 154104
+    },
+    {
+      "id": "-14_-11",
+      "file": "chunks/chunk_-14_-11.glb",
+      "x": -3500,
+      "z": -2750,
+      "bytes": 150124
+    },
+    {
+      "id": "-14_-12",
+      "file": "chunks/chunk_-14_-12.glb",
+      "x": -3500,
+      "z": -3000,
+      "bytes": 60160
+    },
+    {
+      "id": "-14_-13",
+      "file": "chunks/chunk_-14_-13.glb",
+      "x": -3500,
+      "z": -3250,
+      "bytes": 90308
+    },
+    {
+      "id": "-14_-14",
+      "file": "chunks/chunk_-14_-14.glb",
+      "x": -3500,
+      "z": -3500,
+      "bytes": 124844
+    },
+    {
+      "id": "-14_-15",
+      "file": "chunks/chunk_-14_-15.glb",
+      "x": -3500,
+      "z": -3750,
+      "bytes": 95828
+    },
+    {
+      "id": "-14_-2",
+      "file": "chunks/chunk_-14_-2.glb",
+      "x": -3500,
+      "z": -500,
+      "bytes": 79688
+    },
+    {
+      "id": "-14_-3",
+      "file": "chunks/chunk_-14_-3.glb",
+      "x": -3500,
+      "z": -750,
+      "bytes": 62112
+    },
+    {
+      "id": "-14_-4",
+      "file": "chunks/chunk_-14_-4.glb",
+      "x": -3500,
+      "z": -1000,
+      "bytes": 51896
+    },
+    {
+      "id": "-14_-5",
+      "file": "chunks/chunk_-14_-5.glb",
+      "x": -3500,
+      "z": -1250,
+      "bytes": 80936
+    },
+    {
+      "id": "-14_-6",
+      "file": "chunks/chunk_-14_-6.glb",
+      "x": -3500,
+      "z": -1500,
+      "bytes": 49796
+    },
+    {
+      "id": "-14_-7",
+      "file": "chunks/chunk_-14_-7.glb",
+      "x": -3500,
+      "z": -1750,
+      "bytes": 65460
+    },
+    {
+      "id": "-14_-8",
+      "file": "chunks/chunk_-14_-8.glb",
+      "x": -3500,
+      "z": -2000,
+      "bytes": 86404
+    },
+    {
+      "id": "-14_-9",
+      "file": "chunks/chunk_-14_-9.glb",
+      "x": -3500,
+      "z": -2250,
+      "bytes": 164432
+    },
+    {
+      "id": "-14_0",
+      "file": "chunks/chunk_-14_0.glb",
+      "x": -3500,
+      "z": 0,
+      "bytes": 29468
+    },
+    {
+      "id": "-14_1",
+      "file": "chunks/chunk_-14_1.glb",
+      "x": -3500,
+      "z": 250,
+      "bytes": 58212
+    },
+    {
+      "id": "-14_10",
+      "file": "chunks/chunk_-14_10.glb",
+      "x": -3500,
+      "z": 2500,
+      "bytes": 2212
+    },
+    {
+      "id": "-14_11",
+      "file": "chunks/chunk_-14_11.glb",
+      "x": -3500,
+      "z": 2750,
+      "bytes": 4980
+    },
+    {
+      "id": "-14_12",
+      "file": "chunks/chunk_-14_12.glb",
+      "x": -3500,
+      "z": 3000,
+      "bytes": 10532
+    },
+    {
+      "id": "-14_13",
+      "file": "chunks/chunk_-14_13.glb",
+      "x": -3500,
+      "z": 3250,
+      "bytes": 5868
+    },
+    {
+      "id": "-14_14",
+      "file": "chunks/chunk_-14_14.glb",
+      "x": -3500,
+      "z": 3500,
+      "bytes": 7476
+    },
+    {
+      "id": "-14_2",
+      "file": "chunks/chunk_-14_2.glb",
+      "x": -3500,
+      "z": 500,
+      "bytes": 16920
+    },
+    {
+      "id": "-14_3",
+      "file": "chunks/chunk_-14_3.glb",
+      "x": -3500,
+      "z": 750,
+      "bytes": 3508
+    },
+    {
+      "id": "-14_4",
+      "file": "chunks/chunk_-14_4.glb",
+      "x": -3500,
+      "z": 1000,
+      "bytes": 9024
+    },
+    {
+      "id": "-14_5",
+      "file": "chunks/chunk_-14_5.glb",
+      "x": -3500,
+      "z": 1250,
+      "bytes": 19164
+    },
+    {
+      "id": "-14_6",
+      "file": "chunks/chunk_-14_6.glb",
+      "x": -3500,
+      "z": 1500,
+      "bytes": 19228
+    },
+    {
+      "id": "-14_7",
+      "file": "chunks/chunk_-14_7.glb",
+      "x": -3500,
+      "z": 1750,
+      "bytes": 21196
+    },
+    {
+      "id": "-14_8",
+      "file": "chunks/chunk_-14_8.glb",
+      "x": -3500,
+      "z": 2000,
+      "bytes": 5888
+    },
+    {
+      "id": "-14_9",
+      "file": "chunks/chunk_-14_9.glb",
+      "x": -3500,
+      "z": 2250,
+      "bytes": 2276
+    },
+    {
+      "id": "-15_-1",
+      "file": "chunks/chunk_-15_-1.glb",
+      "x": -3750,
+      "z": -250,
+      "bytes": 13996
+    },
+    {
+      "id": "-15_-10",
+      "file": "chunks/chunk_-15_-10.glb",
+      "x": -3750,
+      "z": -2500,
+      "bytes": 126136
+    },
+    {
+      "id": "-15_-11",
+      "file": "chunks/chunk_-15_-11.glb",
+      "x": -3750,
+      "z": -2750,
+      "bytes": 117048
+    },
+    {
+      "id": "-15_-12",
+      "file": "chunks/chunk_-15_-12.glb",
+      "x": -3750,
+      "z": -3000,
+      "bytes": 159028
+    },
+    {
+      "id": "-15_-13",
+      "file": "chunks/chunk_-15_-13.glb",
+      "x": -3750,
+      "z": -3250,
+      "bytes": 62152
+    },
+    {
+      "id": "-15_-14",
+      "file": "chunks/chunk_-15_-14.glb",
+      "x": -3750,
+      "z": -3500,
+      "bytes": 98672
+    },
+    {
+      "id": "-15_-15",
+      "file": "chunks/chunk_-15_-15.glb",
+      "x": -3750,
+      "z": -3750,
+      "bytes": 128304
+    },
+    {
+      "id": "-15_-2",
+      "file": "chunks/chunk_-15_-2.glb",
+      "x": -3750,
+      "z": -500,
+      "bytes": 43232
+    },
+    {
+      "id": "-15_-3",
+      "file": "chunks/chunk_-15_-3.glb",
+      "x": -3750,
+      "z": -750,
+      "bytes": 48400
+    },
+    {
+      "id": "-15_-4",
+      "file": "chunks/chunk_-15_-4.glb",
+      "x": -3750,
+      "z": -1000,
+      "bytes": 60900
+    },
+    {
+      "id": "-15_-5",
+      "file": "chunks/chunk_-15_-5.glb",
+      "x": -3750,
+      "z": -1250,
+      "bytes": 58644
+    },
+    {
+      "id": "-15_-6",
+      "file": "chunks/chunk_-15_-6.glb",
+      "x": -3750,
+      "z": -1500,
+      "bytes": 84032
+    },
+    {
+      "id": "-15_-7",
+      "file": "chunks/chunk_-15_-7.glb",
+      "x": -3750,
+      "z": -1750,
+      "bytes": 73888
+    },
+    {
+      "id": "-15_-8",
+      "file": "chunks/chunk_-15_-8.glb",
+      "x": -3750,
+      "z": -2000,
+      "bytes": 72828
+    },
+    {
+      "id": "-15_-9",
+      "file": "chunks/chunk_-15_-9.glb",
+      "x": -3750,
+      "z": -2250,
+      "bytes": 154104
+    },
+    {
+      "id": "-15_0",
+      "file": "chunks/chunk_-15_0.glb",
+      "x": -3750,
+      "z": 0,
+      "bytes": 41616
+    },
+    {
+      "id": "-15_1",
+      "file": "chunks/chunk_-15_1.glb",
+      "x": -3750,
+      "z": 250,
+      "bytes": 52160
+    },
+    {
+      "id": "-15_10",
+      "file": "chunks/chunk_-15_10.glb",
+      "x": -3750,
+      "z": 2500,
+      "bytes": 3840
+    },
+    {
+      "id": "-15_11",
+      "file": "chunks/chunk_-15_11.glb",
+      "x": -3750,
+      "z": 2750,
+      "bytes": 10292
+    },
+    {
+      "id": "-15_12",
+      "file": "chunks/chunk_-15_12.glb",
+      "x": -3750,
+      "z": 3000,
+      "bytes": 4224
+    },
+    {
+      "id": "-15_13",
+      "file": "chunks/chunk_-15_13.glb",
+      "x": -3750,
+      "z": 3250,
+      "bytes": 8616
+    },
+    {
+      "id": "-15_14",
+      "file": "chunks/chunk_-15_14.glb",
+      "x": -3750,
+      "z": 3500,
+      "bytes": 14372
+    },
+    {
+      "id": "-15_2",
+      "file": "chunks/chunk_-15_2.glb",
+      "x": -3750,
+      "z": 500,
+      "bytes": 35716
+    },
+    {
+      "id": "-15_3",
+      "file": "chunks/chunk_-15_3.glb",
+      "x": -3750,
+      "z": 750,
+      "bytes": 7360
+    },
+    {
+      "id": "-15_4",
+      "file": "chunks/chunk_-15_4.glb",
+      "x": -3750,
+      "z": 1000,
+      "bytes": 7940
+    },
+    {
+      "id": "-15_5",
+      "file": "chunks/chunk_-15_5.glb",
+      "x": -3750,
+      "z": 1250,
+      "bytes": 22568
+    },
+    {
+      "id": "-15_6",
+      "file": "chunks/chunk_-15_6.glb",
+      "x": -3750,
+      "z": 1500,
+      "bytes": 25344
+    },
+    {
+      "id": "-15_7",
+      "file": "chunks/chunk_-15_7.glb",
+      "x": -3750,
+      "z": 1750,
+      "bytes": 24740
+    },
+    {
+      "id": "-15_8",
+      "file": "chunks/chunk_-15_8.glb",
+      "x": -3750,
+      "z": 2000,
+      "bytes": 4364
+    },
+    {
+      "id": "-15_9",
+      "file": "chunks/chunk_-15_9.glb",
+      "x": -3750,
+      "z": 2250,
+      "bytes": 2108
+    },
+    {
+      "id": "-16_-1",
+      "file": "chunks/chunk_-16_-1.glb",
+      "x": -4000,
+      "z": -250,
+      "bytes": 2548
+    },
+    {
+      "id": "-16_-10",
+      "file": "chunks/chunk_-16_-10.glb",
+      "x": -4000,
+      "z": -2500,
+      "bytes": 89048
+    },
+    {
+      "id": "-16_-11",
+      "file": "chunks/chunk_-16_-11.glb",
+      "x": -4000,
+      "z": -2750,
+      "bytes": 102508
+    },
+    {
+      "id": "-16_-12",
+      "file": "chunks/chunk_-16_-12.glb",
+      "x": -4000,
+      "z": -3000,
+      "bytes": 44932
+    },
+    {
+      "id": "-16_-13",
+      "file": "chunks/chunk_-16_-13.glb",
+      "x": -4000,
+      "z": -3250,
+      "bytes": 82280
+    },
+    {
+      "id": "-16_-14",
+      "file": "chunks/chunk_-16_-14.glb",
+      "x": -4000,
+      "z": -3500,
+      "bytes": 81020
+    },
+    {
+      "id": "-16_-15",
+      "file": "chunks/chunk_-16_-15.glb",
+      "x": -4000,
+      "z": -3750,
+      "bytes": 78620
+    },
+    {
+      "id": "-16_-2",
+      "file": "chunks/chunk_-16_-2.glb",
+      "x": -4000,
+      "z": -500,
+      "bytes": 7560
+    },
+    {
+      "id": "-16_-3",
+      "file": "chunks/chunk_-16_-3.glb",
+      "x": -4000,
+      "z": -750,
+      "bytes": 30284
+    },
+    {
+      "id": "-16_-4",
+      "file": "chunks/chunk_-16_-4.glb",
+      "x": -4000,
+      "z": -1000,
+      "bytes": 62908
+    },
+    {
+      "id": "-16_-5",
+      "file": "chunks/chunk_-16_-5.glb",
+      "x": -4000,
+      "z": -1250,
+      "bytes": 111572
+    },
+    {
+      "id": "-16_-6",
+      "file": "chunks/chunk_-16_-6.glb",
+      "x": -4000,
+      "z": -1500,
+      "bytes": 79840
+    },
+    {
+      "id": "-16_-7",
+      "file": "chunks/chunk_-16_-7.glb",
+      "x": -4000,
+      "z": -1750,
+      "bytes": 77640
+    },
+    {
+      "id": "-16_-8",
+      "file": "chunks/chunk_-16_-8.glb",
+      "x": -4000,
+      "z": -2000,
+      "bytes": 62068
+    },
+    {
+      "id": "-16_-9",
+      "file": "chunks/chunk_-16_-9.glb",
+      "x": -4000,
+      "z": -2250,
+      "bytes": 91304
+    },
+    {
+      "id": "-16_0",
+      "file": "chunks/chunk_-16_0.glb",
+      "x": -4000,
+      "z": 0,
+      "bytes": 20700
+    },
+    {
+      "id": "-16_1",
+      "file": "chunks/chunk_-16_1.glb",
+      "x": -4000,
+      "z": 250,
+      "bytes": 81484
+    },
+    {
+      "id": "-16_10",
+      "file": "chunks/chunk_-16_10.glb",
+      "x": -4000,
+      "z": 2500,
+      "bytes": 4724
+    },
+    {
+      "id": "-16_11",
+      "file": "chunks/chunk_-16_11.glb",
+      "x": -4000,
+      "z": 2750,
+      "bytes": 7244
+    },
+    {
+      "id": "-16_12",
+      "file": "chunks/chunk_-16_12.glb",
+      "x": -4000,
+      "z": 3000,
+      "bytes": 4556
+    },
+    {
+      "id": "-16_13",
+      "file": "chunks/chunk_-16_13.glb",
+      "x": -4000,
+      "z": 3250,
+      "bytes": 5044
+    },
+    {
+      "id": "-16_14",
+      "file": "chunks/chunk_-16_14.glb",
+      "x": -4000,
+      "z": 3500,
+      "bytes": 7952
+    },
+    {
+      "id": "-16_2",
+      "file": "chunks/chunk_-16_2.glb",
+      "x": -4000,
+      "z": 500,
+      "bytes": 84448
+    },
+    {
+      "id": "-16_3",
+      "file": "chunks/chunk_-16_3.glb",
+      "x": -4000,
+      "z": 750,
+      "bytes": 17424
+    },
+    {
+      "id": "-16_4",
+      "file": "chunks/chunk_-16_4.glb",
+      "x": -4000,
+      "z": 1000,
+      "bytes": 15820
+    },
+    {
+      "id": "-16_5",
+      "file": "chunks/chunk_-16_5.glb",
+      "x": -4000,
+      "z": 1250,
+      "bytes": 13184
+    },
+    {
+      "id": "-16_6",
+      "file": "chunks/chunk_-16_6.glb",
+      "x": -4000,
+      "z": 1500,
+      "bytes": 30176
+    },
+    {
+      "id": "-16_7",
+      "file": "chunks/chunk_-16_7.glb",
+      "x": -4000,
+      "z": 1750,
+      "bytes": 20284
+    },
+    {
+      "id": "-16_8",
+      "file": "chunks/chunk_-16_8.glb",
+      "x": -4000,
+      "z": 2000,
+      "bytes": 5760
+    },
+    {
+      "id": "-16_9",
+      "file": "chunks/chunk_-16_9.glb",
+      "x": -4000,
+      "z": 2250,
+      "bytes": 2108
+    },
+    {
+      "id": "-17_-1",
+      "file": "chunks/chunk_-17_-1.glb",
+      "x": -4250,
+      "z": -250,
+      "bytes": 14052
+    },
+    {
+      "id": "-17_-10",
+      "file": "chunks/chunk_-17_-10.glb",
+      "x": -4250,
+      "z": -2500,
+      "bytes": 133804
+    },
+    {
+      "id": "-17_-11",
+      "file": "chunks/chunk_-17_-11.glb",
+      "x": -4250,
+      "z": -2750,
+      "bytes": 27100
+    },
+    {
+      "id": "-17_-12",
+      "file": "chunks/chunk_-17_-12.glb",
+      "x": -4250,
+      "z": -3000,
+      "bytes": 14776
+    },
+    {
+      "id": "-17_-13",
+      "file": "chunks/chunk_-17_-13.glb",
+      "x": -4250,
+      "z": -3250,
+      "bytes": 49844
+    },
+    {
+      "id": "-17_-14",
+      "file": "chunks/chunk_-17_-14.glb",
+      "x": -4250,
+      "z": -3500,
+      "bytes": 42120
+    },
+    {
+      "id": "-17_-15",
+      "file": "chunks/chunk_-17_-15.glb",
+      "x": -4250,
+      "z": -3750,
+      "bytes": 77320
+    },
+    {
+      "id": "-17_-2",
+      "file": "chunks/chunk_-17_-2.glb",
+      "x": -4250,
+      "z": -500,
+      "bytes": 40632
+    },
+    {
+      "id": "-17_-3",
+      "file": "chunks/chunk_-17_-3.glb",
+      "x": -4250,
+      "z": -750,
+      "bytes": 39536
+    },
+    {
+      "id": "-17_-4",
+      "file": "chunks/chunk_-17_-4.glb",
+      "x": -4250,
+      "z": -1000,
+      "bytes": 34176
+    },
+    {
+      "id": "-17_-5",
+      "file": "chunks/chunk_-17_-5.glb",
+      "x": -4250,
+      "z": -1250,
+      "bytes": 50176
+    },
+    {
+      "id": "-17_-6",
+      "file": "chunks/chunk_-17_-6.glb",
+      "x": -4250,
+      "z": -1500,
+      "bytes": 69524
+    },
+    {
+      "id": "-17_-7",
+      "file": "chunks/chunk_-17_-7.glb",
+      "x": -4250,
+      "z": -1750,
+      "bytes": 50284
+    },
+    {
+      "id": "-17_-8",
+      "file": "chunks/chunk_-17_-8.glb",
+      "x": -4250,
+      "z": -2000,
+      "bytes": 29700
+    },
+    {
+      "id": "-17_-9",
+      "file": "chunks/chunk_-17_-9.glb",
+      "x": -4250,
+      "z": -2250,
+      "bytes": 137056
+    },
+    {
+      "id": "-17_0",
+      "file": "chunks/chunk_-17_0.glb",
+      "x": -4250,
+      "z": 0,
+      "bytes": 6896
+    },
+    {
+      "id": "-17_1",
+      "file": "chunks/chunk_-17_1.glb",
+      "x": -4250,
+      "z": 250,
+      "bytes": 6924
+    },
+    {
+      "id": "-17_10",
+      "file": "chunks/chunk_-17_10.glb",
+      "x": -4250,
+      "z": 2500,
+      "bytes": 5172
+    },
+    {
+      "id": "-17_11",
+      "file": "chunks/chunk_-17_11.glb",
+      "x": -4250,
+      "z": 2750,
+      "bytes": 4688
+    },
+    {
+      "id": "-17_12",
+      "file": "chunks/chunk_-17_12.glb",
+      "x": -4250,
+      "z": 3000,
+      "bytes": 6456
+    },
+    {
+      "id": "-17_13",
+      "file": "chunks/chunk_-17_13.glb",
+      "x": -4250,
+      "z": 3250,
+      "bytes": 8504
+    },
+    {
+      "id": "-17_14",
+      "file": "chunks/chunk_-17_14.glb",
+      "x": -4250,
+      "z": 3500,
+      "bytes": 18132
+    },
+    {
+      "id": "-17_2",
+      "file": "chunks/chunk_-17_2.glb",
+      "x": -4250,
+      "z": 500,
+      "bytes": 31132
+    },
+    {
+      "id": "-17_3",
+      "file": "chunks/chunk_-17_3.glb",
+      "x": -4250,
+      "z": 750,
+      "bytes": 18388
+    },
+    {
+      "id": "-17_4",
+      "file": "chunks/chunk_-17_4.glb",
+      "x": -4250,
+      "z": 1000,
+      "bytes": 17556
+    },
+    {
+      "id": "-17_5",
+      "file": "chunks/chunk_-17_5.glb",
+      "x": -4250,
+      "z": 1250,
+      "bytes": 10340
+    },
+    {
+      "id": "-17_6",
+      "file": "chunks/chunk_-17_6.glb",
+      "x": -4250,
+      "z": 1500,
+      "bytes": 17620
+    },
+    {
+      "id": "-17_7",
+      "file": "chunks/chunk_-17_7.glb",
+      "x": -4250,
+      "z": 1750,
+      "bytes": 11348
+    },
+    {
+      "id": "-17_8",
+      "file": "chunks/chunk_-17_8.glb",
+      "x": -4250,
+      "z": 2000,
+      "bytes": 3780
+    },
+    {
+      "id": "-17_9",
+      "file": "chunks/chunk_-17_9.glb",
+      "x": -4250,
+      "z": 2250,
+      "bytes": 2212
+    },
+    {
+      "id": "-1_-1",
+      "file": "chunks/chunk_-1_-1.glb",
+      "x": -250,
+      "z": -250,
+      "bytes": 45888
+    },
+    {
+      "id": "-1_-10",
+      "file": "chunks/chunk_-1_-10.glb",
+      "x": -250,
+      "z": -2500,
+      "bytes": 73312
+    },
+    {
+      "id": "-1_-11",
+      "file": "chunks/chunk_-1_-11.glb",
+      "x": -250,
+      "z": -2750,
+      "bytes": 62064
+    },
+    {
+      "id": "-1_-12",
+      "file": "chunks/chunk_-1_-12.glb",
+      "x": -250,
+      "z": -3000,
+      "bytes": 31804
+    },
+    {
+      "id": "-1_-13",
+      "file": "chunks/chunk_-1_-13.glb",
+      "x": -250,
+      "z": -3250,
+      "bytes": 16912
+    },
+    {
+      "id": "-1_-14",
+      "file": "chunks/chunk_-1_-14.glb",
+      "x": -250,
+      "z": -3500,
+      "bytes": 38220
+    },
+    {
+      "id": "-1_-15",
+      "file": "chunks/chunk_-1_-15.glb",
+      "x": -250,
+      "z": -3750,
+      "bytes": 35588
+    },
+    {
+      "id": "-1_-2",
+      "file": "chunks/chunk_-1_-2.glb",
+      "x": -250,
+      "z": -500,
+      "bytes": 21256
+    },
+    {
+      "id": "-1_-3",
+      "file": "chunks/chunk_-1_-3.glb",
+      "x": -250,
+      "z": -750,
+      "bytes": 7180
+    },
+    {
+      "id": "-1_-4",
+      "file": "chunks/chunk_-1_-4.glb",
+      "x": -250,
+      "z": -1000,
+      "bytes": 38536
+    },
+    {
+      "id": "-1_-5",
+      "file": "chunks/chunk_-1_-5.glb",
+      "x": -250,
+      "z": -1250,
+      "bytes": 34356
+    },
+    {
+      "id": "-1_-6",
+      "file": "chunks/chunk_-1_-6.glb",
+      "x": -250,
+      "z": -1500,
+      "bytes": 38152
+    },
+    {
+      "id": "-1_-7",
+      "file": "chunks/chunk_-1_-7.glb",
+      "x": -250,
+      "z": -1750,
+      "bytes": 41296
+    },
+    {
+      "id": "-1_-8",
+      "file": "chunks/chunk_-1_-8.glb",
+      "x": -250,
+      "z": -2000,
+      "bytes": 28804
+    },
+    {
+      "id": "-1_-9",
+      "file": "chunks/chunk_-1_-9.glb",
+      "x": -250,
+      "z": -2250,
+      "bytes": 9784
+    },
+    {
+      "id": "-1_0",
+      "file": "chunks/chunk_-1_0.glb",
+      "x": -250,
+      "z": 0,
+      "bytes": 12160
+    },
+    {
+      "id": "-1_1",
+      "file": "chunks/chunk_-1_1.glb",
+      "x": -250,
+      "z": 250,
+      "bytes": 2104
+    },
+    {
+      "id": "-1_10",
+      "file": "chunks/chunk_-1_10.glb",
+      "x": -250,
+      "z": 2500,
+      "bytes": 14304
+    },
+    {
+      "id": "-1_11",
+      "file": "chunks/chunk_-1_11.glb",
+      "x": -250,
+      "z": 2750,
+      "bytes": 4884
+    },
+    {
+      "id": "-1_12",
+      "file": "chunks/chunk_-1_12.glb",
+      "x": -250,
+      "z": 3000,
+      "bytes": 2136
+    },
+    {
+      "id": "-1_13",
+      "file": "chunks/chunk_-1_13.glb",
+      "x": -250,
+      "z": 3250,
+      "bytes": 5340
+    },
+    {
+      "id": "-1_14",
+      "file": "chunks/chunk_-1_14.glb",
+      "x": -250,
+      "z": 3500,
+      "bytes": 28692
+    },
+    {
+      "id": "-1_2",
+      "file": "chunks/chunk_-1_2.glb",
+      "x": -250,
+      "z": 500,
+      "bytes": 2120
+    },
+    {
+      "id": "-1_3",
+      "file": "chunks/chunk_-1_3.glb",
+      "x": -250,
+      "z": 750,
+      "bytes": 1964
+    },
+    {
+      "id": "-1_4",
+      "file": "chunks/chunk_-1_4.glb",
+      "x": -250,
+      "z": 1000,
+      "bytes": 10680
+    },
+    {
+      "id": "-1_5",
+      "file": "chunks/chunk_-1_5.glb",
+      "x": -250,
+      "z": 1250,
+      "bytes": 23344
+    },
+    {
+      "id": "-1_6",
+      "file": "chunks/chunk_-1_6.glb",
+      "x": -250,
+      "z": 1500,
+      "bytes": 22328
+    },
+    {
+      "id": "-1_7",
+      "file": "chunks/chunk_-1_7.glb",
+      "x": -250,
+      "z": 1750,
+      "bytes": 27240
+    },
+    {
+      "id": "-1_8",
+      "file": "chunks/chunk_-1_8.glb",
+      "x": -250,
+      "z": 2000,
+      "bytes": 67160
+    },
+    {
+      "id": "-1_9",
+      "file": "chunks/chunk_-1_9.glb",
+      "x": -250,
+      "z": 2250,
+      "bytes": 22476
+    },
+    {
+      "id": "-2_-1",
+      "file": "chunks/chunk_-2_-1.glb",
+      "x": -500,
+      "z": -250,
+      "bytes": 26792
+    },
+    {
+      "id": "-2_-10",
+      "file": "chunks/chunk_-2_-10.glb",
+      "x": -500,
+      "z": -2500,
+      "bytes": 36204
+    },
+    {
+      "id": "-2_-11",
+      "file": "chunks/chunk_-2_-11.glb",
+      "x": -500,
+      "z": -2750,
+      "bytes": 27052
+    },
+    {
+      "id": "-2_-12",
+      "file": "chunks/chunk_-2_-12.glb",
+      "x": -500,
+      "z": -3000,
+      "bytes": 8836
+    },
+    {
+      "id": "-2_-13",
+      "file": "chunks/chunk_-2_-13.glb",
+      "x": -500,
+      "z": -3250,
+      "bytes": 16780
+    },
+    {
+      "id": "-2_-14",
+      "file": "chunks/chunk_-2_-14.glb",
+      "x": -500,
+      "z": -3500,
+      "bytes": 27904
+    },
+    {
+      "id": "-2_-15",
+      "file": "chunks/chunk_-2_-15.glb",
+      "x": -500,
+      "z": -3750,
+      "bytes": 41184
+    },
+    {
+      "id": "-2_-2",
+      "file": "chunks/chunk_-2_-2.glb",
+      "x": -500,
+      "z": -500,
+      "bytes": 86708
+    },
+    {
+      "id": "-2_-3",
+      "file": "chunks/chunk_-2_-3.glb",
+      "x": -500,
+      "z": -750,
+      "bytes": 66924
+    },
+    {
+      "id": "-2_-4",
+      "file": "chunks/chunk_-2_-4.glb",
+      "x": -500,
+      "z": -1000,
+      "bytes": 91796
+    },
+    {
+      "id": "-2_-5",
+      "file": "chunks/chunk_-2_-5.glb",
+      "x": -500,
+      "z": -1250,
+      "bytes": 40692
+    },
+    {
+      "id": "-2_-6",
+      "file": "chunks/chunk_-2_-6.glb",
+      "x": -500,
+      "z": -1500,
+      "bytes": 90856
+    },
+    {
+      "id": "-2_-7",
+      "file": "chunks/chunk_-2_-7.glb",
+      "x": -500,
+      "z": -1750,
+      "bytes": 109428
+    },
+    {
+      "id": "-2_-8",
+      "file": "chunks/chunk_-2_-8.glb",
+      "x": -500,
+      "z": -2000,
+      "bytes": 82900
+    },
+    {
+      "id": "-2_-9",
+      "file": "chunks/chunk_-2_-9.glb",
+      "x": -500,
+      "z": -2250,
+      "bytes": 27912
+    },
+    {
+      "id": "-2_0",
+      "file": "chunks/chunk_-2_0.glb",
+      "x": -500,
+      "z": 0,
+      "bytes": 45160
+    },
+    {
+      "id": "-2_1",
+      "file": "chunks/chunk_-2_1.glb",
+      "x": -500,
+      "z": 250,
+      "bytes": 18708
+    },
+    {
+      "id": "-2_10",
+      "file": "chunks/chunk_-2_10.glb",
+      "x": -500,
+      "z": 2500,
+      "bytes": 50308
+    },
+    {
+      "id": "-2_11",
+      "file": "chunks/chunk_-2_11.glb",
+      "x": -500,
+      "z": 2750,
+      "bytes": 14188
+    },
+    {
+      "id": "-2_12",
+      "file": "chunks/chunk_-2_12.glb",
+      "x": -500,
+      "z": 3000,
+      "bytes": 10148
+    },
+    {
+      "id": "-2_13",
+      "file": "chunks/chunk_-2_13.glb",
+      "x": -500,
+      "z": 3250,
+      "bytes": 34288
+    },
+    {
+      "id": "-2_14",
+      "file": "chunks/chunk_-2_14.glb",
+      "x": -500,
+      "z": 3500,
+      "bytes": 45464
+    },
+    {
+      "id": "-2_2",
+      "file": "chunks/chunk_-2_2.glb",
+      "x": -500,
+      "z": 500,
+      "bytes": 2212
+    },
+    {
+      "id": "-2_3",
+      "file": "chunks/chunk_-2_3.glb",
+      "x": -500,
+      "z": 750,
+      "bytes": 2116
+    },
+    {
+      "id": "-2_4",
+      "file": "chunks/chunk_-2_4.glb",
+      "x": -500,
+      "z": 1000,
+      "bytes": 6196
+    },
+    {
+      "id": "-2_5",
+      "file": "chunks/chunk_-2_5.glb",
+      "x": -500,
+      "z": 1250,
+      "bytes": 16420
+    },
+    {
+      "id": "-2_6",
+      "file": "chunks/chunk_-2_6.glb",
+      "x": -500,
+      "z": 1500,
+      "bytes": 13188
+    },
+    {
+      "id": "-2_7",
+      "file": "chunks/chunk_-2_7.glb",
+      "x": -500,
+      "z": 1750,
+      "bytes": 13288
+    },
+    {
+      "id": "-2_8",
+      "file": "chunks/chunk_-2_8.glb",
+      "x": -500,
+      "z": 2000,
+      "bytes": 12080
+    },
+    {
+      "id": "-2_9",
+      "file": "chunks/chunk_-2_9.glb",
+      "x": -500,
+      "z": 2250,
+      "bytes": 26856
+    },
+    {
+      "id": "-3_-1",
+      "file": "chunks/chunk_-3_-1.glb",
+      "x": -750,
+      "z": -250,
+      "bytes": 48476
+    },
+    {
+      "id": "-3_-10",
+      "file": "chunks/chunk_-3_-10.glb",
+      "x": -750,
+      "z": -2500,
+      "bytes": 131768
+    },
+    {
+      "id": "-3_-11",
+      "file": "chunks/chunk_-3_-11.glb",
+      "x": -750,
+      "z": -2750,
+      "bytes": 39168
+    },
+    {
+      "id": "-3_-12",
+      "file": "chunks/chunk_-3_-12.glb",
+      "x": -750,
+      "z": -3000,
+      "bytes": 16632
+    },
+    {
+      "id": "-3_-13",
+      "file": "chunks/chunk_-3_-13.glb",
+      "x": -750,
+      "z": -3250,
+      "bytes": 16004
+    },
+    {
+      "id": "-3_-14",
+      "file": "chunks/chunk_-3_-14.glb",
+      "x": -750,
+      "z": -3500,
+      "bytes": 34080
+    },
+    {
+      "id": "-3_-15",
+      "file": "chunks/chunk_-3_-15.glb",
+      "x": -750,
+      "z": -3750,
+      "bytes": 57676
+    },
+    {
+      "id": "-3_-2",
+      "file": "chunks/chunk_-3_-2.glb",
+      "x": -750,
+      "z": -500,
+      "bytes": 87000
+    },
+    {
+      "id": "-3_-3",
+      "file": "chunks/chunk_-3_-3.glb",
+      "x": -750,
+      "z": -750,
+      "bytes": 77504
+    },
+    {
+      "id": "-3_-4",
+      "file": "chunks/chunk_-3_-4.glb",
+      "x": -750,
+      "z": -1000,
+      "bytes": 82268
+    },
+    {
+      "id": "-3_-5",
+      "file": "chunks/chunk_-3_-5.glb",
+      "x": -750,
+      "z": -1250,
+      "bytes": 90752
+    },
+    {
+      "id": "-3_-6",
+      "file": "chunks/chunk_-3_-6.glb",
+      "x": -750,
+      "z": -1500,
+      "bytes": 100036
+    },
+    {
+      "id": "-3_-7",
+      "file": "chunks/chunk_-3_-7.glb",
+      "x": -750,
+      "z": -1750,
+      "bytes": 118472
+    },
+    {
+      "id": "-3_-8",
+      "file": "chunks/chunk_-3_-8.glb",
+      "x": -750,
+      "z": -2000,
+      "bytes": 150348
+    },
+    {
+      "id": "-3_-9",
+      "file": "chunks/chunk_-3_-9.glb",
+      "x": -750,
+      "z": -2250,
+      "bytes": 135192
+    },
+    {
+      "id": "-3_0",
+      "file": "chunks/chunk_-3_0.glb",
+      "x": -750,
+      "z": 0,
+      "bytes": 55668
+    },
+    {
+      "id": "-3_1",
+      "file": "chunks/chunk_-3_1.glb",
+      "x": -750,
+      "z": 250,
+      "bytes": 46948
+    },
+    {
+      "id": "-3_10",
+      "file": "chunks/chunk_-3_10.glb",
+      "x": -750,
+      "z": 2500,
+      "bytes": 18704
+    },
+    {
+      "id": "-3_11",
+      "file": "chunks/chunk_-3_11.glb",
+      "x": -750,
+      "z": 2750,
+      "bytes": 17772
+    },
+    {
+      "id": "-3_12",
+      "file": "chunks/chunk_-3_12.glb",
+      "x": -750,
+      "z": 3000,
+      "bytes": 27784
+    },
+    {
+      "id": "-3_13",
+      "file": "chunks/chunk_-3_13.glb",
+      "x": -750,
+      "z": 3250,
+      "bytes": 42580
+    },
+    {
+      "id": "-3_14",
+      "file": "chunks/chunk_-3_14.glb",
+      "x": -750,
+      "z": 3500,
+      "bytes": 41004
+    },
+    {
+      "id": "-3_2",
+      "file": "chunks/chunk_-3_2.glb",
+      "x": -750,
+      "z": 500,
+      "bytes": 17500
+    },
+    {
+      "id": "-3_3",
+      "file": "chunks/chunk_-3_3.glb",
+      "x": -750,
+      "z": 750,
+      "bytes": 1908
+    },
+    {
+      "id": "-3_4",
+      "file": "chunks/chunk_-3_4.glb",
+      "x": -750,
+      "z": 1000,
+      "bytes": 2120
+    },
+    {
+      "id": "-3_5",
+      "file": "chunks/chunk_-3_5.glb",
+      "x": -750,
+      "z": 1250,
+      "bytes": 2228
+    },
+    {
+      "id": "-3_6",
+      "file": "chunks/chunk_-3_6.glb",
+      "x": -750,
+      "z": 1500,
+      "bytes": 6400
+    },
+    {
+      "id": "-3_7",
+      "file": "chunks/chunk_-3_7.glb",
+      "x": -750,
+      "z": 1750,
+      "bytes": 12000
+    },
+    {
+      "id": "-3_8",
+      "file": "chunks/chunk_-3_8.glb",
+      "x": -750,
+      "z": 2000,
+      "bytes": 20100
+    },
+    {
+      "id": "-3_9",
+      "file": "chunks/chunk_-3_9.glb",
+      "x": -750,
+      "z": 2250,
+      "bytes": 17908
+    },
+    {
+      "id": "-4_-1",
+      "file": "chunks/chunk_-4_-1.glb",
+      "x": -1000,
+      "z": -250,
+      "bytes": 55476
+    },
+    {
+      "id": "-4_-10",
+      "file": "chunks/chunk_-4_-10.glb",
+      "x": -1000,
+      "z": -2500,
+      "bytes": 60224
+    },
+    {
+      "id": "-4_-11",
+      "file": "chunks/chunk_-4_-11.glb",
+      "x": -1000,
+      "z": -2750,
+      "bytes": 28584
+    },
+    {
+      "id": "-4_-12",
+      "file": "chunks/chunk_-4_-12.glb",
+      "x": -1000,
+      "z": -3000,
+      "bytes": 30828
+    },
+    {
+      "id": "-4_-13",
+      "file": "chunks/chunk_-4_-13.glb",
+      "x": -1000,
+      "z": -3250,
+      "bytes": 21692
+    },
+    {
+      "id": "-4_-14",
+      "file": "chunks/chunk_-4_-14.glb",
+      "x": -1000,
+      "z": -3500,
+      "bytes": 14724
+    },
+    {
+      "id": "-4_-15",
+      "file": "chunks/chunk_-4_-15.glb",
+      "x": -1000,
+      "z": -3750,
+      "bytes": 23624
+    },
+    {
+      "id": "-4_-2",
+      "file": "chunks/chunk_-4_-2.glb",
+      "x": -1000,
+      "z": -500,
+      "bytes": 99072
+    },
+    {
+      "id": "-4_-3",
+      "file": "chunks/chunk_-4_-3.glb",
+      "x": -1000,
+      "z": -750,
+      "bytes": 129952
+    },
+    {
+      "id": "-4_-4",
+      "file": "chunks/chunk_-4_-4.glb",
+      "x": -1000,
+      "z": -1000,
+      "bytes": 134244
+    },
+    {
+      "id": "-4_-5",
+      "file": "chunks/chunk_-4_-5.glb",
+      "x": -1000,
+      "z": -1250,
+      "bytes": 116172
+    },
+    {
+      "id": "-4_-6",
+      "file": "chunks/chunk_-4_-6.glb",
+      "x": -1000,
+      "z": -1500,
+      "bytes": 106636
+    },
+    {
+      "id": "-4_-7",
+      "file": "chunks/chunk_-4_-7.glb",
+      "x": -1000,
+      "z": -1750,
+      "bytes": 143020
+    },
+    {
+      "id": "-4_-8",
+      "file": "chunks/chunk_-4_-8.glb",
+      "x": -1000,
+      "z": -2000,
+      "bytes": 103688
+    },
+    {
+      "id": "-4_-9",
+      "file": "chunks/chunk_-4_-9.glb",
+      "x": -1000,
+      "z": -2250,
+      "bytes": 70736
+    },
+    {
+      "id": "-4_0",
+      "file": "chunks/chunk_-4_0.glb",
+      "x": -1000,
+      "z": 0,
+      "bytes": 88596
+    },
+    {
+      "id": "-4_1",
+      "file": "chunks/chunk_-4_1.glb",
+      "x": -1000,
+      "z": 250,
+      "bytes": 84400
+    },
+    {
+      "id": "-4_10",
+      "file": "chunks/chunk_-4_10.glb",
+      "x": -1000,
+      "z": 2500,
+      "bytes": 61740
+    },
+    {
+      "id": "-4_11",
+      "file": "chunks/chunk_-4_11.glb",
+      "x": -1000,
+      "z": 2750,
+      "bytes": 48328
+    },
+    {
+      "id": "-4_12",
+      "file": "chunks/chunk_-4_12.glb",
+      "x": -1000,
+      "z": 3000,
+      "bytes": 45884
+    },
+    {
+      "id": "-4_13",
+      "file": "chunks/chunk_-4_13.glb",
+      "x": -1000,
+      "z": 3250,
+      "bytes": 42612
+    },
+    {
+      "id": "-4_14",
+      "file": "chunks/chunk_-4_14.glb",
+      "x": -1000,
+      "z": 3500,
+      "bytes": 30412
+    },
+    {
+      "id": "-4_2",
+      "file": "chunks/chunk_-4_2.glb",
+      "x": -1000,
+      "z": 500,
+      "bytes": 56988
+    },
+    {
+      "id": "-4_3",
+      "file": "chunks/chunk_-4_3.glb",
+      "x": -1000,
+      "z": 750,
+      "bytes": 10176
+    },
+    {
+      "id": "-4_4",
+      "file": "chunks/chunk_-4_4.glb",
+      "x": -1000,
+      "z": 1000,
+      "bytes": 7088
+    },
+    {
+      "id": "-4_5",
+      "file": "chunks/chunk_-4_5.glb",
+      "x": -1000,
+      "z": 1250,
+      "bytes": 2380
+    },
+    {
+      "id": "-4_6",
+      "file": "chunks/chunk_-4_6.glb",
+      "x": -1000,
+      "z": 1500,
+      "bytes": 3888
+    },
+    {
+      "id": "-4_7",
+      "file": "chunks/chunk_-4_7.glb",
+      "x": -1000,
+      "z": 1750,
+      "bytes": 5972
+    },
+    {
+      "id": "-4_8",
+      "file": "chunks/chunk_-4_8.glb",
+      "x": -1000,
+      "z": 2000,
+      "bytes": 23148
+    },
+    {
+      "id": "-4_9",
+      "file": "chunks/chunk_-4_9.glb",
+      "x": -1000,
+      "z": 2250,
+      "bytes": 24464
+    },
+    {
+      "id": "-5_-1",
+      "file": "chunks/chunk_-5_-1.glb",
+      "x": -1250,
+      "z": -250,
+      "bytes": 119808
+    },
+    {
+      "id": "-5_-10",
+      "file": "chunks/chunk_-5_-10.glb",
+      "x": -1250,
+      "z": -2500,
+      "bytes": 85932
+    },
+    {
+      "id": "-5_-11",
+      "file": "chunks/chunk_-5_-11.glb",
+      "x": -1250,
+      "z": -2750,
+      "bytes": 35136
+    },
+    {
+      "id": "-5_-12",
+      "file": "chunks/chunk_-5_-12.glb",
+      "x": -1250,
+      "z": -3000,
+      "bytes": 45324
+    },
+    {
+      "id": "-5_-13",
+      "file": "chunks/chunk_-5_-13.glb",
+      "x": -1250,
+      "z": -3250,
+      "bytes": 40088
+    },
+    {
+      "id": "-5_-14",
+      "file": "chunks/chunk_-5_-14.glb",
+      "x": -1250,
+      "z": -3500,
+      "bytes": 14416
+    },
+    {
+      "id": "-5_-15",
+      "file": "chunks/chunk_-5_-15.glb",
+      "x": -1250,
+      "z": -3750,
+      "bytes": 8384
+    },
+    {
+      "id": "-5_-2",
+      "file": "chunks/chunk_-5_-2.glb",
+      "x": -1250,
+      "z": -500,
+      "bytes": 117716
+    },
+    {
+      "id": "-5_-3",
+      "file": "chunks/chunk_-5_-3.glb",
+      "x": -1250,
+      "z": -750,
+      "bytes": 144912
+    },
+    {
+      "id": "-5_-4",
+      "file": "chunks/chunk_-5_-4.glb",
+      "x": -1250,
+      "z": -1000,
+      "bytes": 146848
+    },
+    {
+      "id": "-5_-5",
+      "file": "chunks/chunk_-5_-5.glb",
+      "x": -1250,
+      "z": -1250,
+      "bytes": 144768
+    },
+    {
+      "id": "-5_-6",
+      "file": "chunks/chunk_-5_-6.glb",
+      "x": -1250,
+      "z": -1500,
+      "bytes": 115780
+    },
+    {
+      "id": "-5_-7",
+      "file": "chunks/chunk_-5_-7.glb",
+      "x": -1250,
+      "z": -1750,
+      "bytes": 113900
+    },
+    {
+      "id": "-5_-8",
+      "file": "chunks/chunk_-5_-8.glb",
+      "x": -1250,
+      "z": -2000,
+      "bytes": 156012
+    },
+    {
+      "id": "-5_-9",
+      "file": "chunks/chunk_-5_-9.glb",
+      "x": -1250,
+      "z": -2250,
+      "bytes": 82352
+    },
+    {
+      "id": "-5_0",
+      "file": "chunks/chunk_-5_0.glb",
+      "x": -1250,
+      "z": 0,
+      "bytes": 96048
+    },
+    {
+      "id": "-5_1",
+      "file": "chunks/chunk_-5_1.glb",
+      "x": -1250,
+      "z": 250,
+      "bytes": 144828
+    },
+    {
+      "id": "-5_10",
+      "file": "chunks/chunk_-5_10.glb",
+      "x": -1250,
+      "z": 2500,
+      "bytes": 84520
+    },
+    {
+      "id": "-5_11",
+      "file": "chunks/chunk_-5_11.glb",
+      "x": -1250,
+      "z": 2750,
+      "bytes": 75816
+    },
+    {
+      "id": "-5_12",
+      "file": "chunks/chunk_-5_12.glb",
+      "x": -1250,
+      "z": 3000,
+      "bytes": 63076
+    },
+    {
+      "id": "-5_13",
+      "file": "chunks/chunk_-5_13.glb",
+      "x": -1250,
+      "z": 3250,
+      "bytes": 75796
+    },
+    {
+      "id": "-5_14",
+      "file": "chunks/chunk_-5_14.glb",
+      "x": -1250,
+      "z": 3500,
+      "bytes": 104172
+    },
+    {
+      "id": "-5_2",
+      "file": "chunks/chunk_-5_2.glb",
+      "x": -1250,
+      "z": 500,
+      "bytes": 86944
+    },
+    {
+      "id": "-5_3",
+      "file": "chunks/chunk_-5_3.glb",
+      "x": -1250,
+      "z": 750,
+      "bytes": 24748
+    },
+    {
+      "id": "-5_4",
+      "file": "chunks/chunk_-5_4.glb",
+      "x": -1250,
+      "z": 1000,
+      "bytes": 30632
+    },
+    {
+      "id": "-5_5",
+      "file": "chunks/chunk_-5_5.glb",
+      "x": -1250,
+      "z": 1250,
+      "bytes": 13496
+    },
+    {
+      "id": "-5_6",
+      "file": "chunks/chunk_-5_6.glb",
+      "x": -1250,
+      "z": 1500,
+      "bytes": 4268
+    },
+    {
+      "id": "-5_7",
+      "file": "chunks/chunk_-5_7.glb",
+      "x": -1250,
+      "z": 1750,
+      "bytes": 2116
+    },
+    {
+      "id": "-5_8",
+      "file": "chunks/chunk_-5_8.glb",
+      "x": -1250,
+      "z": 2000,
+      "bytes": 5480
+    },
+    {
+      "id": "-5_9",
+      "file": "chunks/chunk_-5_9.glb",
+      "x": -1250,
+      "z": 2250,
+      "bytes": 32516
+    },
+    {
+      "id": "-6_-1",
+      "file": "chunks/chunk_-6_-1.glb",
+      "x": -1500,
+      "z": -250,
+      "bytes": 158452
+    },
+    {
+      "id": "-6_-10",
+      "file": "chunks/chunk_-6_-10.glb",
+      "x": -1500,
+      "z": -2500,
+      "bytes": 65796
+    },
+    {
+      "id": "-6_-11",
+      "file": "chunks/chunk_-6_-11.glb",
+      "x": -1500,
+      "z": -2750,
+      "bytes": 97600
+    },
+    {
+      "id": "-6_-12",
+      "file": "chunks/chunk_-6_-12.glb",
+      "x": -1500,
+      "z": -3000,
+      "bytes": 50000
+    },
+    {
+      "id": "-6_-13",
+      "file": "chunks/chunk_-6_-13.glb",
+      "x": -1500,
+      "z": -3250,
+      "bytes": 86336
+    },
+    {
+      "id": "-6_-14",
+      "file": "chunks/chunk_-6_-14.glb",
+      "x": -1500,
+      "z": -3500,
+      "bytes": 33124
+    },
+    {
+      "id": "-6_-15",
+      "file": "chunks/chunk_-6_-15.glb",
+      "x": -1500,
+      "z": -3750,
+      "bytes": 33352
+    },
+    {
+      "id": "-6_-2",
+      "file": "chunks/chunk_-6_-2.glb",
+      "x": -1500,
+      "z": -500,
+      "bytes": 169552
+    },
+    {
+      "id": "-6_-3",
+      "file": "chunks/chunk_-6_-3.glb",
+      "x": -1500,
+      "z": -750,
+      "bytes": 145644
+    },
+    {
+      "id": "-6_-4",
+      "file": "chunks/chunk_-6_-4.glb",
+      "x": -1500,
+      "z": -1000,
+      "bytes": 122436
+    },
+    {
+      "id": "-6_-5",
+      "file": "chunks/chunk_-6_-5.glb",
+      "x": -1500,
+      "z": -1250,
+      "bytes": 122592
+    },
+    {
+      "id": "-6_-6",
+      "file": "chunks/chunk_-6_-6.glb",
+      "x": -1500,
+      "z": -1500,
+      "bytes": 135312
+    },
+    {
+      "id": "-6_-7",
+      "file": "chunks/chunk_-6_-7.glb",
+      "x": -1500,
+      "z": -1750,
+      "bytes": 124324
+    },
+    {
+      "id": "-6_-8",
+      "file": "chunks/chunk_-6_-8.glb",
+      "x": -1500,
+      "z": -2000,
+      "bytes": 139852
+    },
+    {
+      "id": "-6_-9",
+      "file": "chunks/chunk_-6_-9.glb",
+      "x": -1500,
+      "z": -2250,
+      "bytes": 108300
+    },
+    {
+      "id": "-6_0",
+      "file": "chunks/chunk_-6_0.glb",
+      "x": -1500,
+      "z": 0,
+      "bytes": 161276
+    },
+    {
+      "id": "-6_1",
+      "file": "chunks/chunk_-6_1.glb",
+      "x": -1500,
+      "z": 250,
+      "bytes": 151124
+    },
+    {
+      "id": "-6_10",
+      "file": "chunks/chunk_-6_10.glb",
+      "x": -1500,
+      "z": 2500,
+      "bytes": 44100
+    },
+    {
+      "id": "-6_11",
+      "file": "chunks/chunk_-6_11.glb",
+      "x": -1500,
+      "z": 2750,
+      "bytes": 90400
+    },
+    {
+      "id": "-6_12",
+      "file": "chunks/chunk_-6_12.glb",
+      "x": -1500,
+      "z": 3000,
+      "bytes": 102712
+    },
+    {
+      "id": "-6_13",
+      "file": "chunks/chunk_-6_13.glb",
+      "x": -1500,
+      "z": 3250,
+      "bytes": 95456
+    },
+    {
+      "id": "-6_14",
+      "file": "chunks/chunk_-6_14.glb",
+      "x": -1500,
+      "z": 3500,
+      "bytes": 96968
+    },
+    {
+      "id": "-6_2",
+      "file": "chunks/chunk_-6_2.glb",
+      "x": -1500,
+      "z": 500,
+      "bytes": 89584
+    },
+    {
+      "id": "-6_3",
+      "file": "chunks/chunk_-6_3.glb",
+      "x": -1500,
+      "z": 750,
+      "bytes": 77448
+    },
+    {
+      "id": "-6_4",
+      "file": "chunks/chunk_-6_4.glb",
+      "x": -1500,
+      "z": 1000,
+      "bytes": 36900
+    },
+    {
+      "id": "-6_5",
+      "file": "chunks/chunk_-6_5.glb",
+      "x": -1500,
+      "z": 1250,
+      "bytes": 20712
+    },
+    {
+      "id": "-6_6",
+      "file": "chunks/chunk_-6_6.glb",
+      "x": -1500,
+      "z": 1500,
+      "bytes": 17868
+    },
+    {
+      "id": "-6_7",
+      "file": "chunks/chunk_-6_7.glb",
+      "x": -1500,
+      "z": 1750,
+      "bytes": 2412
+    },
+    {
+      "id": "-6_8",
+      "file": "chunks/chunk_-6_8.glb",
+      "x": -1500,
+      "z": 2000,
+      "bytes": 2112
+    },
+    {
+      "id": "-6_9",
+      "file": "chunks/chunk_-6_9.glb",
+      "x": -1500,
+      "z": 2250,
+      "bytes": 24600
+    },
+    {
+      "id": "-7_-1",
+      "file": "chunks/chunk_-7_-1.glb",
+      "x": -1750,
+      "z": -250,
+      "bytes": 163452
+    },
+    {
+      "id": "-7_-10",
+      "file": "chunks/chunk_-7_-10.glb",
+      "x": -1750,
+      "z": -2500,
+      "bytes": 101468
+    },
+    {
+      "id": "-7_-11",
+      "file": "chunks/chunk_-7_-11.glb",
+      "x": -1750,
+      "z": -2750,
+      "bytes": 141664
+    },
+    {
+      "id": "-7_-12",
+      "file": "chunks/chunk_-7_-12.glb",
+      "x": -1750,
+      "z": -3000,
+      "bytes": 83160
+    },
+    {
+      "id": "-7_-13",
+      "file": "chunks/chunk_-7_-13.glb",
+      "x": -1750,
+      "z": -3250,
+      "bytes": 75468
+    },
+    {
+      "id": "-7_-14",
+      "file": "chunks/chunk_-7_-14.glb",
+      "x": -1750,
+      "z": -3500,
+      "bytes": 29680
+    },
+    {
+      "id": "-7_-15",
+      "file": "chunks/chunk_-7_-15.glb",
+      "x": -1750,
+      "z": -3750,
+      "bytes": 53896
+    },
+    {
+      "id": "-7_-2",
+      "file": "chunks/chunk_-7_-2.glb",
+      "x": -1750,
+      "z": -500,
+      "bytes": 147136
+    },
+    {
+      "id": "-7_-3",
+      "file": "chunks/chunk_-7_-3.glb",
+      "x": -1750,
+      "z": -750,
+      "bytes": 133180
+    },
+    {
+      "id": "-7_-4",
+      "file": "chunks/chunk_-7_-4.glb",
+      "x": -1750,
+      "z": -1000,
+      "bytes": 125776
+    },
+    {
+      "id": "-7_-5",
+      "file": "chunks/chunk_-7_-5.glb",
+      "x": -1750,
+      "z": -1250,
+      "bytes": 117172
+    },
+    {
+      "id": "-7_-6",
+      "file": "chunks/chunk_-7_-6.glb",
+      "x": -1750,
+      "z": -1500,
+      "bytes": 78308
+    },
+    {
+      "id": "-7_-7",
+      "file": "chunks/chunk_-7_-7.glb",
+      "x": -1750,
+      "z": -1750,
+      "bytes": 105016
+    },
+    {
+      "id": "-7_-8",
+      "file": "chunks/chunk_-7_-8.glb",
+      "x": -1750,
+      "z": -2000,
+      "bytes": 152296
+    },
+    {
+      "id": "-7_-9",
+      "file": "chunks/chunk_-7_-9.glb",
+      "x": -1750,
+      "z": -2250,
+      "bytes": 101236
+    },
+    {
+      "id": "-7_0",
+      "file": "chunks/chunk_-7_0.glb",
+      "x": -1750,
+      "z": 0,
+      "bytes": 147340
+    },
+    {
+      "id": "-7_1",
+      "file": "chunks/chunk_-7_1.glb",
+      "x": -1750,
+      "z": 250,
+      "bytes": 179988
+    },
+    {
+      "id": "-7_10",
+      "file": "chunks/chunk_-7_10.glb",
+      "x": -1750,
+      "z": 2500,
+      "bytes": 21564
+    },
+    {
+      "id": "-7_11",
+      "file": "chunks/chunk_-7_11.glb",
+      "x": -1750,
+      "z": 2750,
+      "bytes": 58156
+    },
+    {
+      "id": "-7_12",
+      "file": "chunks/chunk_-7_12.glb",
+      "x": -1750,
+      "z": 3000,
+      "bytes": 82284
+    },
+    {
+      "id": "-7_13",
+      "file": "chunks/chunk_-7_13.glb",
+      "x": -1750,
+      "z": 3250,
+      "bytes": 109612
+    },
+    {
+      "id": "-7_14",
+      "file": "chunks/chunk_-7_14.glb",
+      "x": -1750,
+      "z": 3500,
+      "bytes": 117640
+    },
+    {
+      "id": "-7_2",
+      "file": "chunks/chunk_-7_2.glb",
+      "x": -1750,
+      "z": 500,
+      "bytes": 162004
+    },
+    {
+      "id": "-7_3",
+      "file": "chunks/chunk_-7_3.glb",
+      "x": -1750,
+      "z": 750,
+      "bytes": 84584
+    },
+    {
+      "id": "-7_4",
+      "file": "chunks/chunk_-7_4.glb",
+      "x": -1750,
+      "z": 1000,
+      "bytes": 29148
+    },
+    {
+      "id": "-7_5",
+      "file": "chunks/chunk_-7_5.glb",
+      "x": -1750,
+      "z": 1250,
+      "bytes": 11812
+    },
+    {
+      "id": "-7_6",
+      "file": "chunks/chunk_-7_6.glb",
+      "x": -1750,
+      "z": 1500,
+      "bytes": 24432
+    },
+    {
+      "id": "-7_7",
+      "file": "chunks/chunk_-7_7.glb",
+      "x": -1750,
+      "z": 1750,
+      "bytes": 14516
+    },
+    {
+      "id": "-7_8",
+      "file": "chunks/chunk_-7_8.glb",
+      "x": -1750,
+      "z": 2000,
+      "bytes": 2220
+    },
+    {
+      "id": "-7_9",
+      "file": "chunks/chunk_-7_9.glb",
+      "x": -1750,
+      "z": 2250,
+      "bytes": 2188
+    },
+    {
+      "id": "-8_-1",
+      "file": "chunks/chunk_-8_-1.glb",
+      "x": -2000,
+      "z": -250,
+      "bytes": 110468
+    },
+    {
+      "id": "-8_-10",
+      "file": "chunks/chunk_-8_-10.glb",
+      "x": -2000,
+      "z": -2500,
+      "bytes": 122352
+    },
+    {
+      "id": "-8_-11",
+      "file": "chunks/chunk_-8_-11.glb",
+      "x": -2000,
+      "z": -2750,
+      "bytes": 103824
+    },
+    {
+      "id": "-8_-12",
+      "file": "chunks/chunk_-8_-12.glb",
+      "x": -2000,
+      "z": -3000,
+      "bytes": 79116
+    },
+    {
+      "id": "-8_-13",
+      "file": "chunks/chunk_-8_-13.glb",
+      "x": -2000,
+      "z": -3250,
+      "bytes": 115128
+    },
+    {
+      "id": "-8_-14",
+      "file": "chunks/chunk_-8_-14.glb",
+      "x": -2000,
+      "z": -3500,
+      "bytes": 74352
+    },
+    {
+      "id": "-8_-15",
+      "file": "chunks/chunk_-8_-15.glb",
+      "x": -2000,
+      "z": -3750,
+      "bytes": 54432
+    },
+    {
+      "id": "-8_-2",
+      "file": "chunks/chunk_-8_-2.glb",
+      "x": -2000,
+      "z": -500,
+      "bytes": 80308
+    },
+    {
+      "id": "-8_-3",
+      "file": "chunks/chunk_-8_-3.glb",
+      "x": -2000,
+      "z": -750,
+      "bytes": 90252
+    },
+    {
+      "id": "-8_-4",
+      "file": "chunks/chunk_-8_-4.glb",
+      "x": -2000,
+      "z": -1000,
+      "bytes": 67232
+    },
+    {
+      "id": "-8_-5",
+      "file": "chunks/chunk_-8_-5.glb",
+      "x": -2000,
+      "z": -1250,
+      "bytes": 100028
+    },
+    {
+      "id": "-8_-6",
+      "file": "chunks/chunk_-8_-6.glb",
+      "x": -2000,
+      "z": -1500,
+      "bytes": 101784
+    },
+    {
+      "id": "-8_-7",
+      "file": "chunks/chunk_-8_-7.glb",
+      "x": -2000,
+      "z": -1750,
+      "bytes": 101388
+    },
+    {
+      "id": "-8_-8",
+      "file": "chunks/chunk_-8_-8.glb",
+      "x": -2000,
+      "z": -2000,
+      "bytes": 109312
+    },
+    {
+      "id": "-8_-9",
+      "file": "chunks/chunk_-8_-9.glb",
+      "x": -2000,
+      "z": -2250,
+      "bytes": 138104
+    },
+    {
+      "id": "-8_0",
+      "file": "chunks/chunk_-8_0.glb",
+      "x": -2000,
+      "z": 0,
+      "bytes": 107488
+    },
+    {
+      "id": "-8_1",
+      "file": "chunks/chunk_-8_1.glb",
+      "x": -2000,
+      "z": 250,
+      "bytes": 129784
+    },
+    {
+      "id": "-8_10",
+      "file": "chunks/chunk_-8_10.glb",
+      "x": -2000,
+      "z": 2500,
+      "bytes": 16808
+    },
+    {
+      "id": "-8_11",
+      "file": "chunks/chunk_-8_11.glb",
+      "x": -2000,
+      "z": 2750,
+      "bytes": 10920
+    },
+    {
+      "id": "-8_12",
+      "file": "chunks/chunk_-8_12.glb",
+      "x": -2000,
+      "z": 3000,
+      "bytes": 43848
+    },
+    {
+      "id": "-8_13",
+      "file": "chunks/chunk_-8_13.glb",
+      "x": -2000,
+      "z": 3250,
+      "bytes": 23636
+    },
+    {
+      "id": "-8_14",
+      "file": "chunks/chunk_-8_14.glb",
+      "x": -2000,
+      "z": 3500,
+      "bytes": 35412
+    },
+    {
+      "id": "-8_2",
+      "file": "chunks/chunk_-8_2.glb",
+      "x": -2000,
+      "z": 500,
+      "bytes": 107228
+    },
+    {
+      "id": "-8_3",
+      "file": "chunks/chunk_-8_3.glb",
+      "x": -2000,
+      "z": 750,
+      "bytes": 50644
+    },
+    {
+      "id": "-8_4",
+      "file": "chunks/chunk_-8_4.glb",
+      "x": -2000,
+      "z": 1000,
+      "bytes": 25224
+    },
+    {
+      "id": "-8_5",
+      "file": "chunks/chunk_-8_5.glb",
+      "x": -2000,
+      "z": 1250,
+      "bytes": 10748
+    },
+    {
+      "id": "-8_6",
+      "file": "chunks/chunk_-8_6.glb",
+      "x": -2000,
+      "z": 1500,
+      "bytes": 15868
+    },
+    {
+      "id": "-8_7",
+      "file": "chunks/chunk_-8_7.glb",
+      "x": -2000,
+      "z": 1750,
+      "bytes": 7056
+    },
+    {
+      "id": "-8_8",
+      "file": "chunks/chunk_-8_8.glb",
+      "x": -2000,
+      "z": 2000,
+      "bytes": 5724
+    },
+    {
+      "id": "-8_9",
+      "file": "chunks/chunk_-8_9.glb",
+      "x": -2000,
+      "z": 2250,
+      "bytes": 2240
+    },
+    {
+      "id": "-9_-1",
+      "file": "chunks/chunk_-9_-1.glb",
+      "x": -2250,
+      "z": -250,
+      "bytes": 140136
+    },
+    {
+      "id": "-9_-10",
+      "file": "chunks/chunk_-9_-10.glb",
+      "x": -2250,
+      "z": -2500,
+      "bytes": 91396
+    },
+    {
+      "id": "-9_-11",
+      "file": "chunks/chunk_-9_-11.glb",
+      "x": -2250,
+      "z": -2750,
+      "bytes": 93320
+    },
+    {
+      "id": "-9_-12",
+      "file": "chunks/chunk_-9_-12.glb",
+      "x": -2250,
+      "z": -3000,
+      "bytes": 46424
+    },
+    {
+      "id": "-9_-13",
+      "file": "chunks/chunk_-9_-13.glb",
+      "x": -2250,
+      "z": -3250,
+      "bytes": 108044
+    },
+    {
+      "id": "-9_-14",
+      "file": "chunks/chunk_-9_-14.glb",
+      "x": -2250,
+      "z": -3500,
+      "bytes": 91820
+    },
+    {
+      "id": "-9_-15",
+      "file": "chunks/chunk_-9_-15.glb",
+      "x": -2250,
+      "z": -3750,
+      "bytes": 108536
+    },
+    {
+      "id": "-9_-2",
+      "file": "chunks/chunk_-9_-2.glb",
+      "x": -2250,
+      "z": -500,
+      "bytes": 84880
+    },
+    {
+      "id": "-9_-3",
+      "file": "chunks/chunk_-9_-3.glb",
+      "x": -2250,
+      "z": -750,
+      "bytes": 62152
+    },
+    {
+      "id": "-9_-4",
+      "file": "chunks/chunk_-9_-4.glb",
+      "x": -2250,
+      "z": -1000,
+      "bytes": 71824
+    },
+    {
+      "id": "-9_-5",
+      "file": "chunks/chunk_-9_-5.glb",
+      "x": -2250,
+      "z": -1250,
+      "bytes": 109968
+    },
+    {
+      "id": "-9_-6",
+      "file": "chunks/chunk_-9_-6.glb",
+      "x": -2250,
+      "z": -1500,
+      "bytes": 78756
+    },
+    {
+      "id": "-9_-7",
+      "file": "chunks/chunk_-9_-7.glb",
+      "x": -2250,
+      "z": -1750,
+      "bytes": 86912
+    },
+    {
+      "id": "-9_-8",
+      "file": "chunks/chunk_-9_-8.glb",
+      "x": -2250,
+      "z": -2000,
+      "bytes": 127608
+    },
+    {
+      "id": "-9_-9",
+      "file": "chunks/chunk_-9_-9.glb",
+      "x": -2250,
+      "z": -2250,
+      "bytes": 142400
+    },
+    {
+      "id": "-9_0",
+      "file": "chunks/chunk_-9_0.glb",
+      "x": -2250,
+      "z": 0,
+      "bytes": 117784
+    },
+    {
+      "id": "-9_1",
+      "file": "chunks/chunk_-9_1.glb",
+      "x": -2250,
+      "z": 250,
+      "bytes": 82380
+    },
+    {
+      "id": "-9_10",
+      "file": "chunks/chunk_-9_10.glb",
+      "x": -2250,
+      "z": 2500,
+      "bytes": 4336
+    },
+    {
+      "id": "-9_11",
+      "file": "chunks/chunk_-9_11.glb",
+      "x": -2250,
+      "z": 2750,
+      "bytes": 14088
+    },
+    {
+      "id": "-9_12",
+      "file": "chunks/chunk_-9_12.glb",
+      "x": -2250,
+      "z": 3000,
+      "bytes": 11768
+    },
+    {
+      "id": "-9_13",
+      "file": "chunks/chunk_-9_13.glb",
+      "x": -2250,
+      "z": 3250,
+      "bytes": 11608
+    },
+    {
+      "id": "-9_14",
+      "file": "chunks/chunk_-9_14.glb",
+      "x": -2250,
+      "z": 3500,
+      "bytes": 17112
+    },
+    {
+      "id": "-9_2",
+      "file": "chunks/chunk_-9_2.glb",
+      "x": -2250,
+      "z": 500,
+      "bytes": 98080
+    },
+    {
+      "id": "-9_3",
+      "file": "chunks/chunk_-9_3.glb",
+      "x": -2250,
+      "z": 750,
+      "bytes": 18704
+    },
+    {
+      "id": "-9_4",
+      "file": "chunks/chunk_-9_4.glb",
+      "x": -2250,
+      "z": 1000,
+      "bytes": 17880
+    },
+    {
+      "id": "-9_5",
+      "file": "chunks/chunk_-9_5.glb",
+      "x": -2250,
+      "z": 1250,
+      "bytes": 9448
+    },
+    {
+      "id": "-9_6",
+      "file": "chunks/chunk_-9_6.glb",
+      "x": -2250,
+      "z": 1500,
+      "bytes": 11460
+    },
+    {
+      "id": "-9_7",
+      "file": "chunks/chunk_-9_7.glb",
+      "x": -2250,
+      "z": 1750,
+      "bytes": 8756
+    },
+    {
+      "id": "-9_8",
+      "file": "chunks/chunk_-9_8.glb",
+      "x": -2250,
+      "z": 2000,
+      "bytes": 10112
+    },
+    {
+      "id": "-9_9",
+      "file": "chunks/chunk_-9_9.glb",
+      "x": -2250,
+      "z": 2250,
+      "bytes": 2220
+    },
+    {
+      "id": "0_-1",
+      "file": "chunks/chunk_0_-1.glb",
+      "x": 0,
+      "z": -250,
+      "bytes": 10228
+    },
+    {
+      "id": "0_-10",
+      "file": "chunks/chunk_0_-10.glb",
+      "x": 0,
+      "z": -2500,
+      "bytes": 89452
+    },
+    {
+      "id": "0_-11",
+      "file": "chunks/chunk_0_-11.glb",
+      "x": 0,
+      "z": -2750,
+      "bytes": 109456
+    },
+    {
+      "id": "0_-12",
+      "file": "chunks/chunk_0_-12.glb",
+      "x": 0,
+      "z": -3000,
+      "bytes": 107416
+    },
+    {
+      "id": "0_-13",
+      "file": "chunks/chunk_0_-13.glb",
+      "x": 0,
+      "z": -3250,
+      "bytes": 83572
+    },
+    {
+      "id": "0_-14",
+      "file": "chunks/chunk_0_-14.glb",
+      "x": 0,
+      "z": -3500,
+      "bytes": 79972
+    },
+    {
+      "id": "0_-15",
+      "file": "chunks/chunk_0_-15.glb",
+      "x": 0,
+      "z": -3750,
+      "bytes": 122180
+    },
+    {
+      "id": "0_-2",
+      "file": "chunks/chunk_0_-2.glb",
+      "x": 0,
+      "z": -500,
+      "bytes": 4392
+    },
+    {
+      "id": "0_-3",
+      "file": "chunks/chunk_0_-3.glb",
+      "x": 0,
+      "z": -750,
+      "bytes": 22208
+    },
+    {
+      "id": "0_-4",
+      "file": "chunks/chunk_0_-4.glb",
+      "x": 0,
+      "z": -1000,
+      "bytes": 22104
+    },
+    {
+      "id": "0_-5",
+      "file": "chunks/chunk_0_-5.glb",
+      "x": 0,
+      "z": -1250,
+      "bytes": 22460
+    },
+    {
+      "id": "0_-6",
+      "file": "chunks/chunk_0_-6.glb",
+      "x": 0,
+      "z": -1500,
+      "bytes": 24724
+    },
+    {
+      "id": "0_-7",
+      "file": "chunks/chunk_0_-7.glb",
+      "x": 0,
+      "z": -1750,
+      "bytes": 44052
+    },
+    {
+      "id": "0_-8",
+      "file": "chunks/chunk_0_-8.glb",
+      "x": 0,
+      "z": -2000,
+      "bytes": 67364
+    },
+    {
+      "id": "0_-9",
+      "file": "chunks/chunk_0_-9.glb",
+      "x": 0,
+      "z": -2250,
+      "bytes": 70944
+    },
+    {
+      "id": "0_0",
+      "file": "chunks/chunk_0_0.glb",
+      "x": 0,
+      "z": 0,
+      "bytes": 2108
+    },
+    {
+      "id": "0_1",
+      "file": "chunks/chunk_0_1.glb",
+      "x": 0,
+      "z": 250,
+      "bytes": 2128
+    },
+    {
+      "id": "0_10",
+      "file": "chunks/chunk_0_10.glb",
+      "x": 0,
+      "z": 2500,
+      "bytes": 8612
+    },
+    {
+      "id": "0_13",
+      "file": "chunks/chunk_0_13.glb",
+      "x": 0,
+      "z": 3250,
+      "bytes": 3212
+    },
+    {
+      "id": "0_14",
+      "file": "chunks/chunk_0_14.glb",
+      "x": 0,
+      "z": 3500,
+      "bytes": 28960
+    },
+    {
+      "id": "0_2",
+      "file": "chunks/chunk_0_2.glb",
+      "x": 0,
+      "z": 500,
+      "bytes": 2092
+    },
+    {
+      "id": "0_3",
+      "file": "chunks/chunk_0_3.glb",
+      "x": 0,
+      "z": 750,
+      "bytes": 13480
+    },
+    {
+      "id": "0_4",
+      "file": "chunks/chunk_0_4.glb",
+      "x": 0,
+      "z": 1000,
+      "bytes": 13856
+    },
+    {
+      "id": "0_5",
+      "file": "chunks/chunk_0_5.glb",
+      "x": 0,
+      "z": 1250,
+      "bytes": 27816
+    },
+    {
+      "id": "0_6",
+      "file": "chunks/chunk_0_6.glb",
+      "x": 0,
+      "z": 1500,
+      "bytes": 19888
+    },
+    {
+      "id": "0_7",
+      "file": "chunks/chunk_0_7.glb",
+      "x": 0,
+      "z": 1750,
+      "bytes": 23860
+    },
+    {
+      "id": "0_8",
+      "file": "chunks/chunk_0_8.glb",
+      "x": 0,
+      "z": 2000,
+      "bytes": 23400
+    },
+    {
+      "id": "0_9",
+      "file": "chunks/chunk_0_9.glb",
+      "x": 0,
+      "z": 2250,
+      "bytes": 8568
+    },
+    {
+      "id": "10_-1",
+      "file": "chunks/chunk_10_-1.glb",
+      "x": 2500,
+      "z": -250,
+      "bytes": 93672
+    },
+    {
+      "id": "10_-10",
+      "file": "chunks/chunk_10_-10.glb",
+      "x": 2500,
+      "z": -2500,
+      "bytes": 121212
+    },
+    {
+      "id": "10_-11",
+      "file": "chunks/chunk_10_-11.glb",
+      "x": 2500,
+      "z": -2750,
+      "bytes": 108284
+    },
+    {
+      "id": "10_-12",
+      "file": "chunks/chunk_10_-12.glb",
+      "x": 2500,
+      "z": -3000,
+      "bytes": 69660
+    },
+    {
+      "id": "10_-13",
+      "file": "chunks/chunk_10_-13.glb",
+      "x": 2500,
+      "z": -3250,
+      "bytes": 75128
+    },
+    {
+      "id": "10_-14",
+      "file": "chunks/chunk_10_-14.glb",
+      "x": 2500,
+      "z": -3500,
+      "bytes": 39432
+    },
+    {
+      "id": "10_-15",
+      "file": "chunks/chunk_10_-15.glb",
+      "x": 2500,
+      "z": -3750,
+      "bytes": 5560
+    },
+    {
+      "id": "10_-2",
+      "file": "chunks/chunk_10_-2.glb",
+      "x": 2500,
+      "z": -500,
+      "bytes": 37808
+    },
+    {
+      "id": "10_-3",
+      "file": "chunks/chunk_10_-3.glb",
+      "x": 2500,
+      "z": -750,
+      "bytes": 93712
+    },
+    {
+      "id": "10_-4",
+      "file": "chunks/chunk_10_-4.glb",
+      "x": 2500,
+      "z": -1000,
+      "bytes": 56128
+    },
+    {
+      "id": "10_-5",
+      "file": "chunks/chunk_10_-5.glb",
+      "x": 2500,
+      "z": -1250,
+      "bytes": 94468
+    },
+    {
+      "id": "10_-6",
+      "file": "chunks/chunk_10_-6.glb",
+      "x": 2500,
+      "z": -1500,
+      "bytes": 106612
+    },
+    {
+      "id": "10_-7",
+      "file": "chunks/chunk_10_-7.glb",
+      "x": 2500,
+      "z": -1750,
+      "bytes": 117572
+    },
+    {
+      "id": "10_-8",
+      "file": "chunks/chunk_10_-8.glb",
+      "x": 2500,
+      "z": -2000,
+      "bytes": 135828
+    },
+    {
+      "id": "10_-9",
+      "file": "chunks/chunk_10_-9.glb",
+      "x": 2500,
+      "z": -2250,
+      "bytes": 104080
+    },
+    {
+      "id": "10_0",
+      "file": "chunks/chunk_10_0.glb",
+      "x": 2500,
+      "z": 0,
+      "bytes": 100864
+    },
+    {
+      "id": "10_1",
+      "file": "chunks/chunk_10_1.glb",
+      "x": 2500,
+      "z": 250,
+      "bytes": 101564
+    },
+    {
+      "id": "10_10",
+      "file": "chunks/chunk_10_10.glb",
+      "x": 2500,
+      "z": 2500,
+      "bytes": 31872
+    },
+    {
+      "id": "10_11",
+      "file": "chunks/chunk_10_11.glb",
+      "x": 2500,
+      "z": 2750,
+      "bytes": 45884
+    },
+    {
+      "id": "10_12",
+      "file": "chunks/chunk_10_12.glb",
+      "x": 2500,
+      "z": 3000,
+      "bytes": 75344
+    },
+    {
+      "id": "10_13",
+      "file": "chunks/chunk_10_13.glb",
+      "x": 2500,
+      "z": 3250,
+      "bytes": 88528
+    },
+    {
+      "id": "10_14",
+      "file": "chunks/chunk_10_14.glb",
+      "x": 2500,
+      "z": 3500,
+      "bytes": 77740
+    },
+    {
+      "id": "10_2",
+      "file": "chunks/chunk_10_2.glb",
+      "x": 2500,
+      "z": 500,
+      "bytes": 170904
+    },
+    {
+      "id": "10_3",
+      "file": "chunks/chunk_10_3.glb",
+      "x": 2500,
+      "z": 750,
+      "bytes": 53384
+    },
+    {
+      "id": "10_4",
+      "file": "chunks/chunk_10_4.glb",
+      "x": 2500,
+      "z": 1000,
+      "bytes": 61852
+    },
+    {
+      "id": "10_5",
+      "file": "chunks/chunk_10_5.glb",
+      "x": 2500,
+      "z": 1250,
+      "bytes": 58584
+    },
+    {
+      "id": "10_6",
+      "file": "chunks/chunk_10_6.glb",
+      "x": 2500,
+      "z": 1500,
+      "bytes": 83120
+    },
+    {
+      "id": "10_7",
+      "file": "chunks/chunk_10_7.glb",
+      "x": 2500,
+      "z": 1750,
+      "bytes": 77568
+    },
+    {
+      "id": "10_8",
+      "file": "chunks/chunk_10_8.glb",
+      "x": 2500,
+      "z": 2000,
+      "bytes": 69072
+    },
+    {
+      "id": "10_9",
+      "file": "chunks/chunk_10_9.glb",
+      "x": 2500,
+      "z": 2250,
+      "bytes": 62344
+    },
+    {
+      "id": "11_-1",
+      "file": "chunks/chunk_11_-1.glb",
+      "x": 2750,
+      "z": -250,
+      "bytes": 118840
+    },
+    {
+      "id": "11_-10",
+      "file": "chunks/chunk_11_-10.glb",
+      "x": 2750,
+      "z": -2500,
+      "bytes": 58376
+    },
+    {
+      "id": "11_-11",
+      "file": "chunks/chunk_11_-11.glb",
+      "x": 2750,
+      "z": -2750,
+      "bytes": 72956
+    },
+    {
+      "id": "11_-12",
+      "file": "chunks/chunk_11_-12.glb",
+      "x": 2750,
+      "z": -3000,
+      "bytes": 90348
+    },
+    {
+      "id": "11_-13",
+      "file": "chunks/chunk_11_-13.glb",
+      "x": 2750,
+      "z": -3250,
+      "bytes": 101780
+    },
+    {
+      "id": "11_-14",
+      "file": "chunks/chunk_11_-14.glb",
+      "x": 2750,
+      "z": -3500,
+      "bytes": 81564
+    },
+    {
+      "id": "11_-15",
+      "file": "chunks/chunk_11_-15.glb",
+      "x": 2750,
+      "z": -3750,
+      "bytes": 43368
+    },
+    {
+      "id": "11_-2",
+      "file": "chunks/chunk_11_-2.glb",
+      "x": 2750,
+      "z": -500,
+      "bytes": 74260
+    },
+    {
+      "id": "11_-3",
+      "file": "chunks/chunk_11_-3.glb",
+      "x": 2750,
+      "z": -750,
+      "bytes": 112616
+    },
+    {
+      "id": "11_-4",
+      "file": "chunks/chunk_11_-4.glb",
+      "x": 2750,
+      "z": -1000,
+      "bytes": 74692
+    },
+    {
+      "id": "11_-5",
+      "file": "chunks/chunk_11_-5.glb",
+      "x": 2750,
+      "z": -1250,
+      "bytes": 118300
+    },
+    {
+      "id": "11_-6",
+      "file": "chunks/chunk_11_-6.glb",
+      "x": 2750,
+      "z": -1500,
+      "bytes": 124316
+    },
+    {
+      "id": "11_-7",
+      "file": "chunks/chunk_11_-7.glb",
+      "x": 2750,
+      "z": -1750,
+      "bytes": 119196
+    },
+    {
+      "id": "11_-8",
+      "file": "chunks/chunk_11_-8.glb",
+      "x": 2750,
+      "z": -2000,
+      "bytes": 113708
+    },
+    {
+      "id": "11_-9",
+      "file": "chunks/chunk_11_-9.glb",
+      "x": 2750,
+      "z": -2250,
+      "bytes": 28272
+    },
+    {
+      "id": "11_0",
+      "file": "chunks/chunk_11_0.glb",
+      "x": 2750,
+      "z": 0,
+      "bytes": 123284
+    },
+    {
+      "id": "11_1",
+      "file": "chunks/chunk_11_1.glb",
+      "x": 2750,
+      "z": 250,
+      "bytes": 86328
+    },
+    {
+      "id": "11_10",
+      "file": "chunks/chunk_11_10.glb",
+      "x": 2750,
+      "z": 2500,
+      "bytes": 50820
+    },
+    {
+      "id": "11_11",
+      "file": "chunks/chunk_11_11.glb",
+      "x": 2750,
+      "z": 2750,
+      "bytes": 42428
+    },
+    {
+      "id": "11_12",
+      "file": "chunks/chunk_11_12.glb",
+      "x": 2750,
+      "z": 3000,
+      "bytes": 83804
+    },
+    {
+      "id": "11_13",
+      "file": "chunks/chunk_11_13.glb",
+      "x": 2750,
+      "z": 3250,
+      "bytes": 94468
+    },
+    {
+      "id": "11_14",
+      "file": "chunks/chunk_11_14.glb",
+      "x": 2750,
+      "z": 3500,
+      "bytes": 72588
+    },
+    {
+      "id": "11_2",
+      "file": "chunks/chunk_11_2.glb",
+      "x": 2750,
+      "z": 500,
+      "bytes": 88036
+    },
+    {
+      "id": "11_3",
+      "file": "chunks/chunk_11_3.glb",
+      "x": 2750,
+      "z": 750,
+      "bytes": 49856
+    },
+    {
+      "id": "11_4",
+      "file": "chunks/chunk_11_4.glb",
+      "x": 2750,
+      "z": 1000,
+      "bytes": 56248
+    },
+    {
+      "id": "11_5",
+      "file": "chunks/chunk_11_5.glb",
+      "x": 2750,
+      "z": 1250,
+      "bytes": 41284
+    },
+    {
+      "id": "11_6",
+      "file": "chunks/chunk_11_6.glb",
+      "x": 2750,
+      "z": 1500,
+      "bytes": 66912
+    },
+    {
+      "id": "11_7",
+      "file": "chunks/chunk_11_7.glb",
+      "x": 2750,
+      "z": 1750,
+      "bytes": 40968
+    },
+    {
+      "id": "11_8",
+      "file": "chunks/chunk_11_8.glb",
+      "x": 2750,
+      "z": 2000,
+      "bytes": 47892
+    },
+    {
+      "id": "11_9",
+      "file": "chunks/chunk_11_9.glb",
+      "x": 2750,
+      "z": 2250,
+      "bytes": 104184
+    },
+    {
+      "id": "12_-1",
+      "file": "chunks/chunk_12_-1.glb",
+      "x": 3000,
+      "z": -250,
+      "bytes": 91724
+    },
+    {
+      "id": "12_-10",
+      "file": "chunks/chunk_12_-10.glb",
+      "x": 3000,
+      "z": -2500,
+      "bytes": 45264
+    },
+    {
+      "id": "12_-11",
+      "file": "chunks/chunk_12_-11.glb",
+      "x": 3000,
+      "z": -2750,
+      "bytes": 61888
+    },
+    {
+      "id": "12_-12",
+      "file": "chunks/chunk_12_-12.glb",
+      "x": 3000,
+      "z": -3000,
+      "bytes": 67184
+    },
+    {
+      "id": "12_-13",
+      "file": "chunks/chunk_12_-13.glb",
+      "x": 3000,
+      "z": -3250,
+      "bytes": 61152
+    },
+    {
+      "id": "12_-14",
+      "file": "chunks/chunk_12_-14.glb",
+      "x": 3000,
+      "z": -3500,
+      "bytes": 75144
+    },
+    {
+      "id": "12_-15",
+      "file": "chunks/chunk_12_-15.glb",
+      "x": 3000,
+      "z": -3750,
+      "bytes": 57340
+    },
+    {
+      "id": "12_-2",
+      "file": "chunks/chunk_12_-2.glb",
+      "x": 3000,
+      "z": -500,
+      "bytes": 90236
+    },
+    {
+      "id": "12_-3",
+      "file": "chunks/chunk_12_-3.glb",
+      "x": 3000,
+      "z": -750,
+      "bytes": 130840
+    },
+    {
+      "id": "12_-4",
+      "file": "chunks/chunk_12_-4.glb",
+      "x": 3000,
+      "z": -1000,
+      "bytes": 115672
+    },
+    {
+      "id": "12_-5",
+      "file": "chunks/chunk_12_-5.glb",
+      "x": 3000,
+      "z": -1250,
+      "bytes": 108480
+    },
+    {
+      "id": "12_-6",
+      "file": "chunks/chunk_12_-6.glb",
+      "x": 3000,
+      "z": -1500,
+      "bytes": 123928
+    },
+    {
+      "id": "12_-7",
+      "file": "chunks/chunk_12_-7.glb",
+      "x": 3000,
+      "z": -1750,
+      "bytes": 96516
+    },
+    {
+      "id": "12_-8",
+      "file": "chunks/chunk_12_-8.glb",
+      "x": 3000,
+      "z": -2000,
+      "bytes": 95372
+    },
+    {
+      "id": "12_-9",
+      "file": "chunks/chunk_12_-9.glb",
+      "x": 3000,
+      "z": -2250,
+      "bytes": 42824
+    },
+    {
+      "id": "12_0",
+      "file": "chunks/chunk_12_0.glb",
+      "x": 3000,
+      "z": 0,
+      "bytes": 138036
+    },
+    {
+      "id": "12_1",
+      "file": "chunks/chunk_12_1.glb",
+      "x": 3000,
+      "z": 250,
+      "bytes": 122972
+    },
+    {
+      "id": "12_10",
+      "file": "chunks/chunk_12_10.glb",
+      "x": 3000,
+      "z": 2500,
+      "bytes": 80640
+    },
+    {
+      "id": "12_11",
+      "file": "chunks/chunk_12_11.glb",
+      "x": 3000,
+      "z": 2750,
+      "bytes": 82140
+    },
+    {
+      "id": "12_12",
+      "file": "chunks/chunk_12_12.glb",
+      "x": 3000,
+      "z": 3000,
+      "bytes": 54564
+    },
+    {
+      "id": "12_13",
+      "file": "chunks/chunk_12_13.glb",
+      "x": 3000,
+      "z": 3250,
+      "bytes": 65600
+    },
+    {
+      "id": "12_14",
+      "file": "chunks/chunk_12_14.glb",
+      "x": 3000,
+      "z": 3500,
+      "bytes": 89780
+    },
+    {
+      "id": "12_2",
+      "file": "chunks/chunk_12_2.glb",
+      "x": 3000,
+      "z": 500,
+      "bytes": 84896
+    },
+    {
+      "id": "12_3",
+      "file": "chunks/chunk_12_3.glb",
+      "x": 3000,
+      "z": 750,
+      "bytes": 57524
+    },
+    {
+      "id": "12_4",
+      "file": "chunks/chunk_12_4.glb",
+      "x": 3000,
+      "z": 1000,
+      "bytes": 48728
+    },
+    {
+      "id": "12_5",
+      "file": "chunks/chunk_12_5.glb",
+      "x": 3000,
+      "z": 1250,
+      "bytes": 52188
+    },
+    {
+      "id": "12_6",
+      "file": "chunks/chunk_12_6.glb",
+      "x": 3000,
+      "z": 1500,
+      "bytes": 80420
+    },
+    {
+      "id": "12_7",
+      "file": "chunks/chunk_12_7.glb",
+      "x": 3000,
+      "z": 1750,
+      "bytes": 63708
+    },
+    {
+      "id": "12_8",
+      "file": "chunks/chunk_12_8.glb",
+      "x": 3000,
+      "z": 2000,
+      "bytes": 72144
+    },
+    {
+      "id": "12_9",
+      "file": "chunks/chunk_12_9.glb",
+      "x": 3000,
+      "z": 2250,
+      "bytes": 91696
+    },
+    {
+      "id": "13_-1",
+      "file": "chunks/chunk_13_-1.glb",
+      "x": 3250,
+      "z": -250,
+      "bytes": 134804
+    },
+    {
+      "id": "13_-10",
+      "file": "chunks/chunk_13_-10.glb",
+      "x": 3250,
+      "z": -2500,
+      "bytes": 52620
+    },
+    {
+      "id": "13_-11",
+      "file": "chunks/chunk_13_-11.glb",
+      "x": 3250,
+      "z": -2750,
+      "bytes": 81120
+    },
+    {
+      "id": "13_-12",
+      "file": "chunks/chunk_13_-12.glb",
+      "x": 3250,
+      "z": -3000,
+      "bytes": 79156
+    },
+    {
+      "id": "13_-13",
+      "file": "chunks/chunk_13_-13.glb",
+      "x": 3250,
+      "z": -3250,
+      "bytes": 64252
+    },
+    {
+      "id": "13_-14",
+      "file": "chunks/chunk_13_-14.glb",
+      "x": 3250,
+      "z": -3500,
+      "bytes": 65216
+    },
+    {
+      "id": "13_-15",
+      "file": "chunks/chunk_13_-15.glb",
+      "x": 3250,
+      "z": -3750,
+      "bytes": 50980
+    },
+    {
+      "id": "13_-2",
+      "file": "chunks/chunk_13_-2.glb",
+      "x": 3250,
+      "z": -500,
+      "bytes": 79792
+    },
+    {
+      "id": "13_-3",
+      "file": "chunks/chunk_13_-3.glb",
+      "x": 3250,
+      "z": -750,
+      "bytes": 76488
+    },
+    {
+      "id": "13_-4",
+      "file": "chunks/chunk_13_-4.glb",
+      "x": 3250,
+      "z": -1000,
+      "bytes": 76304
+    },
+    {
+      "id": "13_-5",
+      "file": "chunks/chunk_13_-5.glb",
+      "x": 3250,
+      "z": -1250,
+      "bytes": 82344
+    },
+    {
+      "id": "13_-6",
+      "file": "chunks/chunk_13_-6.glb",
+      "x": 3250,
+      "z": -1500,
+      "bytes": 82392
+    },
+    {
+      "id": "13_-7",
+      "file": "chunks/chunk_13_-7.glb",
+      "x": 3250,
+      "z": -1750,
+      "bytes": 73512
+    },
+    {
+      "id": "13_-8",
+      "file": "chunks/chunk_13_-8.glb",
+      "x": 3250,
+      "z": -2000,
+      "bytes": 77120
+    },
+    {
+      "id": "13_-9",
+      "file": "chunks/chunk_13_-9.glb",
+      "x": 3250,
+      "z": -2250,
+      "bytes": 42052
+    },
+    {
+      "id": "13_0",
+      "file": "chunks/chunk_13_0.glb",
+      "x": 3250,
+      "z": 0,
+      "bytes": 107140
+    },
+    {
+      "id": "13_1",
+      "file": "chunks/chunk_13_1.glb",
+      "x": 3250,
+      "z": 250,
+      "bytes": 96092
+    },
+    {
+      "id": "13_10",
+      "file": "chunks/chunk_13_10.glb",
+      "x": 3250,
+      "z": 2500,
+      "bytes": 69708
+    },
+    {
+      "id": "13_11",
+      "file": "chunks/chunk_13_11.glb",
+      "x": 3250,
+      "z": 2750,
+      "bytes": 40224
+    },
+    {
+      "id": "13_12",
+      "file": "chunks/chunk_13_12.glb",
+      "x": 3250,
+      "z": 3000,
+      "bytes": 15032
+    },
+    {
+      "id": "13_13",
+      "file": "chunks/chunk_13_13.glb",
+      "x": 3250,
+      "z": 3250,
+      "bytes": 71296
+    },
+    {
+      "id": "13_14",
+      "file": "chunks/chunk_13_14.glb",
+      "x": 3250,
+      "z": 3500,
+      "bytes": 95552
+    },
+    {
+      "id": "13_2",
+      "file": "chunks/chunk_13_2.glb",
+      "x": 3250,
+      "z": 500,
+      "bytes": 53356
+    },
+    {
+      "id": "13_3",
+      "file": "chunks/chunk_13_3.glb",
+      "x": 3250,
+      "z": 750,
+      "bytes": 34860
+    },
+    {
+      "id": "13_4",
+      "file": "chunks/chunk_13_4.glb",
+      "x": 3250,
+      "z": 1000,
+      "bytes": 29312
+    },
+    {
+      "id": "13_5",
+      "file": "chunks/chunk_13_5.glb",
+      "x": 3250,
+      "z": 1250,
+      "bytes": 60072
+    },
+    {
+      "id": "13_6",
+      "file": "chunks/chunk_13_6.glb",
+      "x": 3250,
+      "z": 1500,
+      "bytes": 82420
+    },
+    {
+      "id": "13_7",
+      "file": "chunks/chunk_13_7.glb",
+      "x": 3250,
+      "z": 1750,
+      "bytes": 79208
+    },
+    {
+      "id": "13_8",
+      "file": "chunks/chunk_13_8.glb",
+      "x": 3250,
+      "z": 2000,
+      "bytes": 65920
+    },
+    {
+      "id": "13_9",
+      "file": "chunks/chunk_13_9.glb",
+      "x": 3250,
+      "z": 2250,
+      "bytes": 92908
+    },
+    {
+      "id": "14_-1",
+      "file": "chunks/chunk_14_-1.glb",
+      "x": 3500,
+      "z": -250,
+      "bytes": 82712
+    },
+    {
+      "id": "14_-10",
+      "file": "chunks/chunk_14_-10.glb",
+      "x": 3500,
+      "z": -2500,
+      "bytes": 44464
+    },
+    {
+      "id": "14_-11",
+      "file": "chunks/chunk_14_-11.glb",
+      "x": 3500,
+      "z": -2750,
+      "bytes": 48276
+    },
+    {
+      "id": "14_-12",
+      "file": "chunks/chunk_14_-12.glb",
+      "x": 3500,
+      "z": -3000,
+      "bytes": 69544
+    },
+    {
+      "id": "14_-13",
+      "file": "chunks/chunk_14_-13.glb",
+      "x": 3500,
+      "z": -3250,
+      "bytes": 64896
+    },
+    {
+      "id": "14_-14",
+      "file": "chunks/chunk_14_-14.glb",
+      "x": 3500,
+      "z": -3500,
+      "bytes": 65676
+    },
+    {
+      "id": "14_-15",
+      "file": "chunks/chunk_14_-15.glb",
+      "x": 3500,
+      "z": -3750,
+      "bytes": 85316
+    },
+    {
+      "id": "14_-2",
+      "file": "chunks/chunk_14_-2.glb",
+      "x": 3500,
+      "z": -500,
+      "bytes": 78316
+    },
+    {
+      "id": "14_-3",
+      "file": "chunks/chunk_14_-3.glb",
+      "x": 3500,
+      "z": -750,
+      "bytes": 65156
+    },
+    {
+      "id": "14_-4",
+      "file": "chunks/chunk_14_-4.glb",
+      "x": 3500,
+      "z": -1000,
+      "bytes": 68964
+    },
+    {
+      "id": "14_-5",
+      "file": "chunks/chunk_14_-5.glb",
+      "x": 3500,
+      "z": -1250,
+      "bytes": 62760
+    },
+    {
+      "id": "14_-6",
+      "file": "chunks/chunk_14_-6.glb",
+      "x": 3500,
+      "z": -1500,
+      "bytes": 92356
+    },
+    {
+      "id": "14_-7",
+      "file": "chunks/chunk_14_-7.glb",
+      "x": 3500,
+      "z": -1750,
+      "bytes": 96388
+    },
+    {
+      "id": "14_-8",
+      "file": "chunks/chunk_14_-8.glb",
+      "x": 3500,
+      "z": -2000,
+      "bytes": 91408
+    },
+    {
+      "id": "14_-9",
+      "file": "chunks/chunk_14_-9.glb",
+      "x": 3500,
+      "z": -2250,
+      "bytes": 72496
+    },
+    {
+      "id": "14_0",
+      "file": "chunks/chunk_14_0.glb",
+      "x": 3500,
+      "z": 0,
+      "bytes": 49240
+    },
+    {
+      "id": "14_1",
+      "file": "chunks/chunk_14_1.glb",
+      "x": 3500,
+      "z": 250,
+      "bytes": 38212
+    },
+    {
+      "id": "14_10",
+      "file": "chunks/chunk_14_10.glb",
+      "x": 3500,
+      "z": 2500,
+      "bytes": 74548
+    },
+    {
+      "id": "14_11",
+      "file": "chunks/chunk_14_11.glb",
+      "x": 3500,
+      "z": 2750,
+      "bytes": 47480
+    },
+    {
+      "id": "14_12",
+      "file": "chunks/chunk_14_12.glb",
+      "x": 3500,
+      "z": 3000,
+      "bytes": 70380
+    },
+    {
+      "id": "14_13",
+      "file": "chunks/chunk_14_13.glb",
+      "x": 3500,
+      "z": 3250,
+      "bytes": 77032
+    },
+    {
+      "id": "14_14",
+      "file": "chunks/chunk_14_14.glb",
+      "x": 3500,
+      "z": 3500,
+      "bytes": 71360
+    },
+    {
+      "id": "14_2",
+      "file": "chunks/chunk_14_2.glb",
+      "x": 3500,
+      "z": 500,
+      "bytes": 22000
+    },
+    {
+      "id": "14_3",
+      "file": "chunks/chunk_14_3.glb",
+      "x": 3500,
+      "z": 750,
+      "bytes": 38948
+    },
+    {
+      "id": "14_4",
+      "file": "chunks/chunk_14_4.glb",
+      "x": 3500,
+      "z": 1000,
+      "bytes": 59764
+    },
+    {
+      "id": "14_5",
+      "file": "chunks/chunk_14_5.glb",
+      "x": 3500,
+      "z": 1250,
+      "bytes": 63852
+    },
+    {
+      "id": "14_6",
+      "file": "chunks/chunk_14_6.glb",
+      "x": 3500,
+      "z": 1500,
+      "bytes": 83680
+    },
+    {
+      "id": "14_7",
+      "file": "chunks/chunk_14_7.glb",
+      "x": 3500,
+      "z": 1750,
+      "bytes": 107164
+    },
+    {
+      "id": "14_8",
+      "file": "chunks/chunk_14_8.glb",
+      "x": 3500,
+      "z": 2000,
+      "bytes": 71760
+    },
+    {
+      "id": "14_9",
+      "file": "chunks/chunk_14_9.glb",
+      "x": 3500,
+      "z": 2250,
+      "bytes": 66112
+    },
+    {
+      "id": "15_-1",
+      "file": "chunks/chunk_15_-1.glb",
+      "x": 3750,
+      "z": -250,
+      "bytes": 47096
+    },
+    {
+      "id": "15_-10",
+      "file": "chunks/chunk_15_-10.glb",
+      "x": 3750,
+      "z": -2500,
+      "bytes": 51492
+    },
+    {
+      "id": "15_-11",
+      "file": "chunks/chunk_15_-11.glb",
+      "x": 3750,
+      "z": -2750,
+      "bytes": 65320
+    },
+    {
+      "id": "15_-12",
+      "file": "chunks/chunk_15_-12.glb",
+      "x": 3750,
+      "z": -3000,
+      "bytes": 71948
+    },
+    {
+      "id": "15_-13",
+      "file": "chunks/chunk_15_-13.glb",
+      "x": 3750,
+      "z": -3250,
+      "bytes": 71720
+    },
+    {
+      "id": "15_-14",
+      "file": "chunks/chunk_15_-14.glb",
+      "x": 3750,
+      "z": -3500,
+      "bytes": 64144
+    },
+    {
+      "id": "15_-15",
+      "file": "chunks/chunk_15_-15.glb",
+      "x": 3750,
+      "z": -3750,
+      "bytes": 44880
+    },
+    {
+      "id": "15_-2",
+      "file": "chunks/chunk_15_-2.glb",
+      "x": 3750,
+      "z": -500,
+      "bytes": 68300
+    },
+    {
+      "id": "15_-3",
+      "file": "chunks/chunk_15_-3.glb",
+      "x": 3750,
+      "z": -750,
+      "bytes": 93588
+    },
+    {
+      "id": "15_-4",
+      "file": "chunks/chunk_15_-4.glb",
+      "x": 3750,
+      "z": -1000,
+      "bytes": 70520
+    },
+    {
+      "id": "15_-5",
+      "file": "chunks/chunk_15_-5.glb",
+      "x": 3750,
+      "z": -1250,
+      "bytes": 69556
+    },
+    {
+      "id": "15_-6",
+      "file": "chunks/chunk_15_-6.glb",
+      "x": 3750,
+      "z": -1500,
+      "bytes": 80588
+    },
+    {
+      "id": "15_-7",
+      "file": "chunks/chunk_15_-7.glb",
+      "x": 3750,
+      "z": -1750,
+      "bytes": 61080
+    },
+    {
+      "id": "15_-8",
+      "file": "chunks/chunk_15_-8.glb",
+      "x": 3750,
+      "z": -2000,
+      "bytes": 83088
+    },
+    {
+      "id": "15_-9",
+      "file": "chunks/chunk_15_-9.glb",
+      "x": 3750,
+      "z": -2250,
+      "bytes": 56296
+    },
+    {
+      "id": "15_0",
+      "file": "chunks/chunk_15_0.glb",
+      "x": 3750,
+      "z": 0,
+      "bytes": 52772
+    },
+    {
+      "id": "15_1",
+      "file": "chunks/chunk_15_1.glb",
+      "x": 3750,
+      "z": 250,
+      "bytes": 21328
+    },
+    {
+      "id": "15_10",
+      "file": "chunks/chunk_15_10.glb",
+      "x": 3750,
+      "z": 2500,
+      "bytes": 30180
+    },
+    {
+      "id": "15_11",
+      "file": "chunks/chunk_15_11.glb",
+      "x": 3750,
+      "z": 2750,
+      "bytes": 61576
+    },
+    {
+      "id": "15_12",
+      "file": "chunks/chunk_15_12.glb",
+      "x": 3750,
+      "z": 3000,
+      "bytes": 36772
+    },
+    {
+      "id": "15_13",
+      "file": "chunks/chunk_15_13.glb",
+      "x": 3750,
+      "z": 3250,
+      "bytes": 64488
+    },
+    {
+      "id": "15_14",
+      "file": "chunks/chunk_15_14.glb",
+      "x": 3750,
+      "z": 3500,
+      "bytes": 60356
+    },
+    {
+      "id": "15_2",
+      "file": "chunks/chunk_15_2.glb",
+      "x": 3750,
+      "z": 500,
+      "bytes": 30872
+    },
+    {
+      "id": "15_3",
+      "file": "chunks/chunk_15_3.glb",
+      "x": 3750,
+      "z": 750,
+      "bytes": 30668
+    },
+    {
+      "id": "15_4",
+      "file": "chunks/chunk_15_4.glb",
+      "x": 3750,
+      "z": 1000,
+      "bytes": 20144
+    },
+    {
+      "id": "15_5",
+      "file": "chunks/chunk_15_5.glb",
+      "x": 3750,
+      "z": 1250,
+      "bytes": 30896
+    },
+    {
+      "id": "15_6",
+      "file": "chunks/chunk_15_6.glb",
+      "x": 3750,
+      "z": 1500,
+      "bytes": 75876
+    },
+    {
+      "id": "15_7",
+      "file": "chunks/chunk_15_7.glb",
+      "x": 3750,
+      "z": 1750,
+      "bytes": 83364
+    },
+    {
+      "id": "15_8",
+      "file": "chunks/chunk_15_8.glb",
+      "x": 3750,
+      "z": 2000,
+      "bytes": 47716
+    },
+    {
+      "id": "15_9",
+      "file": "chunks/chunk_15_9.glb",
+      "x": 3750,
+      "z": 2250,
+      "bytes": 35440
+    },
+    {
+      "id": "16_-1",
+      "file": "chunks/chunk_16_-1.glb",
+      "x": 4000,
+      "z": -250,
+      "bytes": 32672
+    },
+    {
+      "id": "16_-10",
+      "file": "chunks/chunk_16_-10.glb",
+      "x": 4000,
+      "z": -2500,
+      "bytes": 44492
+    },
+    {
+      "id": "16_-11",
+      "file": "chunks/chunk_16_-11.glb",
+      "x": 4000,
+      "z": -2750,
+      "bytes": 42876
+    },
+    {
+      "id": "16_-12",
+      "file": "chunks/chunk_16_-12.glb",
+      "x": 4000,
+      "z": -3000,
+      "bytes": 70288
+    },
+    {
+      "id": "16_-13",
+      "file": "chunks/chunk_16_-13.glb",
+      "x": 4000,
+      "z": -3250,
+      "bytes": 40796
+    },
+    {
+      "id": "16_-14",
+      "file": "chunks/chunk_16_-14.glb",
+      "x": 4000,
+      "z": -3500,
+      "bytes": 37140
+    },
+    {
+      "id": "16_-15",
+      "file": "chunks/chunk_16_-15.glb",
+      "x": 4000,
+      "z": -3750,
+      "bytes": 64936
+    },
+    {
+      "id": "16_-2",
+      "file": "chunks/chunk_16_-2.glb",
+      "x": 4000,
+      "z": -500,
+      "bytes": 40888
+    },
+    {
+      "id": "16_-3",
+      "file": "chunks/chunk_16_-3.glb",
+      "x": 4000,
+      "z": -750,
+      "bytes": 60928
+    },
+    {
+      "id": "16_-4",
+      "file": "chunks/chunk_16_-4.glb",
+      "x": 4000,
+      "z": -1000,
+      "bytes": 81844
+    },
+    {
+      "id": "16_-5",
+      "file": "chunks/chunk_16_-5.glb",
+      "x": 4000,
+      "z": -1250,
+      "bytes": 91320
+    },
+    {
+      "id": "16_-6",
+      "file": "chunks/chunk_16_-6.glb",
+      "x": 4000,
+      "z": -1500,
+      "bytes": 76120
+    },
+    {
+      "id": "16_-7",
+      "file": "chunks/chunk_16_-7.glb",
+      "x": 4000,
+      "z": -1750,
+      "bytes": 64356
+    },
+    {
+      "id": "16_-8",
+      "file": "chunks/chunk_16_-8.glb",
+      "x": 4000,
+      "z": -2000,
+      "bytes": 69596
+    },
+    {
+      "id": "16_-9",
+      "file": "chunks/chunk_16_-9.glb",
+      "x": 4000,
+      "z": -2250,
+      "bytes": 44620
+    },
+    {
+      "id": "16_0",
+      "file": "chunks/chunk_16_0.glb",
+      "x": 4000,
+      "z": 0,
+      "bytes": 30176
+    },
+    {
+      "id": "16_1",
+      "file": "chunks/chunk_16_1.glb",
+      "x": 4000,
+      "z": 250,
+      "bytes": 30480
+    },
+    {
+      "id": "16_10",
+      "file": "chunks/chunk_16_10.glb",
+      "x": 4000,
+      "z": 2500,
+      "bytes": 29264
+    },
+    {
+      "id": "16_11",
+      "file": "chunks/chunk_16_11.glb",
+      "x": 4000,
+      "z": 2750,
+      "bytes": 134196
+    },
+    {
+      "id": "16_12",
+      "file": "chunks/chunk_16_12.glb",
+      "x": 4000,
+      "z": 3000,
+      "bytes": 31872
+    },
+    {
+      "id": "16_13",
+      "file": "chunks/chunk_16_13.glb",
+      "x": 4000,
+      "z": 3250,
+      "bytes": 96648
+    },
+    {
+      "id": "16_14",
+      "file": "chunks/chunk_16_14.glb",
+      "x": 4000,
+      "z": 3500,
+      "bytes": 79660
+    },
+    {
+      "id": "16_2",
+      "file": "chunks/chunk_16_2.glb",
+      "x": 4000,
+      "z": 500,
+      "bytes": 47500
+    },
+    {
+      "id": "16_3",
+      "file": "chunks/chunk_16_3.glb",
+      "x": 4000,
+      "z": 750,
+      "bytes": 39544
+    },
+    {
+      "id": "16_4",
+      "file": "chunks/chunk_16_4.glb",
+      "x": 4000,
+      "z": 1000,
+      "bytes": 33064
+    },
+    {
+      "id": "16_5",
+      "file": "chunks/chunk_16_5.glb",
+      "x": 4000,
+      "z": 1250,
+      "bytes": 27700
+    },
+    {
+      "id": "16_6",
+      "file": "chunks/chunk_16_6.glb",
+      "x": 4000,
+      "z": 1500,
+      "bytes": 61552
+    },
+    {
+      "id": "16_7",
+      "file": "chunks/chunk_16_7.glb",
+      "x": 4000,
+      "z": 1750,
+      "bytes": 76748
+    },
+    {
+      "id": "16_8",
+      "file": "chunks/chunk_16_8.glb",
+      "x": 4000,
+      "z": 2000,
+      "bytes": 40768
+    },
+    {
+      "id": "16_9",
+      "file": "chunks/chunk_16_9.glb",
+      "x": 4000,
+      "z": 2250,
+      "bytes": 35980
+    },
+    {
+      "id": "1_-1",
+      "file": "chunks/chunk_1_-1.glb",
+      "x": 250,
+      "z": -250,
+      "bytes": 2244
+    },
+    {
+      "id": "1_-10",
+      "file": "chunks/chunk_1_-10.glb",
+      "x": 250,
+      "z": -2500,
+      "bytes": 84640
+    },
+    {
+      "id": "1_-11",
+      "file": "chunks/chunk_1_-11.glb",
+      "x": 250,
+      "z": -2750,
+      "bytes": 81632
+    },
+    {
+      "id": "1_-12",
+      "file": "chunks/chunk_1_-12.glb",
+      "x": 250,
+      "z": -3000,
+      "bytes": 83168
+    },
+    {
+      "id": "1_-13",
+      "file": "chunks/chunk_1_-13.glb",
+      "x": 250,
+      "z": -3250,
+      "bytes": 105972
+    },
+    {
+      "id": "1_-14",
+      "file": "chunks/chunk_1_-14.glb",
+      "x": 250,
+      "z": -3500,
+      "bytes": 65236
+    },
+    {
+      "id": "1_-15",
+      "file": "chunks/chunk_1_-15.glb",
+      "x": 250,
+      "z": -3750,
+      "bytes": 112280
+    },
+    {
+      "id": "1_-2",
+      "file": "chunks/chunk_1_-2.glb",
+      "x": 250,
+      "z": -500,
+      "bytes": 6636
+    },
+    {
+      "id": "1_-3",
+      "file": "chunks/chunk_1_-3.glb",
+      "x": 250,
+      "z": -750,
+      "bytes": 25932
+    },
+    {
+      "id": "1_-4",
+      "file": "chunks/chunk_1_-4.glb",
+      "x": 250,
+      "z": -1000,
+      "bytes": 18356
+    },
+    {
+      "id": "1_-5",
+      "file": "chunks/chunk_1_-5.glb",
+      "x": 250,
+      "z": -1250,
+      "bytes": 17556
+    },
+    {
+      "id": "1_-6",
+      "file": "chunks/chunk_1_-6.glb",
+      "x": 250,
+      "z": -1500,
+      "bytes": 16624
+    },
+    {
+      "id": "1_-7",
+      "file": "chunks/chunk_1_-7.glb",
+      "x": 250,
+      "z": -1750,
+      "bytes": 53440
+    },
+    {
+      "id": "1_-8",
+      "file": "chunks/chunk_1_-8.glb",
+      "x": 250,
+      "z": -2000,
+      "bytes": 47140
+    },
+    {
+      "id": "1_-9",
+      "file": "chunks/chunk_1_-9.glb",
+      "x": 250,
+      "z": -2250,
+      "bytes": 84360
+    },
+    {
+      "id": "1_0",
+      "file": "chunks/chunk_1_0.glb",
+      "x": 250,
+      "z": 0,
+      "bytes": 2120
+    },
+    {
+      "id": "1_1",
+      "file": "chunks/chunk_1_1.glb",
+      "x": 250,
+      "z": 250,
+      "bytes": 12716
+    },
+    {
+      "id": "1_10",
+      "file": "chunks/chunk_1_10.glb",
+      "x": 250,
+      "z": 2500,
+      "bytes": 5400
+    },
+    {
+      "id": "1_11",
+      "file": "chunks/chunk_1_11.glb",
+      "x": 250,
+      "z": 2750,
+      "bytes": 15600
+    },
+    {
+      "id": "1_12",
+      "file": "chunks/chunk_1_12.glb",
+      "x": 250,
+      "z": 3000,
+      "bytes": 11068
+    },
+    {
+      "id": "1_13",
+      "file": "chunks/chunk_1_13.glb",
+      "x": 250,
+      "z": 3250,
+      "bytes": 23232
+    },
+    {
+      "id": "1_14",
+      "file": "chunks/chunk_1_14.glb",
+      "x": 250,
+      "z": 3500,
+      "bytes": 43060
+    },
+    {
+      "id": "1_2",
+      "file": "chunks/chunk_1_2.glb",
+      "x": 250,
+      "z": 500,
+      "bytes": 31020
+    },
+    {
+      "id": "1_3",
+      "file": "chunks/chunk_1_3.glb",
+      "x": 250,
+      "z": 750,
+      "bytes": 37392
+    },
+    {
+      "id": "1_4",
+      "file": "chunks/chunk_1_4.glb",
+      "x": 250,
+      "z": 1000,
+      "bytes": 19436
+    },
+    {
+      "id": "1_5",
+      "file": "chunks/chunk_1_5.glb",
+      "x": 250,
+      "z": 1250,
+      "bytes": 19744
+    },
+    {
+      "id": "1_6",
+      "file": "chunks/chunk_1_6.glb",
+      "x": 250,
+      "z": 1500,
+      "bytes": 22432
+    },
+    {
+      "id": "1_7",
+      "file": "chunks/chunk_1_7.glb",
+      "x": 250,
+      "z": 1750,
+      "bytes": 20716
+    },
+    {
+      "id": "1_8",
+      "file": "chunks/chunk_1_8.glb",
+      "x": 250,
+      "z": 2000,
+      "bytes": 12280
+    },
+    {
+      "id": "1_9",
+      "file": "chunks/chunk_1_9.glb",
+      "x": 250,
+      "z": 2250,
+      "bytes": 8636
+    },
+    {
+      "id": "2_-1",
+      "file": "chunks/chunk_2_-1.glb",
+      "x": 500,
+      "z": -250,
+      "bytes": 6292
+    },
+    {
+      "id": "2_-10",
+      "file": "chunks/chunk_2_-10.glb",
+      "x": 500,
+      "z": -2500,
+      "bytes": 63712
+    },
+    {
+      "id": "2_-11",
+      "file": "chunks/chunk_2_-11.glb",
+      "x": 500,
+      "z": -2750,
+      "bytes": 81784
+    },
+    {
+      "id": "2_-12",
+      "file": "chunks/chunk_2_-12.glb",
+      "x": 500,
+      "z": -3000,
+      "bytes": 92028
+    },
+    {
+      "id": "2_-13",
+      "file": "chunks/chunk_2_-13.glb",
+      "x": 500,
+      "z": -3250,
+      "bytes": 68524
+    },
+    {
+      "id": "2_-14",
+      "file": "chunks/chunk_2_-14.glb",
+      "x": 500,
+      "z": -3500,
+      "bytes": 87184
+    },
+    {
+      "id": "2_-15",
+      "file": "chunks/chunk_2_-15.glb",
+      "x": 500,
+      "z": -3750,
+      "bytes": 77572
+    },
+    {
+      "id": "2_-2",
+      "file": "chunks/chunk_2_-2.glb",
+      "x": 500,
+      "z": -500,
+      "bytes": 2108
+    },
+    {
+      "id": "2_-3",
+      "file": "chunks/chunk_2_-3.glb",
+      "x": 500,
+      "z": -750,
+      "bytes": 2288
+    },
+    {
+      "id": "2_-4",
+      "file": "chunks/chunk_2_-4.glb",
+      "x": 500,
+      "z": -1000,
+      "bytes": 20728
+    },
+    {
+      "id": "2_-5",
+      "file": "chunks/chunk_2_-5.glb",
+      "x": 500,
+      "z": -1250,
+      "bytes": 25052
+    },
+    {
+      "id": "2_-6",
+      "file": "chunks/chunk_2_-6.glb",
+      "x": 500,
+      "z": -1500,
+      "bytes": 24072
+    },
+    {
+      "id": "2_-7",
+      "file": "chunks/chunk_2_-7.glb",
+      "x": 500,
+      "z": -1750,
+      "bytes": 48412
+    },
+    {
+      "id": "2_-8",
+      "file": "chunks/chunk_2_-8.glb",
+      "x": 500,
+      "z": -2000,
+      "bytes": 24328
+    },
+    {
+      "id": "2_-9",
+      "file": "chunks/chunk_2_-9.glb",
+      "x": 500,
+      "z": -2250,
+      "bytes": 40184
+    },
+    {
+      "id": "2_0",
+      "file": "chunks/chunk_2_0.glb",
+      "x": 500,
+      "z": 0,
+      "bytes": 26496
+    },
+    {
+      "id": "2_1",
+      "file": "chunks/chunk_2_1.glb",
+      "x": 500,
+      "z": 250,
+      "bytes": 70292
+    },
+    {
+      "id": "2_10",
+      "file": "chunks/chunk_2_10.glb",
+      "x": 500,
+      "z": 2500,
+      "bytes": 9472
+    },
+    {
+      "id": "2_11",
+      "file": "chunks/chunk_2_11.glb",
+      "x": 500,
+      "z": 2750,
+      "bytes": 19360
+    },
+    {
+      "id": "2_12",
+      "file": "chunks/chunk_2_12.glb",
+      "x": 500,
+      "z": 3000,
+      "bytes": 27584
+    },
+    {
+      "id": "2_13",
+      "file": "chunks/chunk_2_13.glb",
+      "x": 500,
+      "z": 3250,
+      "bytes": 35708
+    },
+    {
+      "id": "2_14",
+      "file": "chunks/chunk_2_14.glb",
+      "x": 500,
+      "z": 3500,
+      "bytes": 41344
+    },
+    {
+      "id": "2_2",
+      "file": "chunks/chunk_2_2.glb",
+      "x": 500,
+      "z": 500,
+      "bytes": 48948
+    },
+    {
+      "id": "2_3",
+      "file": "chunks/chunk_2_3.glb",
+      "x": 500,
+      "z": 750,
+      "bytes": 44880
+    },
+    {
+      "id": "2_4",
+      "file": "chunks/chunk_2_4.glb",
+      "x": 500,
+      "z": 1000,
+      "bytes": 13588
+    },
+    {
+      "id": "2_5",
+      "file": "chunks/chunk_2_5.glb",
+      "x": 500,
+      "z": 1250,
+      "bytes": 15032
+    },
+    {
+      "id": "2_6",
+      "file": "chunks/chunk_2_6.glb",
+      "x": 500,
+      "z": 1500,
+      "bytes": 13184
+    },
+    {
+      "id": "2_7",
+      "file": "chunks/chunk_2_7.glb",
+      "x": 500,
+      "z": 1750,
+      "bytes": 7716
+    },
+    {
+      "id": "2_8",
+      "file": "chunks/chunk_2_8.glb",
+      "x": 500,
+      "z": 2000,
+      "bytes": 11328
+    },
+    {
+      "id": "2_9",
+      "file": "chunks/chunk_2_9.glb",
+      "x": 500,
+      "z": 2250,
+      "bytes": 7096
+    },
+    {
+      "id": "3_-1",
+      "file": "chunks/chunk_3_-1.glb",
+      "x": 750,
+      "z": -250,
+      "bytes": 36208
+    },
+    {
+      "id": "3_-10",
+      "file": "chunks/chunk_3_-10.glb",
+      "x": 750,
+      "z": -2500,
+      "bytes": 36532
+    },
+    {
+      "id": "3_-11",
+      "file": "chunks/chunk_3_-11.glb",
+      "x": 750,
+      "z": -2750,
+      "bytes": 106260
+    },
+    {
+      "id": "3_-12",
+      "file": "chunks/chunk_3_-12.glb",
+      "x": 750,
+      "z": -3000,
+      "bytes": 109252
+    },
+    {
+      "id": "3_-13",
+      "file": "chunks/chunk_3_-13.glb",
+      "x": 750,
+      "z": -3250,
+      "bytes": 128456
+    },
+    {
+      "id": "3_-14",
+      "file": "chunks/chunk_3_-14.glb",
+      "x": 750,
+      "z": -3500,
+      "bytes": 103724
+    },
+    {
+      "id": "3_-15",
+      "file": "chunks/chunk_3_-15.glb",
+      "x": 750,
+      "z": -3750,
+      "bytes": 79464
+    },
+    {
+      "id": "3_-2",
+      "file": "chunks/chunk_3_-2.glb",
+      "x": 750,
+      "z": -500,
+      "bytes": 16908
+    },
+    {
+      "id": "3_-3",
+      "file": "chunks/chunk_3_-3.glb",
+      "x": 750,
+      "z": -750,
+      "bytes": 8196
+    },
+    {
+      "id": "3_-4",
+      "file": "chunks/chunk_3_-4.glb",
+      "x": 750,
+      "z": -1000,
+      "bytes": 2400
+    },
+    {
+      "id": "3_-5",
+      "file": "chunks/chunk_3_-5.glb",
+      "x": 750,
+      "z": -1250,
+      "bytes": 3820
+    },
+    {
+      "id": "3_-6",
+      "file": "chunks/chunk_3_-6.glb",
+      "x": 750,
+      "z": -1500,
+      "bytes": 6032
+    },
+    {
+      "id": "3_-7",
+      "file": "chunks/chunk_3_-7.glb",
+      "x": 750,
+      "z": -1750,
+      "bytes": 8084
+    },
+    {
+      "id": "3_-8",
+      "file": "chunks/chunk_3_-8.glb",
+      "x": 750,
+      "z": -2000,
+      "bytes": 3816
+    },
+    {
+      "id": "3_-9",
+      "file": "chunks/chunk_3_-9.glb",
+      "x": 750,
+      "z": -2250,
+      "bytes": 9824
+    },
+    {
+      "id": "3_0",
+      "file": "chunks/chunk_3_0.glb",
+      "x": 750,
+      "z": 0,
+      "bytes": 37516
+    },
+    {
+      "id": "3_1",
+      "file": "chunks/chunk_3_1.glb",
+      "x": 750,
+      "z": 250,
+      "bytes": 65700
+    },
+    {
+      "id": "3_10",
+      "file": "chunks/chunk_3_10.glb",
+      "x": 750,
+      "z": 2500,
+      "bytes": 5368
+    },
+    {
+      "id": "3_11",
+      "file": "chunks/chunk_3_11.glb",
+      "x": 750,
+      "z": 2750,
+      "bytes": 14776
+    },
+    {
+      "id": "3_12",
+      "file": "chunks/chunk_3_12.glb",
+      "x": 750,
+      "z": 3000,
+      "bytes": 27184
+    },
+    {
+      "id": "3_13",
+      "file": "chunks/chunk_3_13.glb",
+      "x": 750,
+      "z": 3250,
+      "bytes": 30544
+    },
+    {
+      "id": "3_14",
+      "file": "chunks/chunk_3_14.glb",
+      "x": 750,
+      "z": 3500,
+      "bytes": 62580
+    },
+    {
+      "id": "3_2",
+      "file": "chunks/chunk_3_2.glb",
+      "x": 750,
+      "z": 500,
+      "bytes": 49740
+    },
+    {
+      "id": "3_3",
+      "file": "chunks/chunk_3_3.glb",
+      "x": 750,
+      "z": 750,
+      "bytes": 33684
+    },
+    {
+      "id": "3_4",
+      "file": "chunks/chunk_3_4.glb",
+      "x": 750,
+      "z": 1000,
+      "bytes": 10656
+    },
+    {
+      "id": "3_5",
+      "file": "chunks/chunk_3_5.glb",
+      "x": 750,
+      "z": 1250,
+      "bytes": 8168
+    },
+    {
+      "id": "3_6",
+      "file": "chunks/chunk_3_6.glb",
+      "x": 750,
+      "z": 1500,
+      "bytes": 10656
+    },
+    {
+      "id": "3_7",
+      "file": "chunks/chunk_3_7.glb",
+      "x": 750,
+      "z": 1750,
+      "bytes": 16716
+    },
+    {
+      "id": "3_8",
+      "file": "chunks/chunk_3_8.glb",
+      "x": 750,
+      "z": 2000,
+      "bytes": 6300
+    },
+    {
+      "id": "3_9",
+      "file": "chunks/chunk_3_9.glb",
+      "x": 750,
+      "z": 2250,
+      "bytes": 4820
+    },
+    {
+      "id": "4_-1",
+      "file": "chunks/chunk_4_-1.glb",
+      "x": 1000,
+      "z": -250,
+      "bytes": 25940
+    },
+    {
+      "id": "4_-10",
+      "file": "chunks/chunk_4_-10.glb",
+      "x": 1000,
+      "z": -2500,
+      "bytes": 3640
+    },
+    {
+      "id": "4_-11",
+      "file": "chunks/chunk_4_-11.glb",
+      "x": 1000,
+      "z": -2750,
+      "bytes": 8792
+    },
+    {
+      "id": "4_-12",
+      "file": "chunks/chunk_4_-12.glb",
+      "x": 1000,
+      "z": -3000,
+      "bytes": 46716
+    },
+    {
+      "id": "4_-13",
+      "file": "chunks/chunk_4_-13.glb",
+      "x": 1000,
+      "z": -3250,
+      "bytes": 79348
+    },
+    {
+      "id": "4_-14",
+      "file": "chunks/chunk_4_-14.glb",
+      "x": 1000,
+      "z": -3500,
+      "bytes": 108792
+    },
+    {
+      "id": "4_-15",
+      "file": "chunks/chunk_4_-15.glb",
+      "x": 1000,
+      "z": -3750,
+      "bytes": 94864
+    },
+    {
+      "id": "4_-2",
+      "file": "chunks/chunk_4_-2.glb",
+      "x": 1000,
+      "z": -500,
+      "bytes": 26348
+    },
+    {
+      "id": "4_-3",
+      "file": "chunks/chunk_4_-3.glb",
+      "x": 1000,
+      "z": -750,
+      "bytes": 41132
+    },
+    {
+      "id": "4_-4",
+      "file": "chunks/chunk_4_-4.glb",
+      "x": 1000,
+      "z": -1000,
+      "bytes": 25988
+    },
+    {
+      "id": "4_-5",
+      "file": "chunks/chunk_4_-5.glb",
+      "x": 1000,
+      "z": -1250,
+      "bytes": 15684
+    },
+    {
+      "id": "4_-6",
+      "file": "chunks/chunk_4_-6.glb",
+      "x": 1000,
+      "z": -1500,
+      "bytes": 5920
+    },
+    {
+      "id": "4_-7",
+      "file": "chunks/chunk_4_-7.glb",
+      "x": 1000,
+      "z": -1750,
+      "bytes": 2272
+    },
+    {
+      "id": "4_-8",
+      "file": "chunks/chunk_4_-8.glb",
+      "x": 1000,
+      "z": -2000,
+      "bytes": 2112
+    },
+    {
+      "id": "4_-9",
+      "file": "chunks/chunk_4_-9.glb",
+      "x": 1000,
+      "z": -2250,
+      "bytes": 2100
+    },
+    {
+      "id": "4_0",
+      "file": "chunks/chunk_4_0.glb",
+      "x": 1000,
+      "z": 0,
+      "bytes": 38688
+    },
+    {
+      "id": "4_1",
+      "file": "chunks/chunk_4_1.glb",
+      "x": 1000,
+      "z": 250,
+      "bytes": 43596
+    },
+    {
+      "id": "4_10",
+      "file": "chunks/chunk_4_10.glb",
+      "x": 1000,
+      "z": 2500,
+      "bytes": 16308
+    },
+    {
+      "id": "4_11",
+      "file": "chunks/chunk_4_11.glb",
+      "x": 1000,
+      "z": 2750,
+      "bytes": 23752
+    },
+    {
+      "id": "4_12",
+      "file": "chunks/chunk_4_12.glb",
+      "x": 1000,
+      "z": 3000,
+      "bytes": 30920
+    },
+    {
+      "id": "4_13",
+      "file": "chunks/chunk_4_13.glb",
+      "x": 1000,
+      "z": 3250,
+      "bytes": 44480
+    },
+    {
+      "id": "4_14",
+      "file": "chunks/chunk_4_14.glb",
+      "x": 1000,
+      "z": 3500,
+      "bytes": 46780
+    },
+    {
+      "id": "4_2",
+      "file": "chunks/chunk_4_2.glb",
+      "x": 1000,
+      "z": 500,
+      "bytes": 113776
+    },
+    {
+      "id": "4_3",
+      "file": "chunks/chunk_4_3.glb",
+      "x": 1000,
+      "z": 750,
+      "bytes": 31636
+    },
+    {
+      "id": "4_4",
+      "file": "chunks/chunk_4_4.glb",
+      "x": 1000,
+      "z": 1000,
+      "bytes": 16644
+    },
+    {
+      "id": "4_5",
+      "file": "chunks/chunk_4_5.glb",
+      "x": 1000,
+      "z": 1250,
+      "bytes": 16208
+    },
+    {
+      "id": "4_6",
+      "file": "chunks/chunk_4_6.glb",
+      "x": 1000,
+      "z": 1500,
+      "bytes": 7508
+    },
+    {
+      "id": "4_7",
+      "file": "chunks/chunk_4_7.glb",
+      "x": 1000,
+      "z": 1750,
+      "bytes": 11532
+    },
+    {
+      "id": "4_8",
+      "file": "chunks/chunk_4_8.glb",
+      "x": 1000,
+      "z": 2000,
+      "bytes": 4708
+    },
+    {
+      "id": "4_9",
+      "file": "chunks/chunk_4_9.glb",
+      "x": 1000,
+      "z": 2250,
+      "bytes": 10980
+    },
+    {
+      "id": "5_-1",
+      "file": "chunks/chunk_5_-1.glb",
+      "x": 1250,
+      "z": -250,
+      "bytes": 44392
+    },
+    {
+      "id": "5_-10",
+      "file": "chunks/chunk_5_-10.glb",
+      "x": 1250,
+      "z": -2500,
+      "bytes": 4024
+    },
+    {
+      "id": "5_-11",
+      "file": "chunks/chunk_5_-11.glb",
+      "x": 1250,
+      "z": -2750,
+      "bytes": 2244
+    },
+    {
+      "id": "5_-12",
+      "file": "chunks/chunk_5_-12.glb",
+      "x": 1250,
+      "z": -3000,
+      "bytes": 2272
+    },
+    {
+      "id": "5_-13",
+      "file": "chunks/chunk_5_-13.glb",
+      "x": 1250,
+      "z": -3250,
+      "bytes": 21460
+    },
+    {
+      "id": "5_-14",
+      "file": "chunks/chunk_5_-14.glb",
+      "x": 1250,
+      "z": -3500,
+      "bytes": 65576
+    },
+    {
+      "id": "5_-15",
+      "file": "chunks/chunk_5_-15.glb",
+      "x": 1250,
+      "z": -3750,
+      "bytes": 90860
+    },
+    {
+      "id": "5_-2",
+      "file": "chunks/chunk_5_-2.glb",
+      "x": 1250,
+      "z": -500,
+      "bytes": 47924
+    },
+    {
+      "id": "5_-3",
+      "file": "chunks/chunk_5_-3.glb",
+      "x": 1250,
+      "z": -750,
+      "bytes": 59372
+    },
+    {
+      "id": "5_-4",
+      "file": "chunks/chunk_5_-4.glb",
+      "x": 1250,
+      "z": -1000,
+      "bytes": 56952
+    },
+    {
+      "id": "5_-5",
+      "file": "chunks/chunk_5_-5.glb",
+      "x": 1250,
+      "z": -1250,
+      "bytes": 45624
+    },
+    {
+      "id": "5_-6",
+      "file": "chunks/chunk_5_-6.glb",
+      "x": 1250,
+      "z": -1500,
+      "bytes": 20708
+    },
+    {
+      "id": "5_-7",
+      "file": "chunks/chunk_5_-7.glb",
+      "x": 1250,
+      "z": -1750,
+      "bytes": 40452
+    },
+    {
+      "id": "5_-8",
+      "file": "chunks/chunk_5_-8.glb",
+      "x": 1250,
+      "z": -2000,
+      "bytes": 40032
+    },
+    {
+      "id": "5_-9",
+      "file": "chunks/chunk_5_-9.glb",
+      "x": 1250,
+      "z": -2250,
+      "bytes": 14252
+    },
+    {
+      "id": "5_0",
+      "file": "chunks/chunk_5_0.glb",
+      "x": 1250,
+      "z": 0,
+      "bytes": 39164
+    },
+    {
+      "id": "5_1",
+      "file": "chunks/chunk_5_1.glb",
+      "x": 1250,
+      "z": 250,
+      "bytes": 48336
+    },
+    {
+      "id": "5_10",
+      "file": "chunks/chunk_5_10.glb",
+      "x": 1250,
+      "z": 2500,
+      "bytes": 51404
+    },
+    {
+      "id": "5_11",
+      "file": "chunks/chunk_5_11.glb",
+      "x": 1250,
+      "z": 2750,
+      "bytes": 51532
+    },
+    {
+      "id": "5_12",
+      "file": "chunks/chunk_5_12.glb",
+      "x": 1250,
+      "z": 3000,
+      "bytes": 56860
+    },
+    {
+      "id": "5_13",
+      "file": "chunks/chunk_5_13.glb",
+      "x": 1250,
+      "z": 3250,
+      "bytes": 52840
+    },
+    {
+      "id": "5_14",
+      "file": "chunks/chunk_5_14.glb",
+      "x": 1250,
+      "z": 3500,
+      "bytes": 59124
+    },
+    {
+      "id": "5_2",
+      "file": "chunks/chunk_5_2.glb",
+      "x": 1250,
+      "z": 500,
+      "bytes": 76528
+    },
+    {
+      "id": "5_3",
+      "file": "chunks/chunk_5_3.glb",
+      "x": 1250,
+      "z": 750,
+      "bytes": 46028
+    },
+    {
+      "id": "5_4",
+      "file": "chunks/chunk_5_4.glb",
+      "x": 1250,
+      "z": 1000,
+      "bytes": 28796
+    },
+    {
+      "id": "5_5",
+      "file": "chunks/chunk_5_5.glb",
+      "x": 1250,
+      "z": 1250,
+      "bytes": 23888
+    },
+    {
+      "id": "5_6",
+      "file": "chunks/chunk_5_6.glb",
+      "x": 1250,
+      "z": 1500,
+      "bytes": 23344
+    },
+    {
+      "id": "5_7",
+      "file": "chunks/chunk_5_7.glb",
+      "x": 1250,
+      "z": 1750,
+      "bytes": 40600
+    },
+    {
+      "id": "5_8",
+      "file": "chunks/chunk_5_8.glb",
+      "x": 1250,
+      "z": 2000,
+      "bytes": 22940
+    },
+    {
+      "id": "5_9",
+      "file": "chunks/chunk_5_9.glb",
+      "x": 1250,
+      "z": 2250,
+      "bytes": 37096
+    },
+    {
+      "id": "6_-1",
+      "file": "chunks/chunk_6_-1.glb",
+      "x": 1500,
+      "z": -250,
+      "bytes": 55912
+    },
+    {
+      "id": "6_-10",
+      "file": "chunks/chunk_6_-10.glb",
+      "x": 1500,
+      "z": -2500,
+      "bytes": 52532
+    },
+    {
+      "id": "6_-11",
+      "file": "chunks/chunk_6_-11.glb",
+      "x": 1500,
+      "z": -2750,
+      "bytes": 12696
+    },
+    {
+      "id": "6_-12",
+      "file": "chunks/chunk_6_-12.glb",
+      "x": 1500,
+      "z": -3000,
+      "bytes": 2280
+    },
+    {
+      "id": "6_-13",
+      "file": "chunks/chunk_6_-13.glb",
+      "x": 1500,
+      "z": -3250,
+      "bytes": 2108
+    },
+    {
+      "id": "6_-14",
+      "file": "chunks/chunk_6_-14.glb",
+      "x": 1500,
+      "z": -3500,
+      "bytes": 18344
+    },
+    {
+      "id": "6_-15",
+      "file": "chunks/chunk_6_-15.glb",
+      "x": 1500,
+      "z": -3750,
+      "bytes": 29476
+    },
+    {
+      "id": "6_-2",
+      "file": "chunks/chunk_6_-2.glb",
+      "x": 1500,
+      "z": -500,
+      "bytes": 66812
+    },
+    {
+      "id": "6_-3",
+      "file": "chunks/chunk_6_-3.glb",
+      "x": 1500,
+      "z": -750,
+      "bytes": 75556
+    },
+    {
+      "id": "6_-4",
+      "file": "chunks/chunk_6_-4.glb",
+      "x": 1500,
+      "z": -1000,
+      "bytes": 84892
+    },
+    {
+      "id": "6_-5",
+      "file": "chunks/chunk_6_-5.glb",
+      "x": 1500,
+      "z": -1250,
+      "bytes": 89468
+    },
+    {
+      "id": "6_-6",
+      "file": "chunks/chunk_6_-6.glb",
+      "x": 1500,
+      "z": -1500,
+      "bytes": 82112
+    },
+    {
+      "id": "6_-7",
+      "file": "chunks/chunk_6_-7.glb",
+      "x": 1500,
+      "z": -1750,
+      "bytes": 93836
+    },
+    {
+      "id": "6_-8",
+      "file": "chunks/chunk_6_-8.glb",
+      "x": 1500,
+      "z": -2000,
+      "bytes": 75880
+    },
+    {
+      "id": "6_-9",
+      "file": "chunks/chunk_6_-9.glb",
+      "x": 1500,
+      "z": -2250,
+      "bytes": 74404
+    },
+    {
+      "id": "6_0",
+      "file": "chunks/chunk_6_0.glb",
+      "x": 1500,
+      "z": 0,
+      "bytes": 44152
+    },
+    {
+      "id": "6_1",
+      "file": "chunks/chunk_6_1.glb",
+      "x": 1500,
+      "z": 250,
+      "bytes": 63696
+    },
+    {
+      "id": "6_10",
+      "file": "chunks/chunk_6_10.glb",
+      "x": 1500,
+      "z": 2500,
+      "bytes": 49692
+    },
+    {
+      "id": "6_11",
+      "file": "chunks/chunk_6_11.glb",
+      "x": 1500,
+      "z": 2750,
+      "bytes": 34916
+    },
+    {
+      "id": "6_12",
+      "file": "chunks/chunk_6_12.glb",
+      "x": 1500,
+      "z": 3000,
+      "bytes": 48180
+    },
+    {
+      "id": "6_13",
+      "file": "chunks/chunk_6_13.glb",
+      "x": 1500,
+      "z": 3250,
+      "bytes": 48608
+    },
+    {
+      "id": "6_14",
+      "file": "chunks/chunk_6_14.glb",
+      "x": 1500,
+      "z": 3500,
+      "bytes": 30172
+    },
+    {
+      "id": "6_2",
+      "file": "chunks/chunk_6_2.glb",
+      "x": 1500,
+      "z": 500,
+      "bytes": 61592
+    },
+    {
+      "id": "6_3",
+      "file": "chunks/chunk_6_3.glb",
+      "x": 1500,
+      "z": 750,
+      "bytes": 58336
+    },
+    {
+      "id": "6_4",
+      "file": "chunks/chunk_6_4.glb",
+      "x": 1500,
+      "z": 1000,
+      "bytes": 36128
+    },
+    {
+      "id": "6_5",
+      "file": "chunks/chunk_6_5.glb",
+      "x": 1500,
+      "z": 1250,
+      "bytes": 36500
+    },
+    {
+      "id": "6_6",
+      "file": "chunks/chunk_6_6.glb",
+      "x": 1500,
+      "z": 1500,
+      "bytes": 66084
+    },
+    {
+      "id": "6_7",
+      "file": "chunks/chunk_6_7.glb",
+      "x": 1500,
+      "z": 1750,
+      "bytes": 47128
+    },
+    {
+      "id": "6_8",
+      "file": "chunks/chunk_6_8.glb",
+      "x": 1500,
+      "z": 2000,
+      "bytes": 52652
+    },
+    {
+      "id": "6_9",
+      "file": "chunks/chunk_6_9.glb",
+      "x": 1500,
+      "z": 2250,
+      "bytes": 57208
+    },
+    {
+      "id": "7_-1",
+      "file": "chunks/chunk_7_-1.glb",
+      "x": 1750,
+      "z": -250,
+      "bytes": 60280
+    },
+    {
+      "id": "7_-10",
+      "file": "chunks/chunk_7_-10.glb",
+      "x": 1750,
+      "z": -2500,
+      "bytes": 38732
+    },
+    {
+      "id": "7_-11",
+      "file": "chunks/chunk_7_-11.glb",
+      "x": 1750,
+      "z": -2750,
+      "bytes": 51676
+    },
+    {
+      "id": "7_-12",
+      "file": "chunks/chunk_7_-12.glb",
+      "x": 1750,
+      "z": -3000,
+      "bytes": 32748
+    },
+    {
+      "id": "7_-13",
+      "file": "chunks/chunk_7_-13.glb",
+      "x": 1750,
+      "z": -3250,
+      "bytes": 2224
+    },
+    {
+      "id": "7_-14",
+      "file": "chunks/chunk_7_-14.glb",
+      "x": 1750,
+      "z": -3500,
+      "bytes": 2116
+    },
+    {
+      "id": "7_-15",
+      "file": "chunks/chunk_7_-15.glb",
+      "x": 1750,
+      "z": -3750,
+      "bytes": 4684
+    },
+    {
+      "id": "7_-2",
+      "file": "chunks/chunk_7_-2.glb",
+      "x": 1750,
+      "z": -500,
+      "bytes": 95604
+    },
+    {
+      "id": "7_-3",
+      "file": "chunks/chunk_7_-3.glb",
+      "x": 1750,
+      "z": -750,
+      "bytes": 83408
+    },
+    {
+      "id": "7_-4",
+      "file": "chunks/chunk_7_-4.glb",
+      "x": 1750,
+      "z": -1000,
+      "bytes": 92216
+    },
+    {
+      "id": "7_-5",
+      "file": "chunks/chunk_7_-5.glb",
+      "x": 1750,
+      "z": -1250,
+      "bytes": 84092
+    },
+    {
+      "id": "7_-6",
+      "file": "chunks/chunk_7_-6.glb",
+      "x": 1750,
+      "z": -1500,
+      "bytes": 99584
+    },
+    {
+      "id": "7_-7",
+      "file": "chunks/chunk_7_-7.glb",
+      "x": 1750,
+      "z": -1750,
+      "bytes": 98664
+    },
+    {
+      "id": "7_-8",
+      "file": "chunks/chunk_7_-8.glb",
+      "x": 1750,
+      "z": -2000,
+      "bytes": 110860
+    },
+    {
+      "id": "7_-9",
+      "file": "chunks/chunk_7_-9.glb",
+      "x": 1750,
+      "z": -2250,
+      "bytes": 71456
+    },
+    {
+      "id": "7_0",
+      "file": "chunks/chunk_7_0.glb",
+      "x": 1750,
+      "z": 0,
+      "bytes": 82700
+    },
+    {
+      "id": "7_1",
+      "file": "chunks/chunk_7_1.glb",
+      "x": 1750,
+      "z": 250,
+      "bytes": 80656
+    },
+    {
+      "id": "7_10",
+      "file": "chunks/chunk_7_10.glb",
+      "x": 1750,
+      "z": 2500,
+      "bytes": 39720
+    },
+    {
+      "id": "7_11",
+      "file": "chunks/chunk_7_11.glb",
+      "x": 1750,
+      "z": 2750,
+      "bytes": 48372
+    },
+    {
+      "id": "7_12",
+      "file": "chunks/chunk_7_12.glb",
+      "x": 1750,
+      "z": 3000,
+      "bytes": 46164
+    },
+    {
+      "id": "7_13",
+      "file": "chunks/chunk_7_13.glb",
+      "x": 1750,
+      "z": 3250,
+      "bytes": 51120
+    },
+    {
+      "id": "7_14",
+      "file": "chunks/chunk_7_14.glb",
+      "x": 1750,
+      "z": 3500,
+      "bytes": 65872
+    },
+    {
+      "id": "7_2",
+      "file": "chunks/chunk_7_2.glb",
+      "x": 1750,
+      "z": 500,
+      "bytes": 78668
+    },
+    {
+      "id": "7_3",
+      "file": "chunks/chunk_7_3.glb",
+      "x": 1750,
+      "z": 750,
+      "bytes": 43108
+    },
+    {
+      "id": "7_4",
+      "file": "chunks/chunk_7_4.glb",
+      "x": 1750,
+      "z": 1000,
+      "bytes": 44920
+    },
+    {
+      "id": "7_5",
+      "file": "chunks/chunk_7_5.glb",
+      "x": 1750,
+      "z": 1250,
+      "bytes": 37556
+    },
+    {
+      "id": "7_6",
+      "file": "chunks/chunk_7_6.glb",
+      "x": 1750,
+      "z": 1500,
+      "bytes": 55652
+    },
+    {
+      "id": "7_7",
+      "file": "chunks/chunk_7_7.glb",
+      "x": 1750,
+      "z": 1750,
+      "bytes": 67784
+    },
+    {
+      "id": "7_8",
+      "file": "chunks/chunk_7_8.glb",
+      "x": 1750,
+      "z": 2000,
+      "bytes": 57652
+    },
+    {
+      "id": "7_9",
+      "file": "chunks/chunk_7_9.glb",
+      "x": 1750,
+      "z": 2250,
+      "bytes": 52424
+    },
+    {
+      "id": "8_-1",
+      "file": "chunks/chunk_8_-1.glb",
+      "x": 2000,
+      "z": -250,
+      "bytes": 94596
+    },
+    {
+      "id": "8_-10",
+      "file": "chunks/chunk_8_-10.glb",
+      "x": 2000,
+      "z": -2500,
+      "bytes": 61972
+    },
+    {
+      "id": "8_-11",
+      "file": "chunks/chunk_8_-11.glb",
+      "x": 2000,
+      "z": -2750,
+      "bytes": 80356
+    },
+    {
+      "id": "8_-12",
+      "file": "chunks/chunk_8_-12.glb",
+      "x": 2000,
+      "z": -3000,
+      "bytes": 78292
+    },
+    {
+      "id": "8_-13",
+      "file": "chunks/chunk_8_-13.glb",
+      "x": 2000,
+      "z": -3250,
+      "bytes": 25168
+    },
+    {
+      "id": "8_-14",
+      "file": "chunks/chunk_8_-14.glb",
+      "x": 2000,
+      "z": -3500,
+      "bytes": 2084
+    },
+    {
+      "id": "8_-15",
+      "file": "chunks/chunk_8_-15.glb",
+      "x": 2000,
+      "z": -3750,
+      "bytes": 2112
+    },
+    {
+      "id": "8_-2",
+      "file": "chunks/chunk_8_-2.glb",
+      "x": 2000,
+      "z": -500,
+      "bytes": 88600
+    },
+    {
+      "id": "8_-3",
+      "file": "chunks/chunk_8_-3.glb",
+      "x": 2000,
+      "z": -750,
+      "bytes": 85872
+    },
+    {
+      "id": "8_-4",
+      "file": "chunks/chunk_8_-4.glb",
+      "x": 2000,
+      "z": -1000,
+      "bytes": 56904
+    },
+    {
+      "id": "8_-5",
+      "file": "chunks/chunk_8_-5.glb",
+      "x": 2000,
+      "z": -1250,
+      "bytes": 73080
+    },
+    {
+      "id": "8_-6",
+      "file": "chunks/chunk_8_-6.glb",
+      "x": 2000,
+      "z": -1500,
+      "bytes": 93012
+    },
+    {
+      "id": "8_-7",
+      "file": "chunks/chunk_8_-7.glb",
+      "x": 2000,
+      "z": -1750,
+      "bytes": 108836
+    },
+    {
+      "id": "8_-8",
+      "file": "chunks/chunk_8_-8.glb",
+      "x": 2000,
+      "z": -2000,
+      "bytes": 115444
+    },
+    {
+      "id": "8_-9",
+      "file": "chunks/chunk_8_-9.glb",
+      "x": 2000,
+      "z": -2250,
+      "bytes": 141552
+    },
+    {
+      "id": "8_0",
+      "file": "chunks/chunk_8_0.glb",
+      "x": 2000,
+      "z": 0,
+      "bytes": 74156
+    },
+    {
+      "id": "8_1",
+      "file": "chunks/chunk_8_1.glb",
+      "x": 2000,
+      "z": 250,
+      "bytes": 91356
+    },
+    {
+      "id": "8_10",
+      "file": "chunks/chunk_8_10.glb",
+      "x": 2000,
+      "z": 2500,
+      "bytes": 43604
+    },
+    {
+      "id": "8_11",
+      "file": "chunks/chunk_8_11.glb",
+      "x": 2000,
+      "z": 2750,
+      "bytes": 44836
+    },
+    {
+      "id": "8_12",
+      "file": "chunks/chunk_8_12.glb",
+      "x": 2000,
+      "z": 3000,
+      "bytes": 38304
+    },
+    {
+      "id": "8_13",
+      "file": "chunks/chunk_8_13.glb",
+      "x": 2000,
+      "z": 3250,
+      "bytes": 30700
+    },
+    {
+      "id": "8_14",
+      "file": "chunks/chunk_8_14.glb",
+      "x": 2000,
+      "z": 3500,
+      "bytes": 51836
+    },
+    {
+      "id": "8_2",
+      "file": "chunks/chunk_8_2.glb",
+      "x": 2000,
+      "z": 500,
+      "bytes": 88508
+    },
+    {
+      "id": "8_3",
+      "file": "chunks/chunk_8_3.glb",
+      "x": 2000,
+      "z": 750,
+      "bytes": 63628
+    },
+    {
+      "id": "8_4",
+      "file": "chunks/chunk_8_4.glb",
+      "x": 2000,
+      "z": 1000,
+      "bytes": 62732
+    },
+    {
+      "id": "8_5",
+      "file": "chunks/chunk_8_5.glb",
+      "x": 2000,
+      "z": 1250,
+      "bytes": 71404
+    },
+    {
+      "id": "8_6",
+      "file": "chunks/chunk_8_6.glb",
+      "x": 2000,
+      "z": 1500,
+      "bytes": 48956
+    },
+    {
+      "id": "8_7",
+      "file": "chunks/chunk_8_7.glb",
+      "x": 2000,
+      "z": 1750,
+      "bytes": 85796
+    },
+    {
+      "id": "8_8",
+      "file": "chunks/chunk_8_8.glb",
+      "x": 2000,
+      "z": 2000,
+      "bytes": 76056
+    },
+    {
+      "id": "8_9",
+      "file": "chunks/chunk_8_9.glb",
+      "x": 2000,
+      "z": 2250,
+      "bytes": 70320
+    },
+    {
+      "id": "9_-1",
+      "file": "chunks/chunk_9_-1.glb",
+      "x": 2250,
+      "z": -250,
+      "bytes": 70596
+    },
+    {
+      "id": "9_-10",
+      "file": "chunks/chunk_9_-10.glb",
+      "x": 2250,
+      "z": -2500,
+      "bytes": 75344
+    },
+    {
+      "id": "9_-11",
+      "file": "chunks/chunk_9_-11.glb",
+      "x": 2250,
+      "z": -2750,
+      "bytes": 85028
+    },
+    {
+      "id": "9_-12",
+      "file": "chunks/chunk_9_-12.glb",
+      "x": 2250,
+      "z": -3000,
+      "bytes": 68308
+    },
+    {
+      "id": "9_-13",
+      "file": "chunks/chunk_9_-13.glb",
+      "x": 2250,
+      "z": -3250,
+      "bytes": 53964
+    },
+    {
+      "id": "9_-14",
+      "file": "chunks/chunk_9_-14.glb",
+      "x": 2250,
+      "z": -3500,
+      "bytes": 7796
+    },
+    {
+      "id": "9_-15",
+      "file": "chunks/chunk_9_-15.glb",
+      "x": 2250,
+      "z": -3750,
+      "bytes": 1880
+    },
+    {
+      "id": "9_-2",
+      "file": "chunks/chunk_9_-2.glb",
+      "x": 2250,
+      "z": -500,
+      "bytes": 66244
+    },
+    {
+      "id": "9_-3",
+      "file": "chunks/chunk_9_-3.glb",
+      "x": 2250,
+      "z": -750,
+      "bytes": 90412
+    },
+    {
+      "id": "9_-4",
+      "file": "chunks/chunk_9_-4.glb",
+      "x": 2250,
+      "z": -1000,
+      "bytes": 69720
+    },
+    {
+      "id": "9_-5",
+      "file": "chunks/chunk_9_-5.glb",
+      "x": 2250,
+      "z": -1250,
+      "bytes": 63380
+    },
+    {
+      "id": "9_-6",
+      "file": "chunks/chunk_9_-6.glb",
+      "x": 2250,
+      "z": -1500,
+      "bytes": 78616
+    },
+    {
+      "id": "9_-7",
+      "file": "chunks/chunk_9_-7.glb",
+      "x": 2250,
+      "z": -1750,
+      "bytes": 121376
+    },
+    {
+      "id": "9_-8",
+      "file": "chunks/chunk_9_-8.glb",
+      "x": 2250,
+      "z": -2000,
+      "bytes": 125408
+    },
+    {
+      "id": "9_-9",
+      "file": "chunks/chunk_9_-9.glb",
+      "x": 2250,
+      "z": -2250,
+      "bytes": 82204
+    },
+    {
+      "id": "9_0",
+      "file": "chunks/chunk_9_0.glb",
+      "x": 2250,
+      "z": 0,
+      "bytes": 84180
+    },
+    {
+      "id": "9_1",
+      "file": "chunks/chunk_9_1.glb",
+      "x": 2250,
+      "z": 250,
+      "bytes": 117196
+    },
+    {
+      "id": "9_10",
+      "file": "chunks/chunk_9_10.glb",
+      "x": 2250,
+      "z": 2500,
+      "bytes": 67848
+    },
+    {
+      "id": "9_11",
+      "file": "chunks/chunk_9_11.glb",
+      "x": 2250,
+      "z": 2750,
+      "bytes": 23076
+    },
+    {
+      "id": "9_12",
+      "file": "chunks/chunk_9_12.glb",
+      "x": 2250,
+      "z": 3000,
+      "bytes": 46776
+    },
+    {
+      "id": "9_13",
+      "file": "chunks/chunk_9_13.glb",
+      "x": 2250,
+      "z": 3250,
+      "bytes": 66124
+    },
+    {
+      "id": "9_14",
+      "file": "chunks/chunk_9_14.glb",
+      "x": 2250,
+      "z": 3500,
+      "bytes": 94956
+    },
+    {
+      "id": "9_2",
+      "file": "chunks/chunk_9_2.glb",
+      "x": 2250,
+      "z": 500,
+      "bytes": 145132
+    },
+    {
+      "id": "9_3",
+      "file": "chunks/chunk_9_3.glb",
+      "x": 2250,
+      "z": 750,
+      "bytes": 44516
+    },
+    {
+      "id": "9_4",
+      "file": "chunks/chunk_9_4.glb",
+      "x": 2250,
+      "z": 1000,
+      "bytes": 62368
+    },
+    {
+      "id": "9_5",
+      "file": "chunks/chunk_9_5.glb",
+      "x": 2250,
+      "z": 1250,
+      "bytes": 82712
+    },
+    {
+      "id": "9_6",
+      "file": "chunks/chunk_9_6.glb",
+      "x": 2250,
+      "z": 1500,
+      "bytes": 80876
+    },
+    {
+      "id": "9_7",
+      "file": "chunks/chunk_9_7.glb",
+      "x": 2250,
+      "z": 1750,
+      "bytes": 74456
+    },
+    {
+      "id": "9_8",
+      "file": "chunks/chunk_9_8.glb",
+      "x": 2250,
+      "z": 2000,
+      "bytes": 75732
+    },
+    {
+      "id": "9_9",
+      "file": "chunks/chunk_9_9.glb",
+      "x": 2250,
+      "z": 2250,
+      "bytes": 92336
+    }
+  ]
+}
