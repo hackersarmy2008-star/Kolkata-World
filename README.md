@@ -1,3 +1,7 @@
+# Velocity • Kolkata simulator
+
+Start with [Phase 3 launch and controls](PHASE3.md), [traffic](TRAFFIC.md) and [tests and limitations](PHASE3_TESTS.md). The game is at / on phase-3-simulator-integration. The original viewer is now at /map.html. The following instructions describe the V6 map baseline.
+
 # Kolkata World V6
 
 Standalone Three.js map viewer and streaming library. The existing simulator is outside this project phase. Use the location picker to visit Howrah Bridge, Babu Ghat, Burrabazar, Sealdah or Prinsep Ghat. Orbit with one finger or mouse drag. Pinch or scroll to zoom, and pan with two fingers or right drag. Select Street view for a lower camera. Cycle advances time, Rain changes weather and Stats opens diagnostics.
@@ -12,7 +16,7 @@ npm ci
 npm run dev -- --host 0.0.0.0 --port 3000 --strictPort
 ```
 
-Open http://localhost:3000/ or the printed network address on a trusted LAN. Append ?debug to show frame statistics. Start with LOW on Android. Mobile performance needs physical validation.
+Open http://localhost:3000/map.html or the printed network address on a trusted LAN. Append ?debug to show frame statistics. Start with LOW on Android. Mobile performance needs physical validation.
 
 ## Build and verification
 

@@ -1,59 +1,68 @@
 <!doctype html>
-<html lang="en">
-    <head>
-        <meta charset="utf-8" />
-        <meta
-            name="viewport"
-            content="width=device-width,initial-scale=1,viewport-fit=cover"
-        />
-        <title>Kolkata World • V6</title>
-        <link rel="icon" href="data:," />
-    </head>
-    <body>
-        <header>
-            <div class="brand">
-                <svg viewBox="0 0 50 40">
-                    <path
-                        d="M2 32h46M4 28L13 5l12 11L37 5l9 23M13 37V6m24 0v32M6 26h38M13 16l7 10 5-10 5 10 7-10"
-                    />
-                </svg>
-                <div>
-                    KOLKATA <span>WORLD</span
-                    ><small id="coords">HOOGHLY RIVER · INDIA</small>
-                </div>
-                <b>V6</b>
-            </div>
-            <button id="inspect" aria-label="Diagnostics">Stats</button>
-            <output id="status" role="status">Preparing map…</output>
-        </header>
-        <pre id="debug" hidden></pre>
-        <nav aria-label="World controls">
-            <label class="place"
-                >LOCATION<select id="place" aria-label="Location"></select
-            ></label>
-            <button id="view">Street view</button>
-            <label
-                >LIGHT <output id="hour"></output
-                ><input
-                    id="time"
-                    aria-label="Time of day"
-                    type="range"
-                    min="0"
-                    max="23.99"
-                    step=".01"
-                    value="15.5"
-            /></label>
-            <button id="cycle" aria-pressed="false">Cycle</button>
-            <button id="rain" aria-pressed="false">Rain</button>
-            <label
-                >GRAPHICS<select id="preset" aria-label="Graphics">
-                    <option>LOW</option>
-                    <option>BALANCED</option>
-                    <option>HIGH</option>
-                    <option>ULTRA</option>
-                </select></label
-            >
-        </nav>
-        <script type="module" src="/src/main.js"></script>
-    </body>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" href="data:," />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"
+    />
+    <title>Velocity • Kolkata, India</title>
+    <link rel="stylesheet" href="/simulator/style.css" />
+  </head>
+  <body>
+    <main id="hud">
+      <header>
+        <strong><i>///</i> VELOCITY</strong
+        ><small
+          ><b></b> KOLKATA · IN &nbsp; / &nbsp;
+          <span id="area">DOWNTOWN</span></small
+        >
+        <small id="road"></small><small id="online"></small>
+      </header>
+      <nav>
+        <button id="garage" title="Garage (G)"></button
+        ><button id="camera" title="Camera (C)"></button
+        ><button id="settings" title="Settings"></button
+        ><button id="pause" title="Pause (Esc)"></button>
+      </nav>
+      <div id="way">
+        <span id="distance"></span>
+        <div></div>
+      </div>
+      <div id="timer"></div>
+      <section>
+        <canvas id="map" width="360" height="360"></canvas
+        ><small id="label"></small>
+      </section>
+      <aside>
+        <canvas id="rev" width="500" height="500"></canvas>
+        <div id="speed">000</div>
+        <small>KM/H</small><em id="gear">1</em>
+      </aside>
+      <footer>
+        <button data-key="left"></button><button data-key="right"></button>
+        <div></div>
+        <button data-key="hand" title="Handbrake"></button
+        ><button data-key="brake"></button><button data-key="gas"></button>
+      </footer>
+      <div id="help">
+        WASD &nbsp; DRIVE &nbsp; · &nbsp; SPACE &nbsp; HANDBRAKE &nbsp; · &nbsp;
+        C &nbsp; CAMERA
+      </div>
+    </main>
+    <div id="tools">
+      <button id="signalL" title="Left indicator (Q)">◀</button
+      ><button id="horn" title="Horn (H)">HORN</button
+      ><button id="signalR" title="Right indicator (E)">▶</button
+      ><button id="shoot" title="Photo (P)">PHOTO</button>
+    </div>
+    <div id="zoom">
+      <button id="near">+</button><button id="far">−</button
+      ><button id="save">SAVE PNG</button>
+    </div>
+    <dialog></dialog>
+    <div id="load">STARTING ENGINE</div>
+    <script type="module" src="/simulator/main.js"></script>
+  </body>
 </html>

@@ -28,7 +28,7 @@ try {
         window.requestAnimationFrame = (fn) =>
             fn.name === 'onAnimationFrame' ? 0 : raf(fn);
     });
-    await p.goto(process.env.VIEWER || 'http://localhost:3000');
+    await p.goto(process.env.VIEWER || 'http://localhost:3000/map.html');
     await p.waitForFunction(() => window.kolkata, null, {
         polling: 100,
         timeout: 90000,

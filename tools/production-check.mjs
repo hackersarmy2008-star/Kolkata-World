@@ -18,7 +18,7 @@ try {
     p.on('response', (r) => {
         if (r.status() >= 400) errors.push(r.url());
     });
-    await p.goto('http://127.0.0.1:4173/');
+    await p.goto('http://127.0.0.1:4173/map.html');
     await p.waitForFunction(
         () =>
             document

@@ -570,7 +570,7 @@ export function detail(world, info, index) {
         }
     }
     function tree(x, z, seed) {
-        if (rand(seed + 8) > [0.28, 0.62, 0.85, 1][level] || !clear(x, z, 1.1))
+        if (rand(seed + 8) > Math.min([.28,.62,.85,1][level],[0,.28,.62,1][world.vegetation??3]) || !clear(x, z, 1.1))
             return;
         let y = ground(x, z),
             h = 4 + rand(seed) * 5;

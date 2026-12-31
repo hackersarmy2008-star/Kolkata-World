@@ -6,3 +6,5 @@ V5 reuses the repository's existing map, DEM, models, HDR environments and textu
 - Several filenames correspond to Poly Haven materials and skies. Check the original download records against [Poly Haven licensing](https://polyhaven.com/license) before assuming CC0 for a particular file. DEM and model provenance must also be confirmed by the repository owner.
 - Three.js and meshoptimizer declare MIT. The project also uses earcut (ISC), polygon-clipping and glTF Transform tooling. See package-lock.json and each installed package's licence for exact versions and terms. The optional benchmark uses Playwright Core. Pillow and ImageMagick are offline generation tools.
 - No blanket licence for the repository or third-party data is granted by this inventory. Confirm source rights and retain required distribution notices before public release.
+
+Velocity uses original procedural vehicle shapes and synthesized audio. Font and library notices are in simulator/licenses. Vehicle names identify approximate profiles and imply no manufacturer endorsement.
