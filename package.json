@@ -10,7 +10,7 @@
     "test": "node tools/verify-world.mjs && node tools/collision-test.mjs",
     "build:mobile": "VITE_CORE_ONLY=1 vite build --outDir dist-mobile && node tools/runtime.mjs --mobile",
     "start": "vite",
-    "test:game": "node simulator/physics.test.js && node simulator/systems.test.js && node tools/drive3.mjs",
+    "test:game": "node simulator/physics.test.js && node simulator/systems.test.js && node simulator/navigation.test.js && node tools/drive3.mjs",
     "lint": "eslint simulator tools/drive3.mjs tools/play3.mjs vite.config.js"
   },
   "devDependencies": {

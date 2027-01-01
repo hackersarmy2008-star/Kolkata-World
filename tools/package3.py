@@ -1,0 +1,34 @@
+"""Package either build and its notices. Source archive includes the runtime inputs."""
+import json
+from pathlib import Path
+from zipfile import ZipFile, ZIP_DEFLATED
+from sys import argv
+
+root = Path(__file__).resolve().parents[1]
+output = Path(argv[1] if len(argv)>1 else root).resolve()
+output.mkdir(exist_ok=True,parents=True)
+docs = [root/name for name in ('PHASE3.md','TRAFFIC.md','LICENSES.md','PHASE3_TESTS.md')]
+for target,folder in [('mobile','dist-mobile'),('desktop','dist'),('source','dist')]:
+    build = root/folder
+    assets = json.loads((build/'runtime.json').read_text())['files']
+    assert sum(path.endswith('.glb') for path in assets)==1018
+    assert all((build/path).stat().st_size==meta['bytes'] for path,meta in assets.items())
+    base = root if target=='source' else build
+    if target=='source':
+        files = [root/'public'/name for name in assets]
+        for directory in ['src','simulator','tools','examples']:
+            files.extend(p for p in (root/directory).rglob('*') if p.is_file() and '__pycache__' not in p.parts)
+        for pattern in ('*.md','*.html','package*.json','vite.config.js','eslint.config.js'):
+            files.extend(root.glob(pattern))
+    else:
+        files = [p for p in build.rglob('*') if p.is_file()]
+    dest=output/('Velocity-Kolkata-'+target+'.zip')
+    with ZipFile(dest,'w',compression=ZIP_DEFLATED,compresslevel=3) as archive:
+        for p in sorted(set(files)):
+            archive.write(p,p.relative_to(base))
+        if target!='source':
+            for p in docs+list((root/'simulator/licenses').glob('*.txt')):
+                archive.write(p,p.relative_to(root))
+    with ZipFile(dest) as archive:
+        assert archive.testzip() is None
+    print(dest, dest.stat().st_size, flush=True)
