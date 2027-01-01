@@ -15,19 +15,28 @@ export function bindRoad(d, map) {
     }
     return best;
   };
-  d.floor = (x, z, y) => d.deck(x, z, y) ?? map.heightAt(x, z);
+  const pavement = (x, z, y) =>
+    map.getRoadLevels(x, z, true).find((h) => Math.abs(h - y) < 0.75);
+  d.floor = (x, z, y) =>
+    d.deck(x, z, y) ?? pavement(x, z, y) ?? map.heightAt(x, z);
   d.sample = (x, z, y) => {
     const road = d.deck(x, z, y);
-    const ground = road ?? map.heightAt(x, z);
+    const walk = road == null ? pavement(x, z, y) : undefined;
+    const ground = road ?? walk ?? map.heightAt(x, z);
     function slope(a, b) {
-      const h = road == null ? map.heightAt(a, b) : d.deck(a, b, ground);
+      const h =
+        road == null
+          ? walk == null
+            ? map.heightAt(a, b)
+            : pavement(a, b, ground)
+          : d.deck(a, b, ground);
       return h == null ? 0 : clamp((h - ground) / 0.28, -0.24, 0.24);
     }
     return {
       y: ground,
       sx: slope(x + 0.28, z),
       sz: slope(x, z + 0.28),
-      surface: road == null ? "grass" : "asphalt",
+      surface: road == null && walk == null ? "grass" : "asphalt",
     };
   };
   d.ready = () => {

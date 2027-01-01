@@ -14,6 +14,20 @@ export const widths = {
     cycleway: 2,
 };
 export const howrah = 'way/204283631';
+export const approaches = new Set([
+    'way/239266480',
+    'way/239266483',
+    'way/875641793',
+    'way/875641794',
+]);
+// Slight crest with a level centre at the measured spawn.
+export const deckY = (t) =>
+    22 - 0.65 * Math.max(0, Math.abs(2 * t - 1) - 0.04) ** 2;
+export function elevation(s, x, z, h, ground) {
+    if (!s.profile) return ground(x, z) + h;
+    const f = clamp(((x - s.a[0]) * s.dx + (z - s.a[1]) * s.dz) / s.len, 0, 1);
+    return Math.max(ground(x, z), mix(s.profile[0], s.profile[1], f));
+}
 const key = (p) => p[0] + ',' + p[1];
 const clamp = (x, a, b) => Math.min(b, Math.max(a, x));
 const mix = (a, b, u) => a + (b - a) * u;
@@ -109,6 +123,38 @@ export function roads(features, grid, size, tiles) {
                 segments.push(s);
             }
     }
+    // Limit approach grade in absolute metres. Relative DEM lifts alone
+    // inherit steep embankment steps. Propagate through connected branches.
+    const ends = segments.find((s) => s.id === howrah);
+    const frontier = [];
+    if (ends)
+        for (const p of [ends.a, ends.b]) {
+            const n = nodes.get(key(p));
+            n.absolute = deckY(0);
+            frontier.push(n);
+        }
+    for (const n of frontier)
+        for (const s of n.ways) {
+            if (s.id === howrah) continue;
+            const a = nodes.get(key(s.a)),
+                p = a === n ? s.b : s.a,
+                b = nodes.get(key(p));
+            const y = n.absolute - s.len * 0.052;
+            if (
+                y >
+                    grid.ground(...p) +
+                        (b.ways.some((e) => e.bridge) ? 3 : 0) &&
+                y > (b.absolute ?? -Infinity)
+            ) {
+                b.absolute = y;
+                frontier.push(b);
+            }
+        }
+    for (const n of frontier) {
+        const s = n.ways[0],
+            p = nodes.get(key(s.a)) === n ? s.a : s.b;
+        n.height = n.absolute - grid.ground(...p);
+    }
     // Carry approach heights through short ways instead of resetting at every node.
     const queue = [];
     for (const n of nodes.values()) {
@@ -122,7 +168,11 @@ export function roads(features, grid, size, tiles) {
             const a = nodes.get(key(s.a)),
                 other = a === n ? nodes.get(key(s.b)) : a;
             const lift = n.height - s.len * 0.085;
-            if (lift > other.height && !other.ways.some((w) => w.bridge)) {
+            if (
+                other.absolute == null &&
+                lift > other.height &&
+                !other.ways.some((w) => w.bridge)
+            ) {
                 other.height = lift;
                 queue.push(other);
             }
@@ -133,16 +183,27 @@ export function roads(features, grid, size, tiles) {
             na = nodes.get(key(a)),
             nb = nodes.get(key(b));
         // Anchor cantilever deck above river, ease connected ways down at approaches.
-        const lift = (t) =>
+        const profiled = na.absolute != null || nb.absolute != null;
+        const abs = (t) =>
             s.id === howrah
-                ? 22 - grid.ground(mix(a[0], b[0], t), mix(a[1], b[1], t))
-                : s.bridge
-                  ? mix(na.height, nb.height, t)
-                  : Math.max(
-                        0,
-                        na.height - len * t * 0.085,
-                        nb.height - len * (1 - t) * 0.085,
-                    );
+                ? deckY(t)
+                : mix(
+                      na.absolute ?? grid.ground(...a) + na.height,
+                      nb.absolute ?? grid.ground(...b) + nb.height,
+                      t,
+                  );
+        const lift = (t) =>
+            profiled
+                ? abs(t) - grid.ground(mix(a[0], b[0], t), mix(a[1], b[1], t))
+                : s.id === howrah
+                  ? 22 - grid.ground(mix(a[0], b[0], t), mix(a[1], b[1], t))
+                  : s.bridge
+                    ? mix(na.height, nb.height, t)
+                    : Math.max(
+                          0,
+                          na.height - len * t * 0.085,
+                          nb.height - len * (1 - t) * 0.085,
+                      );
         const n = Math.ceil(len / 8);
         for (let j = 0; j < n; j++) {
             let p = point({ ...s, h0: 0, h1: 0 }, j / n),
@@ -158,6 +219,7 @@ export function roads(features, grid, size, tiles) {
                 a: p.slice(0, 2),
                 b: q.slice(0, 2),
                 len: len / n,
+                profile: profiled ? [abs(j / n), abs((j + 1) / n)] : null,
                 h0: lift(j / n),
                 h1: lift((j + 1) / n),
                 capA:
@@ -217,12 +279,10 @@ export function roads(features, grid, size, tiles) {
                     ) {
                         best = {
                             x: px,
-                            y:
-                                s.id === howrah
-                                    ? 22.22
-                                    : grid.ground(px, pz) + 0.22 + h,
+                            y: elevation(s, px, pz, h, grid.ground) + 0.22,
                             z: pz,
                             distance,
+                            profile: !!s.profile,
                             width: s.w,
                             direction: [s.dx, s.dz],
                             id: s.id,
@@ -256,7 +316,7 @@ export function buildRoads(info, network, grid, materials, footprint) {
             for (let [x, z, h] of [a, c, b]) {
                 data.pos.push(
                     x - info.x,
-                    (s.id === howrah ? 22 : grid.ground(x, z) + h) + offset,
+                    elevation(s, x, z, h, grid.ground) + offset,
                     z - info.z,
                 );
                 data.uv.push(x / 5, z / 5);
@@ -268,7 +328,7 @@ export function buildRoads(info, network, grid, materials, footprint) {
     if (footprint)
         for (const [polys, material, lift] of [
             [footprint.road, materials.asphalt, 0.22],
-            [footprint.walk, materials.paving, 0.34],
+            [footprint.walk, materials.paving, 0.275],
         ]) {
             for (const rings of polys) {
                 const xy = [],
@@ -349,7 +409,7 @@ export function buildRoads(info, network, grid, materials, footprint) {
                         side * w,
                         side * (w + 1.35),
                         materials.paving,
-                        0.34,
+                        0.275,
                         start,
                         end,
                     );
@@ -364,8 +424,10 @@ export function buildRoads(info, network, grid, materials, footprint) {
             }
             const lanes = Math.min(
                 6,
-                parseInt(s.tags.lanes) ||
-                    (s.tags.junction === 'roundabout' ? 1 : 2),
+                s.id === howrah
+                    ? 6
+                    : parseInt(s.tags.lanes) ||
+                          (s.tags.junction === 'roundabout' ? 1 : 2),
             );
             const divided =
                 s.w >= 11 &&

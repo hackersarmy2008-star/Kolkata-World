@@ -1,5 +1,5 @@
 import * as T from 'three';
-import { point, howrah } from './Roads.js';
+import { point, howrah, approaches, deckY, elevation } from './Roads.js';
 
 const box = new T.BoxGeometry(),
     pole = new T.CylinderGeometry(0.5, 0.5, 1, 9),
@@ -86,7 +86,7 @@ export function buildLandmarks(world) {
             : 12.3;
         const deck = (t, y, side) => {
             const [x, z] = point({ ...s, h0: 0, h1: 0 }, t, side);
-            return [x, 22 + y, z];
+            return [x, deckY(t) + y, z];
         };
         const upper = (i) =>
             10 +
@@ -95,30 +95,31 @@ export function buildLandmarks(world) {
         const grey = 0x636f76;
         for (let side of [-half, half]) {
             const angle = Math.atan2(s.dx, s.dz);
-            put(
-                ...deck(0.5, 0.8, side),
-                0.18,
-                1.35,
-                s.len,
-                0x737d81,
-                angle,
-                box,
-                iron,
-                true,
-            );
-            for (const t of [0, 1]) {
+            // Segment the raised footways and rail colliders with the crest.
+            for (let i = 0; i < 28; i++) {
+                const t = (i + 0.5) / 28;
                 put(
-                    ...deck(t, -15, side),
-                    7,
-                    15,
-                    10,
-                    0x766f65,
+                    ...deck(t, 0.91, side),
+                    0.16,
+                    1.22,
+                    s.len / 28 + 0.015,
+                    0x737d81,
+                    angle,
+                    box,
+                    iron,
+                    true,
+                );
+                put(
+                    ...deck(t, 0.225, (Math.sign(side) * (10 + half)) / 2),
+                    half - 10,
+                    0.13,
+                    s.len / 28 + 0.01,
+                    0x968e80,
                     angle,
                     box,
                     matte,
                     true,
                 );
-                put(...deck(t, -7, side), 8.5, 1.25, 11, 0x989184, angle);
             }
             for (let i = 0; i <= 28; i++) {
                 let t = i / 28,
@@ -176,10 +177,10 @@ export function buildLandmarks(world) {
                 }
             }
             for (let t of [0, 1]) {
-                const end = t === 0 ? -0.126 : 1.126;
+                const end = t === 0 ? -0.087 : 1.087;
                 beam(deck(t, 52, side), deck(end, 5, side), 1.43, grey);
                 beam(deck(t, 0, side), deck(end, 5, side), 1, grey);
-                beam(deck(t, -17, side), deck(t, 53, side), 3.2, grey);
+                beam(deck(t, -1, side), deck(t, 52, side), 1.65, grey);
                 for (let i = 0; i < 5; i++) {
                     const a = t + ((end - t) * i) / 5,
                         b = t + ((end - t) * (i + 1)) / 5;
@@ -266,7 +267,8 @@ export function buildLandmarks(world) {
 }
 export function detail(world, info, index) {
     const { put, beam, finish } = kit(info.x, info.z);
-    const lamps = [];
+    const lamps = [],
+        lightPoints = [];
     const ground = world.surface.ground;
     const inside = (x, z) =>
         x >= info.x &&
@@ -350,7 +352,7 @@ export function detail(world, info, index) {
                 x += a / ring.length;
                 z += b / ring.length;
             }
-            if (!inside(x, z) || (!level && id % 4)) continue;
+            if (!inside(x, z) || (!level && id % 3 && !tags.shop)) continue;
             const h = T.MathUtils.clamp(
                 parseFloat(tags.height) ||
                     parseFloat(tags['building:levels']) * 3.2 ||
@@ -491,7 +493,33 @@ export function detail(world, info, index) {
                     }
                 }
             }
+            // Shop shades, pilasters, split shutters and shallow bands.
+            if (level && h > 5 && longest > 5) {
+                const border = [0xc7ad86, 0xb2a187, 0x73877a, 0xb48b72][id % 4];
+                facade(0.08, 3.54, longest * 0.98, 0.17, 0.24, border);
+                for (const end of [-1, 1])
+                    facade(
+                        0.06,
+                        1.96,
+                        0.22,
+                        3.14,
+                        0.19,
+                        border,
+                        end * (longest * 0.5 - 0.2),
+                    );
+            }
             if (shop) {
+                if (id % 3 === 1 && w > 2.8) {
+                    for (let j = 0; j < 5; j++)
+                        facade(
+                            0.148,
+                            0.89 + j * 0.32,
+                            w,
+                            0.037,
+                            0.045,
+                            0x778483,
+                        );
+                }
                 if (level) {
                     facade(0.17, 1.65, 0.09, 2.5, 0.12, 0xc3b49c);
                     facade(0.24, 0.66, w, 0.22, 0.42, 0x756658);
@@ -570,7 +598,14 @@ export function detail(world, info, index) {
         }
     }
     function tree(x, z, seed) {
-        if (rand(seed + 8) > Math.min([.28,.62,.85,1][level],[0,.28,.62,1][world.vegetation??3]) || !clear(x, z, 1.1))
+        if (
+            rand(seed + 8) >
+                Math.min(
+                    [0.28, 0.62, 0.85, 1][level],
+                    [0, 0.28, 0.62, 1][world.vegetation ?? 3],
+                ) ||
+            !clear(x, z, 1.1)
+        )
             return;
         let y = ground(x, z),
             h = 4 + rand(seed) * 5;
@@ -591,9 +626,29 @@ export function detail(world, info, index) {
     for (const s of world.network.bins.get(info.id) || []) {
         const [x, z, h] = point(s, 0.5),
             angle = Math.atan2(s.dx, s.dz),
-            y = ground(x, z) + h;
+            y = elevation(s, x, z, h, ground);
         if (s.bridge) {
             if (s.id === howrah) continue;
+            if (approaches.has(s.id)) {
+                // The two carriageways fan out here. No centre piers or
+                // divider across the merging lanes.
+                const run = s.len,
+                    dy = s.profile ? s.profile[1] - s.profile[0] : 0;
+                const q = new T.Quaternion().setFromEuler(
+                    new T.Euler(-Math.atan2(dy, run), angle, 0, 'YXZ'),
+                );
+                put(
+                    x,
+                    y - 0.42,
+                    z,
+                    s.w + 0.2,
+                    0.94,
+                    Math.hypot(run, dy) + 0.03,
+                    0x8b8882,
+                    q,
+                );
+                continue;
+            }
             put(x, y - 0.42, z, s.w + 2, 0.94, s.len + 0.08, 0x8b8882, angle);
 
             if (Math.floor(s.offset / 8) % 3 === 0 && clear(x, z, 0.86))
@@ -677,7 +732,14 @@ export function detail(world, info, index) {
                     angle,
                     pole,
                 );
-            if (level && i % 4 === 0 && clear(ax, az, 0.21)) {
+            if (i % (level ? 4 : 8) === 0 && clear(ax, az, 0.21)) {
+                lightPoints.push(
+                    new T.Vector3(
+                        ax - s.dz * 1.3,
+                        ground(ax, az) + 7.2,
+                        az + s.dx * 1.3,
+                    ),
+                );
                 beam(
                     [ax, ground(ax, az) + 7.1, az],
                     [ax - s.dz * 1.3, ground(ax, az) + 7.45, az + s.dx * 1.3],
@@ -897,6 +959,7 @@ export function detail(world, info, index) {
         }
     }
     const group = finish();
+    group.userData.lightPoints = lightPoints;
     if (lamps.length) {
         const lod = new T.LOD(),
             near = new T.Group();

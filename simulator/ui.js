@@ -11,6 +11,11 @@ export const $ = (s) => document.querySelector(s),
   keys = {},
   options = {
     car: 0,
+    debug: location.search.includes("debug") ? 2 : 0,
+    chase: 1,
+    lift: 1,
+    fov: 1,
+    fxaa: 0,
     spawn: 0,
     destination: 1,
     indicator: 0,
@@ -120,13 +125,19 @@ export function controls(reset, quality, change) {
         lights: ["Automatic", "Lights on", "Lights off"],
         mute: ["Sound on", "Sound off"],
         aa: ["MSAA off · reload", "MSAA on · reload"],
+        chase: ["6 m", "7.6 m", "9 m", "11 m"],
+        lift: ["1.6 m", "2.2 m", "2.8 m", "3.4 m"],
+        fov: ["52°", "60°", "68°", "76°"],
+        debug: ["Off", "Performance", "Collision overlay"],
+        fxaa: ["Off", "On (HDR capable GPU)"],
         ...settings,
       })) {
         let s = document.createElement("select");
         s.id = key;
         s.ariaLabel = key;
         values.forEach((v, i) => s.add(new Option(v, i)));
-        if (key === "quality" && import.meta.env.VITE_CORE_ONLY === "1")
+
+        if (key === "textures" && import.meta.env.VITE_CORE_ONLY === "1")
           s.options[2].disabled = s.options[3].disabled = true;
         s.selectedIndex = options[key];
         s.onchange = () => {
@@ -143,7 +154,10 @@ export function controls(reset, quality, change) {
             options.quality = 4;
             $("#quality").selectedIndex = 4;
           }
+          if (key !== "quality" && !(key in settings)) return;
           apply(options);
+          if (import.meta.env.VITE_CORE_ONLY === "1")
+            options.textures = Math.min(1, options.textures);
           quality();
           for (let k in settings) $("#" + k).selectedIndex = options[k];
         };
@@ -262,6 +276,7 @@ export function controls(reset, quality, change) {
       return;
     }
     if (paused()) return;
+    if (e.code === "Backquote") options.debug = (options.debug + 1) % 3;
     if (e.code === "KeyP") $("#shoot").click();
     if (e.code === "KeyH") options.horn = true;
     if (e.code === "KeyQ") indicate(1);

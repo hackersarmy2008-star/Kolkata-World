@@ -1,5 +1,14 @@
 export const settings = {
-  resolution: ["65%", "85%", "100%", "125%", "150%"],
+  resolution: [
+    "50%",
+    "65%",
+    "75%",
+    "85%",
+    "100%",
+    "125%",
+    "150%",
+    "Native (max 2×)",
+  ],
   shadows: ["Off", "1024", "2048"],
   reflections: ["Sky", "Planar puddles", "Local probe + planar"],
   particles: ["Off", "Light", "Normal", "Dense"],
@@ -12,19 +21,22 @@ export const settings = {
   focus: ["Off", "Dynamic focus"],
   vignette: ["Off", "On"],
   adaptive: ["Fixed", "Adaptive"],
-  textures: ["Economy", "Standard", "Sharp"],
+  textures: ["256", "512", "1024", "Full"],
+  post: ["Off", "Light bloom", "Cinematic bloom"],
   relief: ["Flat asphalt", "Fine grain", "Deep grain"],
 };
 const presets = [
-  [0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 1, 0, 1],
-  [1, 1, 0, 2, 2, 2, 2, 1, 0, 0, 0, 0, 1, 1, 1],
-  [2, 2, 1, 2, 3, 3, 3, 2, 1, 1, 0, 1, 0, 2, 1],
-  [3, 2, 2, 3, 4, 4, 3, 2, 1, 1, 1, 1, 0, 2, 2],
+  [3, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 1, 0, 0, 1],
+  [4, 1, 0, 2, 2, 2, 2, 1, 0, 0, 0, 0, 1, 1, 0, 1],
+  [5, 2, 1, 2, 3, 3, 3, 2, 1, 0, 0, 1, 1, 2, 1, 1],
+  [6, 2, 2, 3, 4, 4, 3, 2, 1, 1, 1, 1, 1, 3, 2, 2],
 ];
 export function apply(o) {
-  if (o.quality !== 4)
+  if (o.quality !== 4) {
+    o.baseQuality = o.quality;
     Object.keys(settings).forEach((k, j) => (o[k] = presets[o.quality][j]));
-  o.range = [420, 640, 1050][o.distance];
+  }
+  o.range = [480, 740, 1120][o.distance];
 }
 export function photo(o, change) {
   let drag;
@@ -36,7 +48,11 @@ export function photo(o, change) {
     change();
   };
   area.addEventListener("pointerdown", (e) => {
-    if ((o.photo || o.cam === 5) && !e.target.closest("button")) {
+    if (
+      (o.photo || o.cam === 5) &&
+      !drag &&
+      !e.target.closest("button,footer,nav,dialog,#tools,#zoom")
+    ) {
       drag = { id: e.pointerId, x: e.clientX, y: e.clientY };
       area.setPointerCapture(e.pointerId);
     }

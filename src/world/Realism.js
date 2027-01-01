@@ -98,8 +98,11 @@ function buildingFacade(material, variant) {
                     bars*glassMask
                 );
 
-                totalEmissiveRadiance += vec3(1.15,.68,.29)
-                    * darkness * step(.72,variation) * glassMask * (1.-bars);
+                totalEmissiveRadiance += vec3(1.05,.61,.26)
+                    * darkness * step(.61,variation) * glassMask * (1.-bars);
+                float lintel=smoothstep(.74,.78,cell.y)*(1.-smoothstep(.78,.84,cell.y));
+                diffuseColor.rgb*=1.-lintel*.19;
+                diffuseColor.rgb*=1.-.13*smoothstep(.72,.97,cityHash(floor(vec2(horizontal*.6,p.y*.14))))*(1.-glassMask);
                 float floorBand =
                     1.0-step(0.045,cell.y);
 

@@ -29,6 +29,7 @@ for (const { id, file } of read("optimized/manifest.json").chunks) {
   include("v6/" + id + ".json");
 }
 include("v6/spawns.json");
+include("v6/setbacks.json");
 include("v6/network.json");
 for (let i = 0; i < 4; i++) include("v5/sky" + i + ".jpg");
 const lamp = "assets/models/streetlights/street_lamp_01/";

@@ -386,3 +386,63 @@ dialog {
     margin-top: 4px;
   }
 }
+#telemetry {
+  position: fixed;
+  z-index: 3;
+  pointer-events: none;
+  top: 1vh;
+  left: 50%;
+  transform: translateX(-50%);
+  font: clamp(9px, 1.3vw, 13px)/1.35 monospace;
+  background: #06131ce8;
+  color: #8bffda;
+  padding: 8px;
+  border: 1px solid #72ffdc66;
+  border-radius: 7px;
+  max-width: 90vw;
+  white-space: pre-wrap;
+}
+@media (orientation: portrait) {
+  body {
+    --size: min(28vw, 16vh);
+  }
+  header {
+    top: 2vh;
+    max-width: 43vw;
+  }
+  header strong {
+    font-size: 5vw;
+  }
+  nav {
+    top: 2vh;
+    gap: 3px;
+  }
+  nav button {
+    width: 10vw;
+    height: 10vw;
+  }
+  #tools {
+    top: calc(2vh + 11vw);
+  }
+  #tools button {
+    font-size: 9px;
+    padding: 4px;
+  }
+  footer button {
+    width: 16vw;
+    height: 17vw;
+  }
+  footer button:last-child {
+    height: 23vw;
+  }
+  section,
+  aside {
+    bottom: 22vh;
+  }
+  #telemetry {
+    top: 16vh;
+  }
+  #timer {
+    bottom: 15vh;
+  }
+}

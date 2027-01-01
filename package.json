@@ -11,7 +11,9 @@
     "build:mobile": "VITE_CORE_ONLY=1 vite build --outDir dist-mobile && node tools/runtime.mjs --mobile",
     "start": "vite",
     "test:game": "node simulator/physics.test.js && node simulator/systems.test.js && node simulator/navigation.test.js && node tools/drive3.mjs",
-    "lint": "eslint simulator tools/drive3.mjs tools/play3.mjs vite.config.js"
+    "lint": "eslint simulator tools/drive3.mjs tools/play3.mjs tools/*4.mjs vite.config.js",
+    "test:roads": "node tools/bridge4.mjs && node tools/road4.mjs && node tools/streets4.mjs",
+    "test:browser": "node tools/play3.mjs && node tools/check4.mjs"
   },
   "devDependencies": {
     "@vitejs/devtools": "^0.9.2",

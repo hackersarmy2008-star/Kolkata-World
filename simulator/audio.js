@@ -1,3 +1,4 @@
+let shiftEnd = 0;
 let ac, engine, noise, volume, gear, hornGain, pan;
 export function start() {
   if (ac) return ac.resume();
@@ -57,6 +58,8 @@ export function sound(
   if (!ac) return;
   const t = ac.currentTime,
     k = muted ? 0 : 1;
+  if (gear && gear !== d.gear) shiftEnd = t + 0.11;
+  const cut = t < shiftEnd ? 0.68 : 1;
   engine.forEach((o, j) =>
     o.frequency.setTargetAtTime(
       ([1, 2.01, 3, 4.02, 6][j] * d.rpm) / 60,
@@ -64,7 +67,7 @@ export function sound(
       0.05,
     ),
   );
-  volume.gain.setTargetAtTime(k * (gas ? 0.055 : 0.023), t, 0.06);
+  volume.gain.setTargetAtTime(k * cut * (gas ? 0.055 : 0.023), t, 0.06);
   noise[0].setTargetAtTime(k * (0.028 + Math.abs(d.speed) * 0.003), t, 0.08);
   noise[1].setTargetAtTime(
     k * Math.min(0.42, Math.max(0, d.slip - 2) * 0.07),
@@ -72,7 +75,7 @@ export function sound(
     0.03,
   );
   noise[2].setTargetAtTime(
-    k * (d.impact > 1 ? 1 : gear && gear !== d.gear ? 0.62 : 0),
+    k * (d.impact > 1 ? 1 : t < shiftEnd ? 0.33 : 0),
     t,
     0.028,
   );
