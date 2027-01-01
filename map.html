@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta
+            name="viewport"
+            content="width=device-width,initial-scale=1,viewport-fit=cover"
+        />
+        <title>Kolkata World • V6</title>
+        <link rel="icon" href="data:," />
+    </head>
+    <body>
+        <header>
+            <div class="brand">
+                <svg viewBox="0 0 50 40">
+                    <path
+                        d="M2 32h46M4 28L13 5l12 11L37 5l9 23M13 37V6m24 0v32M6 26h38M13 16l7 10 5-10 5 10 7-10"
+                    />
+                </svg>
+                <div>
+                    KOLKATA <span>WORLD</span
+                    ><small id="coords">HOOGHLY RIVER · INDIA</small>
+                </div>
+                <b>V6</b>
+            </div>
+            <button id="inspect" aria-label="Diagnostics">Stats</button>
+            <output id="status" role="status">Preparing map…</output>
+        </header>
+        <pre id="debug" hidden></pre>
+        <nav aria-label="World controls">
+            <label class="place"
+                >LOCATION<select id="place" aria-label="Location"></select
+            ></label>
+            <button id="view">Street view</button>
+            <label
+                >LIGHT <output id="hour"></output
+                ><input
+                    id="time"
+                    aria-label="Time of day"
+                    type="range"
+                    min="0"
+                    max="23.99"
+                    step=".01"
+                    value="15.5"
+            /></label>
+            <button id="cycle" aria-pressed="false">Cycle</button>
+            <button id="rain" aria-pressed="false">Rain</button>
+            <label
+                >GRAPHICS<select id="preset" aria-label="Graphics">
+                    <option>LOW</option>
+                    <option>BALANCED</option>
+                    <option>HIGH</option>
+                    <option>ULTRA</option>
+                </select></label
+            >
+        </nav>
+        <script type="module" src="/src/main.js"></script>
+    </body>
+</html>

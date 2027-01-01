@@ -1,0 +1,388 @@
+@import "@fontsource/barlow/latin-700.css";
+@import "@fontsource/barlow-condensed/latin-700-italic.css";
+* {
+  box-sizing: border-box;
+  touch-action: none;
+  user-select: none;
+}
+body {
+  margin: 0;
+  background: #0c1522;
+  color: white;
+  font:
+    700 16px Barlow,
+    sans-serif;
+  overflow: hidden;
+  --mint: #44ffdf;
+  --edge: 3vw;
+  --size: min(18vw, 30vh);
+}
+body > canvas,
+main,
+#load {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+main {
+  z-index: 1;
+  background: linear-gradient(
+    #05132547,
+    transparent 25%,
+    transparent 63%,
+    #060e1e88
+  );
+  text-shadow: 0 2px 7px #04121e88;
+}
+#load {
+  z-index: 4;
+  display: grid;
+  place-items: center;
+  background: #101827;
+  letter-spacing: 4px;
+}
+header,
+nav,
+aside,
+section,
+footer,
+#help,
+#way,
+#timer {
+  position: absolute;
+}
+header,
+nav {
+  top: 5vh;
+}
+header,
+section {
+  left: var(--edge);
+}
+nav,
+aside {
+  right: var(--edge);
+}
+strong,
+h1,
+#speed,
+em {
+  font:
+    italic 700 40px/0.95 "Barlow Condensed",
+    sans-serif;
+}
+strong {
+  font-size: clamp(25px, 3vw, 54px);
+  letter-spacing: 0.015em;
+}
+i {
+  color: var(--mint);
+  letter-spacing: -0.09em;
+  margin-right: 0.13em;
+}
+small,
+#help,
+#way,
+#timer {
+  display: block;
+  letter-spacing: 0.15em;
+  font-size: clamp(10px, 0.9vw, 16px);
+  margin-top: 9px;
+}
+b {
+  display: inline-block;
+  background: var(--mint);
+  width: 0.65em;
+  height: 0.65em;
+  border-radius: 50%;
+  margin-right: 0.42em;
+}
+nav,
+footer {
+  display: flex;
+  gap: 10px;
+}
+button,
+select {
+  color: white;
+  background: #0a1427aa;
+  border: 1px solid #ffffff52;
+  cursor: pointer;
+  font: inherit;
+  border-radius: 12px;
+}
+nav button,
+footer button {
+  display: grid;
+  place-items: center;
+  width: clamp(40px, 3.65vw, 65px);
+  aspect-ratio: 1;
+  padding: 0;
+}
+button:hover {
+  background: #223247;
+}
+button:active,
+.pressed,
+button.active {
+  color: #051824;
+  background: var(--mint);
+}
+svg {
+  width: 50%;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.9;
+}
+section {
+  bottom: 5vh;
+  text-align: center;
+}
+#map {
+  width: calc(var(--size) * 0.79);
+  border-radius: 50%;
+  border: 2px solid #ffffffa1;
+  box-shadow: 0 4px 18px #00102255;
+}
+aside {
+  width: var(--size);
+  height: var(--size);
+  bottom: 3vh;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(#071429bf, #0d1c3270 56%, transparent 69%);
+  container-type: inline-size;
+}
+#rev {
+  width: 100%;
+}
+aside > * {
+  position: absolute;
+}
+#speed {
+  font-size: 38cqw;
+  letter-spacing: -0.035em;
+  top: 27%;
+}
+aside small {
+  top: 64%;
+  margin: 0;
+  font-size: 6cqw;
+}
+em {
+  bottom: 5%;
+  color: #081929;
+  background: var(--mint);
+  font-size: 14cqw;
+  padding: 1% 6%;
+  border-radius: 5px;
+  text-shadow: none;
+}
+#help,
+#timer {
+  bottom: 4vh;
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  color: #ffffffd9;
+}
+#timer {
+  top: 5vh;
+  bottom: auto;
+}
+#way {
+  text-align: center;
+  transform: translate(-50%, -100%);
+  pointer-events: none;
+}
+#way span,
+#timer:not(:empty) {
+  background: #081830bf;
+  padding: 6px 11px;
+  border-radius: 6px;
+}
+#way div {
+  margin: 18px auto;
+  width: 24px;
+  height: 24px;
+  border: 3px solid var(--mint);
+  box-shadow: 0 0 14px #31ffde77;
+  transform: rotate(45deg);
+  background: #06353c99;
+}
+#way div:after {
+  content: "";
+  display: block;
+  margin: 5px;
+  width: 8px;
+  height: 8px;
+  background: var(--mint);
+}
+footer {
+  display: none;
+}
+dialog {
+  width: min(460px, 92vw);
+  border: 1px solid #ffffff40;
+  background: #0c1627f5;
+  color: white;
+  border-radius: 19px;
+  padding: 25px;
+  max-height: 94vh;
+  touch-action: pan-y;
+}
+dialog * {
+  touch-action: pan-y;
+}
+dialog::backdrop {
+  background: #03081888;
+  backdrop-filter: blur(6px);
+}
+dialog button,
+select {
+  padding: 10px;
+  width: 100%;
+  margin: 4px 0;
+}
+h1 {
+  margin: 0 0 15px;
+}
+dialog small {
+  color: var(--mint);
+}
+p {
+  line-height: 1.55;
+}
+@media (pointer: coarse), (max-height: 520px) {
+  body {
+    --size: min(20vw, 32vh);
+  }
+  footer {
+    display: flex;
+    bottom: 4vh;
+    left: 3vw;
+    right: 3vw;
+    align-items: end;
+  }
+  footer div {
+    flex: 1;
+  }
+  footer button {
+    width: min(10vw, 17vh);
+    border-radius: 35%;
+    background: #09152a87;
+  }
+  footer button:last-child {
+    height: 22vh;
+    aspect-ratio: auto;
+    color: var(--mint);
+  }
+  footer button.pressed {
+    background: #24dfbe;
+    color: black;
+  }
+  section {
+    bottom: 26vh;
+  }
+  aside {
+    bottom: 29vh;
+  }
+  #help,
+  #label {
+    display: none;
+  }
+  nav {
+    gap: 5px;
+  }
+  #timer {
+    top: auto;
+    bottom: 4vh;
+  }
+  header small {
+    font-size: 9px;
+  }
+}
+#road,
+#online {
+  color: var(--mint);
+  font-size: clamp(9px, 0.78vw, 14px);
+}
+#tools,
+#zoom {
+  position: fixed;
+  right: 3vw;
+  top: calc(5vh + clamp(40px, 3.65vw, 65px) + 9px);
+  display: flex;
+  gap: 5px;
+  z-index: 2;
+}
+#tools button,
+#zoom button {
+  height: 33px;
+  min-width: 34px;
+  font-size: 11px;
+  letter-spacing: 0.05em;
+  border-radius: 8px;
+}
+#zoom {
+  display: none;
+  top: calc(5vh + clamp(40px, 3.65vw, 65px) + 49px);
+}
+.photo #zoom,
+.free #zoom {
+  display: flex;
+}
+.photo #hud > *:not(#load),
+.photo #tools button:not(#shoot) {
+  display: none;
+}
+.photo #hud {
+  background: none;
+}
+.photo #shoot {
+  color: var(--mint);
+}
+.photo #shoot:after {
+  content: " ×";
+}
+dialog label {
+  display: grid;
+  grid-template-columns: 37% 63%;
+  align-items: center;
+  text-transform: uppercase;
+  font-size: 12px;
+  letter-spacing: 0.06em;
+}
+dialog select {
+  background: #172238;
+  font-size: 14px;
+}
+dialog {
+  overscroll-behavior: contain;
+}
+[data-key="hand"] {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-size: 10px;
+}
+@media (max-height: 520px) {
+  #tools button,
+  #zoom button {
+    height: 26px;
+    font-size: 9px;
+  }
+  #zoom {
+    top: calc(5vh + 80px);
+  }
+  #tools {
+    top: calc(5vh + 46px);
+  }
+  #road {
+    margin-top: 4px;
+  }
+}
