@@ -8,15 +8,15 @@ The simulator/population.js pool renders procedural auto-rickshaws, cars, scoote
 
 ## People
 
-Each resident neighbourhood caches footpaths derived from road trims and V6 pavement triangles. Routes test endpoints and intermediate samples at 45 cm intervals against mapped buildings and water. A crossing needs both sidewalks. A signal needs only one valid corner. Deleting the tile evicts the cache. Deterministic groups favour bus stops and the Burrabazar and Sealdah areas. Characters vary in colour and height, pause, walk back and forth and cross in the red phase for vehicles. They turn towards horns or nearby cars and yield to approaching vehicles. Very close encounters can move a crossing pedestrian directly to a safe endpoint. Skipped overlaps and sampling reduce conflicts but do not provide continuous collision avoidance. They have no physical hitboxes.
+Each resident neighbourhood caches footpaths derived from road trims and V6 pavement triangles. Routes test endpoints and intermediate samples at 45 cm intervals against mapped buildings and water. A crossing needs both sidewalks. A signal needs only one valid corner. Deleting the tile evicts the cache. Deterministic groups favour bus stops and the Burrabazar and Sealdah areas. Characters vary in colour and height, pause, walk back and forth and cross in the red phase for vehicles. They turn towards horns or nearby cars and yield to approaching vehicles. During a close encounter, a crossing pedestrian can hurry toward a curb. Skipped overlaps and sampling reduce conflicts but do not provide continuous collision avoidance. They have no physical hitboxes.
 
 ## Budgets
 
 | Preset | Traffic target | People target |
 | --- | ---: | ---: |
-| LOW | 8 | 10 |
-| BALANCED | 20 | 30 |
-| HIGH | 40 | 60 |
-| ULTRA | 80 | 120 |
+| LOW | 16 | 20 |
+| BALANCED | 32 | 50 |
+| HIGH | 64 | 100 |
+| ULTRA | 120 | 200 |
 
-Traffic and People settings override these defaults. Night, available streets, visibility range, performance and safe path availability affect the actual counts. Solo AI updates at approximately 20 Hz. Actor transforms interpolate between updates. Pedestrian candidates refresh approximately every 0.7 seconds. Leg animation stops beyond 58 m. People are culled at 155 m and vehicles at 215 m. In a convoy, vehicle count follows the host so clients do not silently remove nearby collision partners. Cosmetic crowd placement can differ between clients.
+Traffic and People settings override these defaults. Night, available streets, visibility range, performance and safe path availability affect the actual counts. Solo AI updates at approximately 20 Hz. Actor transforms interpolate between updates. Pedestrian candidates refresh approximately every 0.7 seconds. Leg animation stops beyond 60 m. People are culled at 155 m on the two lower presets or 210 m at higher crowd settings, and vehicles at 215 m. In a convoy, vehicle count follows the host so clients do not silently remove nearby collision partners. Cosmetic crowd placement can differ between clients.

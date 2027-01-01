@@ -1,5 +1,13 @@
 # Velocity • Kolkata simulator
 
+Phase 4 starts on branch phase-4-realism-and-bugfixes. Use Node 24 and WebGL2. Run `npm ci` then `npm start -- --host 0.0.0.0 --port 3000`. Open http://localhost:3000/ to drive, /?debug for collision inspection or /map.html for the standalone viewer. Use a trusted LAN for multiplayer.
+
+[Driving fixes and settings](PHASE4.md) · [Tests, screenshots and limitations](PHASE4_TESTS.md)
+
+Build with `npm run build` and `npm run build:mobile`. Use `python3 tools/package3.py` to create and integrity-check the three Phase 4 archives. For solo play, extract either client ZIP and run `python3 -m http.server 8080` in the folder containing index.html. Visit http://localhost:8080/. For convoy play use the source package with the Node server.
+
+## Phase 3 baseline
+
 Start with [Phase 3 launch and controls](PHASE3.md), [traffic](TRAFFIC.md) and [tests and limitations](PHASE3_TESTS.md). The game is at / on phase-3-simulator-integration. The original viewer is now at /map.html. The following instructions describe the V6 map baseline.
 
 # Kolkata World V6
