@@ -1,3 +1,4 @@
+import { diagnostics } from "./diagnostics.js";
 import { convoy } from "./convoy.js";
 import { effects } from "./climate.js";
 import { KolkataWorld, presets } from "../src/world/KolkataWorld.js";
@@ -27,6 +28,7 @@ async function boot() {
       antialias: !!o.aa,
       powerPreference: "high-performance",
     });
+  renderer.info.autoReset = false;
   document.body.append(renderer.domElement);
   renderer.domElement.onwebglcontextlost = (e) => {
     e.preventDefault();
@@ -49,7 +51,12 @@ async function boot() {
   await map.init();
   const physics = attachStaticMap(map, R, d.world);
   bindRoad(d, map);
-  const graph = streetsGraph(map.network, map.surface);
+  const debug = diagnostics(d, map, scene, renderer);
+  const graph = streetsGraph(
+    map.network,
+    map.surface,
+    new Set(map.corrections.blocked),
+  );
   const traffic = population(scene, d, map, graph);
   const post = optics(renderer, camera);
   navigation.connect(map, graph);
@@ -129,7 +136,7 @@ async function boot() {
     return sprite;
   });
   let headlights = [-1, 1].map((s) => {
-    let l = new T.SpotLight(0xd4ebff, 450, 70, 0.46, 0.6, 1.25);
+    let l = new T.SpotLight(0xfff4de, 780, 92, 0.46, 0.6, 1.25);
     l.position.set(s * 0.69, 0, -2.42);
     l.target.position.set(s * 2, -1.9, -24);
     return l;
@@ -183,28 +190,33 @@ async function boot() {
   let scale = 1,
     windowTime = 0,
     frames = 0;
-  let budget = 3;
+  let budget = 3,
+    boom = Infinity,
+    cpu = 0;
   function quality() {
-    const level = Math.min(
-      budget,
-      o.quality === 4 ? [0, 1, 2][o.distance] : o.quality,
+    const level = Math.min(budget, o.baseQuality);
+    map.textureTier = Math.min(o.textures, map.coreOnly ? 1 : 3, budget);
+    map.radius = Math.min(
+      budget + 1,
+      [1, 2, o.baseQuality === 3 ? 4 : 3][o.distance],
     );
     map.setQuality(presets[level]);
     map.vegetation = o.vegetation;
     traffic.setScale([0.42, 0.65, 0.82, 1][budget]);
     renderer.setPixelRatio(
-      Math.min(devicePixelRatio, [0.65, 0.85, 1, 1.25, 1.5][o.resolution]) *
-        scale,
+      [0.5, 0.65, 0.75, 0.85, 1, 1.25, 1.5, Math.min(2, devicePixelRatio)][
+        o.resolution
+      ] * (o.resolution <= 2 ? 1 : scale),
     );
     renderer.setSize(innerWidth, innerHeight);
     renderer.shadowMap.enabled = o.shadows > 0 && budget > 0;
     for (let material of [map.materials.asphalt, map.materials.paving]) {
       const texture = material.map;
-      texture.anisotropy = [1, 4, 8][o.textures];
-      texture.minFilter =
-        o.textures === 0
-          ? T.LinearMipmapNearestFilter
-          : T.LinearMipmapLinearFilter;
+      texture.anisotropy = Math.min(
+        renderer.capabilities.getMaxAnisotropy(),
+        [2, 4, 8, 8][o.textures],
+      );
+      texture.minFilter = T.LinearMipmapLinearFilter;
       texture.needsUpdate = true;
     }
     const size = o.shadows === 2 && budget > 1 ? 2048 : 1024;
@@ -228,6 +240,7 @@ async function boot() {
     reset,
     () => {
       budget = 3;
+      scale = 1;
       quality();
     },
     () => {
@@ -299,6 +312,7 @@ async function boot() {
   }
   const street = new T.PointLight(0xffb450, 0, 32);
   scene.add(street);
+  let lampClock = 0;
   function frame(t, draw = true) {
     const sim = o.photo ? 0 : t;
     time += sim;
@@ -320,11 +334,33 @@ async function boot() {
     scene.fog.density = Math.max(
       scene.fog.density,
       climate.fog,
-      1.45 / o.range,
+      1.08 / o.range,
     );
     if (climate.dust > 0.02)
       scene.fog.color.lerp(new T.Color(0xb59774), climate.dust);
-    street.intensity = (1 - day) * 170;
+    // Reuse one point light at the closest actual fixture. Fixed world
+    // positions avoid a floating pool of street light chasing the car.
+    if (day > 0.98) street.intensity = 0;
+    else if (time >= lampClock) {
+      lampClock = time + 0.18;
+      let nearest = null,
+        dist = 34;
+      for (const entry of map.loaded.values())
+        for (const lamp of entry.detail.userData.lightPoints || []) {
+          const r = lamp.distanceTo(here);
+          if (r < dist) {
+            nearest = lamp;
+            dist = r;
+          }
+        }
+      if (nearest) street.position.copy(nearest);
+      street.intensity = nearest
+        ? (1 - day) * 260 * Math.min(1, (34 - dist) / 12)
+        : 0;
+    }
+    renderer.toneMappingExposure +=
+      (1.08 + 0.34 * (1 - day) - renderer.toneMappingExposure) *
+      (1 - Math.exp(-t * 2.3));
     const ready = d.ready();
     if (spawning) {
       if (!ready || d.deck(here.x, here.z, here.y - 0.56) == null) {
@@ -361,6 +397,8 @@ async function boot() {
     car.root.quaternion.copy(q);
     car.wheels.forEach((m, j) => {
       m.position.y = d.wheels[j].y;
+      m.scale.y = 1 - 0.025 * clamp(d.wheels[j].load / 6000, 0, 1);
+      m.position.y -= 0.35 * (1 - m.scale.y);
       m.rotation.y = j < 2 ? d.steer : 0;
       m.children[0].rotation.x = d.wheels[j].spin;
     });
@@ -372,7 +410,7 @@ async function boot() {
     car.red.emissiveIntensity = keys.brake || keys.hand ? 9 : 1.5;
     const lights = o.lights === 1 || (o.lights === 0 && (day < 0.7 || w > 0.5));
     headlights.forEach((l) => (l.visible = lights));
-    street.position.set(p.x + 4, p.y + 7, p.z);
+
     car.lighting(lights, d.gear < 0, o.indicator, clock);
     net.update(t, d, keys, lights, time);
     blob.position.set(p.x, 0.044 + d.floor(p.x, p.z, p.y - 0.56), p.z);
@@ -390,9 +428,16 @@ async function boot() {
 
     if (mode === 0 || mode === 1) {
       pos
-        .addScaledVector(direction, mode ? -4.25 : -6.25 - speed * 0.017)
+        .addScaledVector(
+          direction,
+          mode
+            ? -4.25
+            : -[6, 7.6, 9, 11][o.chase] -
+                speed * 0.017 -
+                (camera.aspect < 1 ? 1.6 : 0),
+        )
         .addScaledVector(side, clamp(-d.side * 0.08, -0.84, 0.84));
-      pos.y += mode ? 1.22 : 1.83 + speed * 0.008;
+      pos.y += mode ? 1.22 : [1.6, 2.2, 2.8, 3.4][o.lift] + speed * 0.008;
       look.addScaledVector(f, mode ? 4 : 5.5);
       look.y += mode ? 0.35 : 0.46;
     } else if (mode === 5) {
@@ -449,29 +494,57 @@ async function boot() {
     const origin = mode === 5 && !o.photo ? free : p;
     let ray = follow.clone().sub(origin),
       len = ray.length();
-    let hit = d.world.castRay(
-      new R.Ray(origin, ray.normalize()),
-      len,
-      true,
-      undefined,
-      undefined,
-      undefined,
-      d.body,
-    );
-    camera.position.copy(
-      hit
-        ? origin
-            .clone()
-            .addScaledVector(ray, Math.max(0.1, hit.timeOfImpact - 0.24))
-        : follow,
-    );
+    let clear = len;
+    if (len > 0.01 && mode !== 2 && mode !== 3) {
+      ray.normalize();
+      const hit = d.world.castRay(
+        new R.Ray(origin, ray),
+        len,
+        true,
+        undefined,
+        undefined,
+        undefined,
+        d.body,
+      );
+      if (hit) clear = Math.max(0.14, hit.timeOfImpact - 0.28);
+      // Raise the camera over a low obstruction instead of zooming into the rear window.
+      if (clear < 3.8 && mode < 2) {
+        const high = follow
+          .clone()
+          .addScaledVector(new V(0, 1, 0), 3.2)
+          .sub(origin);
+        const l = high.length();
+        high.normalize();
+        if (
+          !d.world.castRay(
+            new R.Ray(origin, high),
+            l,
+            true,
+            undefined,
+            undefined,
+            undefined,
+            d.body,
+          )
+        ) {
+          clear = l;
+          ray.copy(high);
+        }
+      }
+      if (mode > 1 || modeAge < 0.04 || clear < boom) boom = clear;
+      else boom += (clear - boom) * (1 - Math.exp(-t * 4));
+      camera.position.copy(origin).addScaledVector(ray, boom);
+    } else camera.position.copy(follow);
     camera.position.y +=
       Math.sin(time * 104) *
       Math.min(0.106, d.impact * 0.019 + Math.abs(prevSpeed - d.speed) * 0.012);
     prevSpeed = d.speed;
     camera.lookAt(aim);
     camera.fov +=
-      ((mode === 3 ? 78 : mode === 4 ? 49 : 56) +
+      ((mode === 3
+        ? 78
+        : mode === 4
+          ? 49
+          : 52 + 8 * o.fov + (camera.aspect < 1 ? 9 : 0)) +
         Math.min(14, speed * 0.28) -
         camera.fov) *
       (1 - Math.exp(-5 * t));
@@ -514,6 +587,8 @@ async function boot() {
     sound(d, keys.gas, o.mute || o.photo, climate, o, keys, horn);
     if (!ready) $("#road").textContent = "STREAMING  ·  HOLD";
     if (draw) {
+      debug(o, p);
+      renderer.info.reset();
       if (budget > 1 && o.reflections === 2 && clock > refresh) {
         refresh = clock + 3;
         car.root.visible = false;
@@ -533,8 +608,10 @@ async function boot() {
         car.paint.needsUpdate = true;
       }
       if (
-        (o.photo || budget > 0) &&
-        (o.ao ||
+        (o.photo || o.fxaa || budget > 0) &&
+        (o.fxaa ||
+          o.post ||
+          o.ao ||
           o.focus ||
           o.blur ||
           o.vignette ||
@@ -556,7 +633,9 @@ async function boot() {
   let last = performance.now();
   function loop(now) {
     if (stopped) return;
+    const frameStart = performance.now();
     if (!paused()) frame(clamp((now - last) / 1000, 0, 0.1));
+    cpu += (performance.now() - frameStart - cpu) * 0.07;
     if (o.adaptive && !paused()) {
       windowTime += Math.min((now - last) / 1000, 0.15);
       frames++;
@@ -564,11 +643,17 @@ async function boot() {
         let rate = frames / windowTime,
           next = clamp(
             scale + (rate < 26 ? -0.1 : rate > 52 ? 0.04 : 0),
-            0.72,
+            0.89,
             1,
           );
-        if (rate < 22 && scale <= 0.73 && budget > 0) {
+        const memory = performance.memory;
+        const highHeap =
+          memory && memory.usedJSHeapSize > memory.jsHeapSizeLimit * 0.72;
+        if ((highHeap || cpu > 38 || rate < 24) && budget > 0) {
           budget--;
+          quality();
+        } else if (!highHeap && rate > 46 && cpu < 19 && budget < 3) {
+          budget++;
           quality();
         }
         if (scale !== next) {

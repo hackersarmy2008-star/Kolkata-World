@@ -1,3 +1,4 @@
+import { setbacks } from './Setbacks.js';
 import { deckIndex } from './Decks.js';
 import * as THREE from 'three';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
@@ -88,7 +89,7 @@ export class KolkataWorld extends THREE.EventDispatcher {
         const level = Math.min(this.coreOnly ? 1 : 3, presets.indexOf(name));
         if (level < 0) throw new RangeError('Unknown preset');
         this.state.level = level;
-        this.assets?.setTier(level);
+        this.assets?.setTier(this.textureTier ?? level);
         if (this.sky) {
             this.renderer.shadowMap.enabled = level > 0;
             const shadow = this.sun.shadow,
@@ -123,7 +124,7 @@ export class KolkataWorld extends THREE.EventDispatcher {
         this.target.set(p.x, p.y ?? this.heightAt(p.x, p.z), p.z);
         this.elapsed += dt;
         this.sky?.(this.state, this.target, this.elapsed, dt);
-        const radius = 1 + this.state.level;
+        const radius = this.radius ?? 1 + this.state.level;
         if (
             !this.focus ||
             this.focus[2] !== radius ||
@@ -182,7 +183,7 @@ export class KolkataWorld extends THREE.EventDispatcher {
             )
         );
     }
-    getRoadLevels(x, z) {
+    getRoadLevels(x, z, paving = false) {
         const heights = [];
         for (
             let i = Math.floor((x - 22) / this.size);
@@ -194,7 +195,9 @@ export class KolkataWorld extends THREE.EventDispatcher {
                 j <= Math.floor((z + 22) / this.size);
                 j++
             )
-                this.loaded.get(i + '_' + j)?.decks?.(x, z, heights);
+                this.loaded
+                    .get(i + '_' + j)
+                    ?.[paving ? 'walk' : 'decks']?.(x, z, heights);
         return heights.sort((a, b) => a - b);
     }
     roadSurface(x, z, y) {
@@ -227,10 +230,7 @@ export class KolkataWorld extends THREE.EventDispatcher {
         const s = this.roadSurface(x, z, y);
         if (!s) return null;
         return (
-            s.height ??
-            (s.id === 'way/204283631'
-                ? 22.22
-                : this.heightAt(x, z) + 0.22 + s.lift)
+            s.height ?? (s.profile ? s.y : this.heightAt(x, z) + 0.22 + s.lift)
         );
     }
     getSurfaceType(x, z, y) {
@@ -273,22 +273,24 @@ export class KolkataWorld extends THREE.EventDispatcher {
         return response.json();
     }
     async init() {
-        const [manifest, data, spawns, ...layers] = await Promise.all(
-            [
-                '/optimized/manifest.json',
-                '/map/terrain.json',
-                '/v6/spawns.json',
-                ...[
-                    'roads',
-                    'bridges',
-                    'water',
-                    'street_objects',
-                    'landuse',
-                    'railway',
-                    'vegetation',
-                ].map((x) => '/map/chunks/' + x + '_features.json'),
-            ].map((x) => this.json(x)),
-        );
+        const [manifest, data, spawns, corrections, ...layers] =
+            await Promise.all(
+                [
+                    '/optimized/manifest.json',
+                    '/map/terrain.json',
+                    '/v6/spawns.json',
+                    '/v6/setbacks.json',
+                    ...[
+                        'roads',
+                        'bridges',
+                        'water',
+                        'street_objects',
+                        'landuse',
+                        'railway',
+                        'vegetation',
+                    ].map((x) => '/map/chunks/' + x + '_features.json'),
+                ].map((x) => this.json(x)),
+            );
         const [road, bridge, water, objects, landuse, railway, vegetation] =
             layers;
         this.features = {
@@ -323,6 +325,7 @@ export class KolkataWorld extends THREE.EventDispatcher {
             this.lamps = null;
             throw new DOMException('Disposed', 'AbortError');
         }
+        this.corrections = corrections;
         this.size = manifest.chunkSize;
         this.tiles = new Map(manifest.chunks.map((c) => [c.id, c]));
         this.surface = grid(data);
@@ -392,9 +395,20 @@ export class KolkataWorld extends THREE.EventDispatcher {
             materials: new Set(),
         };
         try {
+            const rebuild = setbacks(
+                info,
+                index,
+                this.corrections,
+                this.surface.ground,
+            );
             group.position.set(info.x, 0, info.z);
             group.traverse((mesh) => {
                 if (!mesh.isMesh) return;
+                const updated = rebuild(mesh.material.name);
+                if (updated) {
+                    mesh.geometry.dispose();
+                    mesh.geometry = updated;
+                }
                 entry.geometries.add(mesh.geometry);
                 let old = mesh.material,
                     name = old.name;
@@ -488,6 +502,8 @@ export class KolkataWorld extends THREE.EventDispatcher {
             for (let m of surface.children) {
                 if (m.material === this.materials.asphalt)
                     entry.decks = deckIndex(m, info.x, info.z);
+                if (m.material === this.materials.paving)
+                    entry.walk = deckIndex(m, info.x, info.z);
                 entry.geometries.add(m.geometry);
                 if (m.material !== this.materials.marking) entry.solids.push(m);
             }
@@ -495,6 +511,7 @@ export class KolkataWorld extends THREE.EventDispatcher {
             entry.index = index;
             entry.info = info;
             entry.level = this.state.level;
+            entry.vegetation = this.vegetation;
             entry.detail = detail(this, info, index);
             group.add(entry.detail);
             entry.detail.traverse((m) => {
@@ -622,7 +639,11 @@ export class KolkataWorld extends THREE.EventDispatcher {
                 this.loaded.delete(id);
             } else {
                 const near = d < [235, 375, 520, 650][this.state.level];
-                if (near && entry.level !== this.state.level) {
+                if (
+                    near &&
+                    (entry.level !== this.state.level ||
+                        entry.vegetation !== this.vegetation)
+                ) {
                     const updated = detail(this, entry.info, entry.index);
                     this.dispatchEvent({
                         type: 'chunkunload',
@@ -643,6 +664,7 @@ export class KolkataWorld extends THREE.EventDispatcher {
                         if (m.userData.collider) entry.solids.push(m);
                     });
                     entry.level = this.state.level;
+                    entry.vegetation = this.vegetation;
                     this.dispatchEvent({
                         type: 'chunkload',
                         id,

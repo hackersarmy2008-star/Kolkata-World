@@ -50,13 +50,21 @@ export function build(i) {
       clearcoatRoughness: 0.098,
     }),
     dark = mat(0x10121a, 0.34, 0.5),
-    glass = mat(0x091625, 0.095, 0.64),
+    glass = new T.MeshPhysicalMaterial({
+      color: 0x11242b,
+      roughness: 0.075,
+      metalness: 0.17,
+      ior: 1.52,
+      clearcoat: 0.64,
+      clearcoatRoughness: 0.1,
+    }),
     rubber = mat(0x121215, 0.84, 0),
     silver = mat(0xb2bdc6, 0.21, 0.85),
     red = mat(0x500009),
     light = mat(0xffffff);
   glass.transparent = true;
-  glass.opacity = 0.79;
+  glass.opacity = 0.68;
+  glass.depthWrite = false;
   glass.depthWrite = false;
   const reverse = mat(0x6b7881),
     turn = [mat(0x95401a), mat(0x95401a)];

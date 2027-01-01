@@ -111,6 +111,9 @@ export function materials(level = 1, base = '') {
                 `
  #include <roughnessmap_fragment>
  vec2 p=vMapUv*2.;
+ float seam=abs(fract((p.x+p.y*.32)*.27+.012*sin(13.*p.y)+.003*sin(47.*p.y))-.5);
+ float crack=(1.-smoothstep(.001,.003+fwidth(seam),seam))*smoothstep(.1,.55,sin(p.y*.74))* (1.-smoothstep(.002,.012,fwidth(seam)));
+ diffuseColor.rgb*=1.-.29*crack;
  float pooling=smoothstep(.32,1.17,sin(p.x*2.7+sin(p.y))*cos(p.y*3.2)+.36*cos(p.x*4.+p.y));
  float ripple=.5+.5*sin(93.*length(fract(p*1.7)-.5)-rainClock*11.);
  roughnessFactor=mix(roughnessFactor,.055+.032*ripple*pooling,wetness*(.56+.44*pooling));
@@ -176,7 +179,7 @@ export function materials(level = 1, base = '') {
                 const c = texture.image;
                 c.width = c.height = Math.min(n, img.width);
                 c.getContext('2d').drawImage(img, 0, 0, c.width, c.height);
-                texture.anisotropy = tier + 1;
+                texture.anisotropy = [2, 4, 8, 8][tier];
                 texture.needsUpdate = true;
             }
         }
@@ -359,7 +362,7 @@ export function atmosphere(
             );
         sun.intensity = (2.7 - 2.18 * storm) * day;
         sun.color.set(Math.sin(angle) < 0.52 ? 0xffbf84 : 0xffefd9);
-        ambient.intensity = 0.39 + day * 0.84;
+        ambient.intensity = 0.68 + day * 0.55;
         mirror.visible =
             state.level >= 2 &&
             target.distanceTo(mirror.position) <

@@ -8,3 +8,5 @@ V5 reuses the repository's existing map, DEM, models, HDR environments and textu
 - No blanket licence for the repository or third-party data is granted by this inventory. Confirm source rights and retain required distribution notices before public release.
 
 Velocity uses original procedural vehicle shapes and synthesized audio. Font and library notices are in simulator/licenses. Vehicle names identify approximate profiles and imply no manufacturer endorsement.
+
+Phase 4 pedestrian parts in simulator/people.js are original procedural meshes. No third-party character model or animation was added. FXAA uses the Three.js addon shader with the upstream algorithm credits. The screenshots in docs/phase4 are Chromium captures of the simulator.

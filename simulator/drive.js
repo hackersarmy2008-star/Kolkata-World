@@ -32,12 +32,24 @@ export async function simulation(kolkata = false) {
     let w, l;
     [, mass, power, , l, w, , awd] = cars[i];
     if (chassis) world.removeCollider(chassis, true);
-    chassis = world.createCollider(
-      R.ColliderDesc.roundCuboid(w * 0.46, 0.27, l * 0.46, 0.08)
-        .setMass(mass)
-        .setFriction(0.24),
-      body,
-    );
+    // A kerb reaches the bumper before the contact patch. Bevel the
+    // undertray outside the axles rather than reducing obstacle collision.
+    let hull = R.ColliderDesc.roundCuboid(w * 0.46, 0.27, l * 0.46, 0.08);
+    if (kolkata) {
+      const vertices = [];
+      for (const side of [-1, 1])
+        for (const end of [-1, 1]) {
+          for (const [width, base, length] of [
+            [0.455, 0.29, 0.463],
+            [0.455, -0.06, 0.463],
+            [0.41, -0.2, 0.288],
+          ]) {
+            vertices.push(side * w * width, base, end * l * length);
+          }
+        }
+      hull = R.ColliderDesc.roundConvexHull(Float32Array.from(vertices), 0.05);
+    }
+    chassis = world.createCollider(hull.setMass(mass).setFriction(0.24), body);
     body.setTranslation(
       new V(x, 0.56 + (height ?? (d.terrain ? elevation(x, z) : 0)), z),
       true,
@@ -105,7 +117,21 @@ export async function simulation(kolkata = false) {
       const point = new V(wheel.x, 0, wheel.z).applyQuaternion(q).add(p);
       const sample = d.sample?.(point.x, point.z, point.y - 0.56);
       const ground = sample?.y ?? (d.terrain ? elevation(point.x, point.z) : 0);
-      const gap = point.y - ground;
+      // Rolling tyre envelope over small vertical steps. Ignore higher
+      // stacked decks and use the measured surface, never a chassis snap.
+      let support = ground;
+      if (sample && u > 0.25) {
+        const sign = Math.sign(s),
+          offset = 0.24 * sign;
+        const lip = d.floor(
+          point.x + offset * f.x,
+          point.z + offset * f.z,
+          ground,
+        );
+        if (lip > ground + 0.1 && lip - ground < 0.37) support = lip - 0.095;
+      }
+      const gap = point.y - support;
+      wheel.anchor = point.clone();
       wheel.contact = { x: point.x, y: ground, z: point.z };
       wheel.surface =
         d.surfaceOverride ||
@@ -159,6 +185,14 @@ export async function simulation(kolkata = false) {
           ? (elevation(point.x, point.z + 0.15) - ground) / 0.15
           : 0;
       point.y -= sample ? 0.39 : 0.32;
+      if (sample && !keys.gas && !keys.brake && u < 0.45) {
+        // Static tyre friction holds a stopped car on an ordinary grade.
+        x = clamp(
+          x + load * (slopeX * along.x + slopeZ * along.z),
+          -limit,
+          limit,
+        );
+      }
       body.applyImpulseAtPoint(
         new V(
           along.x * x + across.x * y - load * slopeX,

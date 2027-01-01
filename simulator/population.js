@@ -1,6 +1,7 @@
 import * as T from "three";
 import R from "@dimforge/rapier3d-compat";
-import { vehicle, human } from "./india.js";
+import { walker } from "./people.js";
+import { vehicle } from "./india.js";
 import { trafficAI, populations, crowds, light, motor } from "./navigation.js";
 import { point } from "../src/world/Roads.js";
 import { deckIndex } from "../src/world/Decks.js";
@@ -66,7 +67,7 @@ function footpaths(map, id) {
   const paths = [],
     signals = [];
   if (!mesh) return { paths, signals };
-  const paved = deckIndex(mesh, info.x, info.z);
+  const paved = entry.walk ?? deckIndex(mesh, info.x, info.z);
   const obstacles = [];
   for (const f of [
     ...Object.values(index.footprints),
@@ -187,16 +188,16 @@ export function population(scene, d, map, graph) {
   const ai = trafficAI(graph);
   const cars = Array.from({ length: 10 }, (_, i) => {
     const model = vehicle(i);
-    return { ...model, batch: instances(scene, model.g, 8) };
+    return { ...model, batch: instances(scene, model.g, 13) };
   });
   const units = [],
     cache = new Map();
-  const people = Array.from({ length: 5 }, (_, i) => {
-    const { g, legs } = human(i);
-    g.remove(...legs);
+  const people = Array.from({ length: 10 }, (_, i) => {
+    const { body, leg, arm } = walker(i % 5, i >= 5);
     return {
-      body: instances(scene, g, 24),
-      leg: instances(scene, legs[0].children[0], 48),
+      body: instances(scene, body, 45),
+      leg: instances(scene, leg, 90),
+      arm: instances(scene, arm, 90),
     };
   });
   const lamp = (color, w, h, l) =>
@@ -263,7 +264,13 @@ export function population(scene, d, map, graph) {
       populations[o.traffic] * cap * (day < 0.25 ? 0.7 : 1),
     );
     if (elapsed >= 0.05) {
-      if (!net.packet) ai.advance([p], Math.min(0.1, elapsed), clock, limit);
+      if (!net.packet)
+        ai.advance(
+          [{ ...p, vx: d.body.linvel().x, vz: d.body.linvel().z }],
+          Math.min(0.1, elapsed),
+          clock,
+          limit,
+        );
       targets.clear();
       const list = net.packet?.traffic ?? ai.cars;
       for (const v of list) {
@@ -281,7 +288,7 @@ export function population(scene, d, map, graph) {
             }
           : v;
         if (
-          c.id >= 80 ||
+          c.id >= 130 ||
           (!net.packet && c.id >= limit) ||
           distance(p, c) > 215 ||
           !map.isCollisionReady(c.x, c.z)
@@ -375,7 +382,7 @@ export function population(scene, d, map, graph) {
       lights = lights.filter((a) => distance(a, p) < 120).slice(0, 32);
     }
     for (const a of lights) {
-      const y = map.heightAt(a.x, a.z) + 0.34;
+      const y = map.heightAt(a.x, a.z) + 0.275;
       post.add(offset.makeTranslation(a.x, y + 1.6, a.z));
       bulbs[light(a.s, clock)].add(offset.makeTranslation(a.x, y + 3.23, a.z));
     }
@@ -386,7 +393,7 @@ export function population(scene, d, map, graph) {
       placed = [];
     for (const path of walks) {
       const dist = distance(p, path);
-      if (placed.length >= limit || dist > 155) break;
+      if (placed.length >= limit || dist > (o.people > 2 ? 210 : 155)) break;
       const { a, b, length, seed, s, cross, hub } = path;
       const group = hub ? 3 : seed < 0.35 ? 2 : 1;
       for (let j = 0; j < group && placed.length < limit; j++) {
@@ -405,33 +412,51 @@ export function population(scene, d, map, graph) {
         let x = a[0] + (b[0] - a[0]) * f,
           z = a[1] + (b[1] - a[1]) * f;
         const alert = Math.hypot(x - p.x, z - p.z) < (o.horn ? 19 : 6);
-        if (
+        const danger =
           cross &&
           moving &&
           (alert ||
-            [...targets.values()].some((c) => Math.hypot(c.x - x, c.z - z) < 4))
-        ) {
-          const end = f < 0.5 ? a : b;
-          x = end[0];
-          z = end[1];
-          moving = false;
-        }
+            [...targets.values()].some(
+              (c) => Math.hypot(c.x - x, c.z - z) < 5,
+            ));
+        const run = danger && f > 0.12 && f < 0.88;
+        // Ease toward the nearer curb. Keep each actor on its validated path.
+        const want = danger ? (f < 0.5 ? 0 : 1) : f;
+        const motion = ((path.motion ??= [])[j] ??= { f, clock });
+        const elapsed = Math.max(0, clock - motion.clock);
+        motion.clock = clock;
+        const step = ((run ? 3.5 : 1.6) * elapsed) / length;
+        if (elapsed > 1) motion.f = want;
+        const delta = Math.max(-step, Math.min(step, want - motion.f));
+        motion.f += delta;
+        moving = Math.abs(delta) > 0.00001;
+        x = a[0] + (b[0] - a[0]) * motion.f;
+        z = a[1] + (b[1] - a[1]) * motion.f;
         if (placed.some((q) => Math.hypot(q.x - x, q.z - z) < 0.66)) continue;
-        const person = people[placed.length % 5];
+        const person =
+          people[
+            (placed.length % 5) + (o.baseQuality > 1 && dist < 32 ? 5 : 0)
+          ];
         placed.push({ x, z });
         const stride =
-          dist < 58 && moving && !alert
-            ? Math.sin(clock * 6.3 + seed * 15) * 0.47
+          dist < 60 && moving
+            ? Math.sin(clock * (run ? 10 : 6.3) + seed * 15) *
+              (run ? 0.64 : 0.39)
             : 0;
-        const yaw = alert
-          ? Math.atan2(p.x - x, p.z - z)
-          : Math.atan2(b[0] - a[0], b[1] - a[1]) +
-            (phase > length * 0.8 + 2 && !cross ? Math.PI : 0);
+        const facing =
+          alert && !moving
+            ? Math.atan2(p.x - x, p.z - z)
+            : Math.atan2(b[0] - a[0], b[1] - a[1]) + (delta < 0 ? Math.PI : 0);
+        motion.yaw ??= facing;
+        const diff = facing - motion.yaw;
+        motion.yaw +=
+          Math.atan2(Math.sin(diff), Math.cos(diff)) *
+          (1 - Math.exp(-10 * elapsed));
+        const yaw = motion.yaw;
+        const y = map.heightAt(x, z);
         matrix.position.set(
           x,
-          map.heightAt(x, z) +
-            (cross && moving ? 0.23 : 0.35) +
-            Math.sin(clock * 2 + seed * 8) * 0.009,
+          d.floor(x, z, y + 0.24) - 0.76 * (1 - Math.cos(stride)),
           z,
         );
         matrix.rotation.set(0, yaw, 0);
@@ -440,8 +465,13 @@ export function population(scene, d, map, graph) {
         person.body.add(matrix.matrix);
         for (const side of [-1, 1]) {
           offset.makeRotationX(side * stride);
-          offset.setPosition(side * 0.096, 0.78, 0);
+          offset.setPosition(side * 0.091, 0.83, 0);
           person.leg.add(accent.multiplyMatrices(matrix.matrix, offset));
+          offset.makeRotationX(
+            -side * stride * 0.88 + 0.045 * Math.sin(clock * 2 + seed * 5),
+          );
+          offset.setPosition(side * 0.212, 1.35, 0);
+          person.arm.add(accent.multiplyMatrices(matrix.matrix, offset));
         }
       }
     }
@@ -449,6 +479,7 @@ export function population(scene, d, map, graph) {
     for (const m of people) {
       m.body.flush();
       m.leg.flush();
+      m.arm.flush();
     }
     return horn;
   }
@@ -468,6 +499,7 @@ export function population(scene, d, map, graph) {
       for (const p of people) {
         p.body.dispose();
         p.leg.dispose();
+        p.arm.dispose();
       }
       for (const m of [head, rear, amber, post, ...Object.values(bulbs)])
         m.dispose();

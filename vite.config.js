@@ -21,6 +21,7 @@ function fleet() {
         new Map(manifest.chunks.map((c) => [c.id, c])),
       ),
       surface,
+      new Set(read("v6/setbacks.json").blocked),
     );
   }
   return trafficAI(graph);
@@ -46,7 +47,7 @@ function attach(server) {
           sky: 0,
           clock: 0,
           traffic: fleet(),
-          density: 8,
+          density: 16,
         });
       const room = rooms.get(name);
       if (room.users.size >= 8) return ws.close(1013);
@@ -92,7 +93,7 @@ function attach(server) {
       r.clock += 0.05;
       const players = peers
         .filter(([, s]) => s)
-        .map(([, s]) => ({ x: s[1], y: s[2], z: s[3] }));
+        .map(([, s]) => ({ x: s[1], y: s[2], z: s[3], vx: s[8], vz: s[10] }));
       r.traffic.advance(players, 0.05, r.clock, r.density);
       for (const [ws, state] of r.users) {
         if (ws.readyState !== 1 || ws.bufferedAmount >= 64000) continue;

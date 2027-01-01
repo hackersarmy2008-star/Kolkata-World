@@ -1,4 +1,4 @@
-import { howrah, point } from "../src/world/Roads.js";
+import { elevation, point } from "../src/world/Roads.js";
 import { signal } from "./mobility.js";
 
 // Signed edges share the V6 segment array. Linked adjacency avoids two extra
@@ -8,17 +8,25 @@ export const motor = (s) =>
   /^(motorway|trunk|primary|secondary|tertiary|residential|service|unclassified|living_street)(_link)?$/.test(
     s.tags.highway,
   ) &&
-  !["private", "no"].includes(s.tags.access) &&
-  s.tags.motor_vehicle !== "no";
+  !["private", "no", "agricultural", "forestry"].includes(
+    s.tags.motorcar ?? s.tags.motor_vehicle ?? s.tags.vehicle ?? s.tags.access,
+  ) &&
+  !(parseFloat(s.tags.maxwidth) < 1.95) &&
+  !(s.w < 2);
 const forward = (s) => s.tags.oneway !== "-1";
 const backward = (s) =>
   !["yes", "true", "1"].includes(s.tags.oneway) &&
   s.tags.junction !== "roundabout";
-export function streetsGraph(network, surface) {
+export function streetsGraph(network, surface, closed = new Set()) {
   const edges = [null],
     head = new Map();
   for (const parts of network.bins.values())
-    for (const s of parts) if (motor(s)) edges.push(s);
+    for (const s of parts)
+      if (
+        motor(s) &&
+        !closed.has(s.id + "@" + s.a.map((n) => n.toFixed(3)).join(","))
+      )
+        edges.push(s);
   const links = new Int32Array(edges.length * 2);
   const slot = (i) => 2 * Math.abs(i) + (i < 0 ? 1 : 0);
   function add(p, i) {
@@ -70,7 +78,7 @@ export function streetsGraph(network, surface) {
     return {
       x,
       z,
-      y: s.id === howrah ? 22.22 : surface.ground(x, z) + 0.22 + h,
+      y: elevation(s, x, z, h, surface.ground) + 0.22,
       dx: s.dx * sign,
       dz: s.dz * sign,
       yaw: Math.atan2(-sign * s.dx, -sign * s.dz),
@@ -137,7 +145,8 @@ export function streetsGraph(network, surface) {
       if (dist.get(key(end(i))) < g) continue;
       if (
         Math.abs(i) === goal ||
-        Math.hypot(end(i)[0] - b.x, end(i)[1] - b.z) < 5
+        (Math.hypot(end(i)[0] - b.x, end(i)[1] - b.z) < 2 &&
+          Math.abs(pose(i, edge(i).len).y - b.y) < 1.4)
       ) {
         const result = [[b.x, b.z, b.y]];
         for (let n = i; n; n = prev.get(n))
@@ -153,8 +162,8 @@ export function streetsGraph(network, surface) {
 export function light(s, clock) {
   return signal(clock, Math.abs(s.dx) > Math.abs(s.dz) ? 1 : 0);
 }
-export const populations = [0, 8, 20, 40, 80],
-  crowds = [0, 10, 30, 60, 120];
+export const populations = [0, 16, 32, 64, 120],
+  crowds = [0, 20, 50, 100, 200];
 export function trafficAI(graph) {
   const { edge, pose, exits } = graph;
   // Brake on the approach, before entering the last short V6 segment.
@@ -202,11 +211,27 @@ export function trafficAI(graph) {
       live = cars.slice(0, count);
     cars.length = count;
     const claims = new Set();
+    const cells = new Map();
+    const cell = (x, z) => Math.floor(x / 36) * 10000 + Math.floor(z / 36);
+    for (const v of [...players, ...live]) {
+      if (!v) continue;
+      const k = cell(v.x, v.z);
+      if (!cells.has(k)) cells.set(k, []);
+      cells.get(k).push(v);
+    }
     for (let id = 0; id < count; id++) {
       let c = cars[id],
         p = players[id % players.length];
       if (c && players.every((q) => Math.hypot(q.x - c.x, q.z - c.z) > 245))
         c = null;
+      if (c) {
+        c.stalled = c.v < 0.3 ? (c.stalled || 0) + dt : 0;
+        if (
+          c.stalled > 32 &&
+          players.every((q) => Math.hypot(c.x - q.x, c.z - q.z) > 70)
+        )
+          c = null;
+      }
       if (!c) {
         if (!zones.has(p))
           zones.set(
@@ -224,8 +249,11 @@ export function trafficAI(graph) {
           const obj = { id, i, d: s.len * 0.5, pass: 0, v: 0, turn: 0, n: 0 };
           position(obj);
           const distance = Math.hypot(obj.x - p.x, obj.z - p.z);
+          const ahead =
+            (obj.x - p.x) * (p.vx || 0) + (obj.z - p.z) * (p.vz || 0);
+          if (k < 12 && (ahead < 0 || (edge(i).w < 7 && k < 5))) continue;
           if (
-            distance < (tick < 4 ? 24 : 65) ||
+            distance < (tick < 4 ? 24 : ahead > 0 ? 115 : 72) ||
             distance > 190 ||
             [...players, ...live].some(
               (q) => q && Math.hypot(q.x - obj.x, q.z - obj.z) < 11,
@@ -246,7 +274,13 @@ export function trafficAI(graph) {
       const range = s.len - c.d;
       const junction = c.i > 0 ? s.endJunction : s.junction;
       const node = key(graph.end(c.i));
-      for (const q of [...players, ...live]) {
+      const nearby = [];
+      for (let a = -1; a <= 1; a++)
+        for (let b = -1; b <= 1; b++) {
+          const list = cells.get(cell(c.x, c.z) + 10000 * a + b);
+          if (list) nearby.push(...list);
+        }
+      for (const q of nearby) {
         if (!q || q === c || Math.abs((q.y ?? c.y) - c.y) > 3) continue;
         const x = q.x - c.x,
           z = q.z - c.z,
