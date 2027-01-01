@@ -45,6 +45,8 @@ for (let i = 2; i <= 5; i++)
     map.wanted.add(id);
     await map.load(id);
   }
+assert.equal(map.getSurfaceType(1026.766, -1446.046, 22.78), "bridge deck");
+assert.equal(map.getSurfaceType(1026.766, -1446.046, 0.62), "deep water");
 const graph = streetsGraph(map.network, map.surface);
 for (const sign of [1, -1]) {
   const start = sign > 0 ? a.a : a.b;
@@ -83,6 +85,41 @@ for (const sign of [1, -1]) {
   }
   console.log("traffic", steps, graph.edge(car.i).id);
   assert.notEqual(graph.edge(car.i).id, a.id);
+}
+// Traverse the full mapped straight span of Vidyapati plus both joints.
+for (const id of ["13_0", "13_1"]) {
+  map.wanted.add(id);
+  await map.load(id);
+}
+const va = [3335.548, 223.631],
+  vb = [3417.741, 375.337];
+const len = Math.hypot(vb[0] - va[0], vb[1] - va[1]);
+const viaduct = {
+  a: va,
+  b: vb,
+  dx: (vb[0] - va[0]) / len,
+  dz: (vb[1] - va[1]) / len,
+  len,
+};
+console.log("Vidyapati");
+for (const sign of [1, -1]) {
+  const start = sign > 0 ? viaduct.a : viaduct.b;
+  const x = start[0] - sign * viaduct.dx * 3.25,
+    z = start[1] - sign * viaduct.dz * 3.25;
+  const y = map.getRoadHeight(x, z, map.surface.ground(x, z) + 5);
+  d.reset(0, x, z, Math.atan2(-viaduct.dx * sign, -viaduct.dz * sign), y);
+  let distance = 0,
+    max = 0;
+  for (let i = 0; i < 3600 && distance < viaduct.len + 6.5; i++) {
+    d.step({ gas: d.speed < 18 });
+    const q = d.body.translation();
+    distance = sign * ((q.x - x) * viaduct.dx + (q.z - z) * viaduct.dz);
+    const road = d.deck(q.x, q.z, q.y - 0.56);
+    assert.ok(road != null, "lost deck " + JSON.stringify(q));
+    max = Math.max(max, Math.abs(q.y - 0.56 - road));
+  }
+  console.log({ sign, distance, max });
+  assert.ok(distance > viaduct.len + 6.4 && max < 0.3);
 }
 adapter.dispose();
 map.dispose();

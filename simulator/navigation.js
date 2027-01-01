@@ -5,6 +5,7 @@ import { signal } from "./mobility.js";
 // objects per direction on the mobile heap. Coordinates are keyed to 1 mm.
 const key = ([x, z]) => Math.round(x * 1000) * 10000000 + Math.round(z * 1000);
 export const motor = (s) =>
+  !s.submerged &&
   /^(motorway|trunk|primary|secondary|tertiary|residential|service|unclassified|living_street)(_link)?$/.test(
     s.tags.highway,
   ) &&

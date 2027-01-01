@@ -142,7 +142,8 @@ vec4 base=texture2DProj(tDiffuse,coord);`,
     d.wheels.forEach((wheel, j) => {
       if (!wheel.contact) return;
       let point = new T.Vector3().copy(wheel.contact);
-      const road = wheel.surface === "asphalt",
+      const splash = wheel.surface?.endsWith("water"),
+        road = ["asphalt", "bridge deck", "concrete"].includes(wheel.surface),
         sliding = wheel.slip > 2.8;
       if (sliding && road && old[j]) {
         let last = old[j],
@@ -165,8 +166,17 @@ vec4 base=texture2DProj(tDiffuse,coord);`,
         (road && !sliding && Math.max(wet, snow) < 0.07)
       )
         return;
-      const type =
-        snow > 0.3 ? "snow" : road && wet > 0.06 ? "water" : wheel.surface;
+      const type = splash
+        ? "water"
+        : snow > 0.3
+          ? "snow"
+          : road
+            ? wet > 0.06
+              ? "water"
+              : "asphalt"
+            : wheel.surface === "dirt"
+              ? "grass"
+              : wheel.surface;
       const [color, height, gravity, life] = {
         asphalt: [0xcdcaca, 1.3, -0.39, 1.3],
         grass: [0x997348, 1.4, 0.5, 0.93],
@@ -180,7 +190,7 @@ vec4 base=texture2DProj(tDiffuse,coord);`,
         (speed + wheel.slip * 2) *
           t *
           o.particles *
-          (type === "water" ? wet : 1),
+          (type === "water" && !splash ? wet : 1),
       );
       for (let k = Math.random(); k < count; k++)
         emit(point, color, height, gravity, life);

@@ -1,6 +1,11 @@
 export const scenic = (x) => 560 + 55 * Math.sin((x * Math.PI) / 400);
 export const compounds = {
   asphalt: [1, 0.039],
+  "bridge deck": [1, 0.039],
+  concrete: [0.95, 0.045],
+  dirt: [0.62, 0.32],
+  "deep water": [0, 1],
+  "shallow water": [0.38, 0.8],
   grass: [0.65, 0.21],
   sand: [0.53, 0.47],
   mud: [0.42, 0.62],

@@ -269,7 +269,7 @@ export function detail(world, info, index) {
     const { put, beam, finish } = kit(info.x, info.z);
     const lamps = [],
         lightPoints = [];
-    const ground = world.surface.ground;
+    const ground = (x, z) => world.heightAt(x, z);
     const inside = (x, z) =>
         x >= info.x &&
         z >= info.z &&
@@ -305,6 +305,7 @@ export function detail(world, info, index) {
         }
     }
     function clear(x, z, r = 0.35) {
+        if (world.waterAt(x, z)) return false;
         if (
             world
                 .getNearbyRoads(x, z, 16 + r)
@@ -626,7 +627,7 @@ export function detail(world, info, index) {
     for (const s of world.network.bins.get(info.id) || []) {
         const [x, z, h] = point(s, 0.5),
             angle = Math.atan2(s.dx, s.dz),
-            y = elevation(s, x, z, h, ground);
+            y = elevation(s, x, z, h, world.surface.ground);
         if (s.bridge) {
             if (s.id === howrah) continue;
             if (approaches.has(s.id)) {
@@ -649,7 +650,20 @@ export function detail(world, info, index) {
                 );
                 continue;
             }
-            put(x, y - 0.42, z, s.w + 2, 0.94, s.len + 0.08, 0x8b8882, angle);
+            const dy = s.profile ? s.profile[1] - s.profile[0] : 0;
+            const pitch = new T.Quaternion().setFromEuler(
+                new T.Euler(-Math.atan2(dy, s.len), angle, 0, 'YXZ'),
+            );
+            put(
+                x,
+                y - 0.42,
+                z,
+                s.w + 2,
+                0.94,
+                Math.hypot(s.len, dy) + 0.08,
+                0x8b8882,
+                pitch,
+            );
 
             if (Math.floor(s.offset / 8) % 3 === 0 && clear(x, z, 0.86))
                 put(
@@ -666,16 +680,33 @@ export function detail(world, info, index) {
                     true,
                 );
             for (let side of [-1, 1]) {
-                const [xp, zp] = point(s, 0.5, side * (s.w / 2 + 0.65));
+                const lateral = side * (s.w / 2 + 0.65);
+                const [xp, zp] = point(s, 0.5, lateral);
+                // A second carriageway may merge at a shallow angle. Never
+                // extrude a rail through its driving surface, even at a tip.
+                if (
+                    [0, 0.5, 1].some((t) => {
+                        const [X, Z] = point(s, t, lateral);
+                        return world
+                            .getNearbyRoads(X, Z, 14)
+                            .some(
+                                (r) =>
+                                    r.id !== s.id &&
+                                    Math.abs(r.y - y - 0.22) < 1.1 &&
+                                    r.distance < r.width / 2 + 0.35,
+                            );
+                    })
+                )
+                    continue;
                 put(
                     xp,
                     y + 0.68,
                     zp,
                     0.28,
                     0.92,
-                    s.len + 0.06,
+                    Math.hypot(s.len, dy) + 0.06,
                     0xd8cbb2,
-                    angle,
+                    pitch,
                     box,
                     matte,
                     true,
@@ -906,6 +937,33 @@ export function detail(world, info, index) {
             }
         }
     }
+    // Sparse riparian cover only on dry land close to a mapped shore.
+    if (index.water?.length && world.vegetation !== 0)
+        for (let i = 1; i <= 60 * (1 + level); i++) {
+            const x = info.x + rand(i + info.z) * 250,
+                z = info.z + rand(i + info.x + 53) * 250;
+            if (
+                !world.waterAt(x + 7, z) &&
+                !world.waterAt(x - 7, z) &&
+                !world.waterAt(x, z + 7) &&
+                !world.waterAt(x, z - 7)
+            )
+                continue;
+            if (!clear(x, z, 1)) continue;
+            if (i % 7 === 0) tree(x, z, i);
+            else
+                put(
+                    x,
+                    ground(x, z) + 0.19,
+                    z,
+                    1.3,
+                    0.65,
+                    1.1,
+                    i % 2 ? 0x687744 : 0x747948,
+                    i,
+                    bush,
+                );
+        }
     for (let id of index.landuse || []) {
         let f = landuse[id];
         if (

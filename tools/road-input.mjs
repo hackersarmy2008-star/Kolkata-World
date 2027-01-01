@@ -4,7 +4,7 @@ import { grid } from '../src/terrain/Surface.js';
 const read = (p) => JSON.parse(fs.readFileSync('public/' + p + '.json'));
 const manifest = read('optimized/manifest'),
     tiles = new Map(manifest.chunks.map((t) => [t.id, t]));
-const dem = grid(read('map/terrain'));
+const dem = grid(read('v41/terrain'));
 const net = roads(read('map/chunks/roads_features'), dem, 250, tiles);
 const lines = [],
     candidates = [],

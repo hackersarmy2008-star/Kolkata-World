@@ -12,7 +12,7 @@ function fleet() {
   if (!graph) {
     const read = (p) => JSON.parse(fs.readFileSync("public/" + p));
     const manifest = read("optimized/manifest.json"),
-      surface = grid(read("map/terrain.json"));
+      surface = grid(read("v41/terrain.json"));
     graph = streetsGraph(
       roads(
         read("map/chunks/roads_features.json"),

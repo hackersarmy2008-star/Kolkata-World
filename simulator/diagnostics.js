@@ -119,6 +119,14 @@ export function diagnostics(d, map, scene, renderer) {
         (1000 / ms).toFixed(1) +
         " FPS",
       ms.toFixed(1) + " ms · " + r.calls + " calls · " + r.triangles + " tris",
+      Object.entries(d.cost ?? {})
+        .map(([k, v]) => k + " " + (v ?? 0).toFixed(1))
+        .join(" ") + " ms",
+      (d.stalled ? "STALLED " : "") +
+        (d.wheels[0]?.surface ?? "") +
+        " depth " +
+        map.getWaterDepth(p.x, p.z).toFixed(2) +
+        " m",
       "XYZ " +
         p
           .toArray()

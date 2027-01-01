@@ -34,6 +34,18 @@ export function* staticShapes(meshes) {
             }
             const a = geometry.getAttribute('position'),
                 index = geometry.index;
+            if (mesh.name === 'Kolkata Real Terrain' && index) {
+                // Basin vertices and the DEM are already indexed. Avoid a second
+                // string-key weld and hundreds of thousands of temporary vectors.
+                const vertices = a.clone().applyMatrix4(world).array;
+                yield {
+                    kind: 'trimesh',
+                    surface,
+                    vertices,
+                    indices: new Uint32Array(index.array),
+                };
+                continue;
+            }
             const vertices = [],
                 indices = [],
                 unique = new Map();

@@ -12,7 +12,8 @@ function include(file, pack = "core") {
 }
 const read = (file) => JSON.parse(fs.readFileSync("public/" + file));
 include("optimized/manifest.json");
-include("map/terrain.json");
+include("v41/terrain.json");
+include("v41/basins.json");
 for (const layer of [
   "roads",
   "bridges",
@@ -26,9 +27,9 @@ for (const layer of [
 for (const { id, file } of read("optimized/manifest.json").chunks) {
   include("optimized/" + file);
   include("v5/chunk_" + id + ".json");
-  include("v6/" + id + ".json");
+  include("v41/" + id + ".json");
 }
-include("v6/spawns.json");
+include("v41/spawns.json");
 include("v6/setbacks.json");
 include("v6/network.json");
 for (let i = 0; i < 4; i++) include("v5/sky" + i + ".jpg");

@@ -10,7 +10,7 @@ const json = (p) => JSON.parse(fs.readFileSync('public/' + p + '.json'));
 const manifest = json('optimized/manifest'),
     tiles = new Map(manifest.chunks.map((c) => [c.id, c]));
 assert.equal(tiles.size, 1018);
-const dem = grid(json('map/terrain'));
+const dem = grid(json('v41/terrain'));
 const network = roads(
     json('map/chunks/roads_features'),
     dem,
@@ -66,7 +66,7 @@ for (const tile of tiles.values()) {
         network,
         dem,
         { asphalt, paving, marking },
-        json('v6/' + tile.id),
+        json('v41/' + tile.id),
     );
     for (let m of batch.children) {
         if (m.material === asphalt) {
@@ -182,7 +182,7 @@ for (const [x, z] of [
                 paving,
                 marking,
             },
-            json('v6/' + tile.id),
+            json('v41/' + tile.id),
         );
         batch.position.set(tile.x, 0, tile.z);
         batch.updateMatrixWorld();

@@ -1,8 +1,8 @@
 import * as T from 'three';
 import earcut from 'earcut';
 
-// Keep the source GLBs intact. Only replace a material batch when an owned
-// footprint was cut. Both the renderer and Rapier consume the rebuilt batch.
+// Keep the source GLBs intact. Rebase every owned material batch on the filtered
+// terrain. Both the renderer and Rapier consume the rebuilt batch.
 export function setbacks(info, index, patch, ground) {
     const groups = new Map(),
         affected = new Set();
@@ -26,7 +26,7 @@ export function setbacks(info, index, patch, ground) {
                 z >= info.z + 250
             )
                 continue;
-            if (patch[id]) affected.add(mat);
+            affected.add(mat);
             if (!groups.has(mat)) groups.set(mat, []);
             const tags = f.properties.tags || f.properties;
             const base = ground(x, z) - 0.5;

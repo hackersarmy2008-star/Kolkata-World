@@ -123,87 +123,48 @@ export function roads(features, grid, size, tiles) {
                 segments.push(s);
             }
     }
-    // Limit approach grade in absolute metres. Relative DEM lifts alone
-    // inherit steep embankment steps. Propagate through connected branches.
-    const ends = segments.find((s) => s.id === howrah);
-    const frontier = [];
-    if (ends)
-        for (const p of [ends.a, ends.b]) {
-            const n = nodes.get(key(p));
-            n.absolute = deckY(0);
-            frontier.push(n);
-        }
-    for (const n of frontier)
-        for (const s of n.ways) {
-            if (s.id === howrah) continue;
-            const a = nodes.get(key(s.a)),
-                p = a === n ? s.b : s.a,
-                b = nodes.get(key(p));
-            const y = n.absolute - s.len * 0.052;
-            if (
-                y >
-                    grid.ground(...p) +
-                        (b.ways.some((e) => e.bridge) ? 3 : 0) &&
-                y > (b.absolute ?? -Infinity)
-            ) {
-                b.absolute = y;
-                frontier.push(b);
-            }
-        }
-    for (const n of frontier) {
-        const s = n.ways[0],
-            p = nodes.get(key(s.a)) === n ? s.a : s.b;
-        n.height = n.absolute - grid.ground(...p);
-    }
-    // Carry approach heights through short ways instead of resetting at every node.
+    // Propagate a grade-limited lower envelope in absolute metres at shared nodes.
+    const grade = (s) =>
+        /motorway|trunk|primary/.test(s.tags.highway) ? 0.048 : 0.06;
     const queue = [];
     for (const n of nodes.values()) {
         n.owner = n.ways.reduce((a, b) => (a.w >= b.w ? a : b));
+        const s = n.owner;
+        n.base = grid.ground(...(nodes.get(key(s.a)) === n ? s.a : s.b));
+        n.lock = n.ways.some((w) => w.id === howrah);
+        n.absolute = n.lock ? deckY(0) : n.base + n.height;
         if (n.height) queue.push(n);
     }
-    for (let i = 0; i < queue.length; i++) {
-        const n = queue[i];
+    for (const n of queue)
         for (const s of n.ways) {
-            if (s.bridge) continue;
             const a = nodes.get(key(s.a)),
-                other = a === n ? nodes.get(key(s.b)) : a;
-            const lift = n.height - s.len * 0.085;
-            if (
-                other.absolute == null &&
-                lift > other.height &&
-                !other.ways.some((w) => w.bridge)
-            ) {
-                other.height = lift;
+                b = nodes.get(key(s.b)),
+                other = n === a ? b : a;
+            const min = n.absolute - grade(s) * s.len;
+            if (!other.lock && min > other.absolute + 1e-6) {
+                other.absolute = min;
+                other.height = min - other.base;
                 queue.push(other);
             }
         }
-    }
     for (const s of segments) {
         const { a, b, len } = s,
             na = nodes.get(key(a)),
             nb = nodes.get(key(b));
         // Anchor cantilever deck above river, ease connected ways down at approaches.
-        const profiled = na.absolute != null || nb.absolute != null;
+        const profiled = !!(na.height || nb.height);
+        const dry = (t) => grid.ground(mix(a[0], b[0], t), mix(a[1], b[1], t));
         const abs = (t) =>
             s.id === howrah
                 ? deckY(t)
-                : mix(
-                      na.absolute ?? grid.ground(...a) + na.height,
-                      nb.absolute ?? grid.ground(...b) + nb.height,
-                      t,
-                  );
-        const lift = (t) =>
-            profiled
-                ? abs(t) - grid.ground(mix(a[0], b[0], t), mix(a[1], b[1], t))
-                : s.id === howrah
-                  ? 22 - grid.ground(mix(a[0], b[0], t), mix(a[1], b[1], t))
-                  : s.bridge
-                    ? mix(na.height, nb.height, t)
-                    : Math.max(
-                          0,
-                          na.height - len * t * 0.085,
-                          nb.height - len * (1 - t) * 0.085,
-                      );
+                : s.bridge
+                  ? mix(na.absolute, nb.absolute, t)
+                  : Math.max(
+                        dry(t),
+                        na.absolute - len * t * grade(s),
+                        nb.absolute - len * (1 - t) * grade(s),
+                    );
+        const lift = (t) => (profiled ? Math.max(0, abs(t) - dry(t)) : 0);
         const n = Math.ceil(len / 8);
         for (let j = 0; j < n; j++) {
             let p = point({ ...s, h0: 0, h1: 0 }, j / n),
@@ -216,6 +177,11 @@ export function roads(features, grid, size, tiles) {
             if (!bins.has(id)) bins.set(id, []);
             bins.get(id).push({
                 ...s,
+                submerged: grid.submerged?.has(
+                    [p[0], p[1], q[0], q[1]]
+                        .map((v) => Math.round(v * 1000))
+                        .join(),
+                ),
                 a: p.slice(0, 2),
                 b: q.slice(0, 2),
                 len: len / n,

@@ -66,6 +66,8 @@ export async function simulation(kolkata = false) {
       steer: 0,
       spin: 0,
       rpm: 850,
+      submerged: 0,
+      stalled: false,
       gear: 1,
       slip: 0,
       impact: 0,
@@ -80,7 +82,9 @@ export async function simulation(kolkata = false) {
       ),
     });
   }
-  function step(keys = {}, grip = 1) {
+  const normalStep = dt;
+  function step(keys = {}, grip = 1, dt = normalStep) {
+    if (Math.abs(world.timestep - dt) > 1e-8) world.timestep = dt;
     const p = new V().copy(body.translation()),
       q = body.rotation(),
       v = new V().copy(body.linvel()),
@@ -93,10 +97,29 @@ export async function simulation(kolkata = false) {
       ((((keys.left ? 1 : 0) - (keys.right ? 1 : 0)) * 0.57) /
         (1 + 0.004 * u * u) -
         d.steer) *
-      0.052;
+      (1 - Math.pow(0.948, dt / normalStep));
+    const water = d.waterAt?.(p.x, p.z);
+    const immersion = water
+      ? clamp((water.level - p.y + 0.56) / 0.75, 0, 1)
+      : 0;
+    d.stalled = water?.depth > 0.7 && immersion > 0.8;
+    d.submerged = d.stalled ? d.submerged + dt : 0;
+    if (immersion) {
+      // Partial buoyancy and velocity-dependent drag act even without tyre contact.
+      const drag = immersion * Math.min(8, 1.5 + 0.22 * Math.hypot(v.x, v.z));
+      body.applyImpulse(
+        new V(
+          -drag * v.x,
+          immersion * (6.5 - 3 * v.y),
+          -drag * v.z,
+        ).multiplyScalar(mass * dt),
+        true,
+      );
+    }
     const reverse = keys.brake && s < 0.35;
     const brake = (keys.brake && !reverse) || (keys.gas && s < -0.35);
-    const throttle = brake ? 0 : keys.gas ? 1 : reverse && u < 11 ? -0.48 : 0;
+    const throttle =
+      d.stalled || brake ? 0 : keys.gas ? 1 : reverse && u < 11 ? -0.48 : 0;
     d.gear =
       reverse || s < -0.5
         ? -1
@@ -204,6 +227,7 @@ export async function simulation(kolkata = false) {
       );
     }
     body.applyImpulse(v.clone().multiplyScalar(-0.49 * v.length() * dt), true);
+    if (d.stalled) d.rpm = 0;
     world.step();
     d.impact = Math.max(d.impact * 0.96, v.distanceTo(body.linvel()));
   }

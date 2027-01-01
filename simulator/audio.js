@@ -67,7 +67,11 @@ export function sound(
       0.05,
     ),
   );
-  volume.gain.setTargetAtTime(k * cut * (gas ? 0.055 : 0.023), t, 0.06);
+  volume.gain.setTargetAtTime(
+    d.stalled ? 0 : k * cut * (gas ? 0.055 : 0.023),
+    t,
+    0.06,
+  );
   noise[0].setTargetAtTime(k * (0.028 + Math.abs(d.speed) * 0.003), t, 0.08);
   noise[1].setTargetAtTime(
     k * Math.min(0.42, Math.max(0, d.slip - 2) * 0.07),
@@ -86,7 +90,10 @@ export function sound(
     k *
       Math.min(
         0.32,
-        speed * (road === "asphalt" ? 0.002 * (weather.wet || 0) : 0.012),
+        speed *
+          (["asphalt", "bridge deck", "concrete"].includes(road)
+            ? 0.002 * (weather.wet || 0)
+            : 0.012),
       ),
     t,
     0.08,

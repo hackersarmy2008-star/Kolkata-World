@@ -94,6 +94,7 @@ function footpaths(map, id) {
     }
   }
   const valid = (x, z, walk = true) => {
+    if (map.waterAt?.(x, z)) return false;
     if (walk) {
       const h = [];
       paved(x, z, h);
@@ -256,6 +257,8 @@ export function population(scene, d, map, graph) {
       q: new T.Quaternion(),
     });
   }
+  const nextPos = new T.Vector3(),
+    nextRotation = new T.Quaternion();
   function step(dt, p, o, net, day) {
     elapsed += dt;
     local += dt;
@@ -263,7 +266,7 @@ export function population(scene, d, map, graph) {
     const limit = Math.round(
       populations[o.traffic] * cap * (day < 0.25 ? 0.7 : 1),
     );
-    if (elapsed >= 0.05) {
+    if (elapsed >= (o.budget === 0 ? 0.08 : 0.05)) {
       if (!net.packet)
         ai.advance(
           [{ ...p, vx: d.body.linvel().x, vz: d.body.linvel().z }],
@@ -315,14 +318,10 @@ export function population(scene, d, map, graph) {
       const u = units[id],
         b = u.body;
       b.setNextKinematicTranslation(
-        new T.Vector3()
-          .copy(b.translation())
-          .lerp(u.at, 1 - Math.exp(-21 * dt)),
+        nextPos.copy(b.translation()).lerp(u.at, 1 - Math.exp(-21 * dt)),
       );
       b.setNextKinematicRotation(
-        new T.Quaternion()
-          .copy(b.rotation())
-          .slerp(u.q, 1 - Math.exp(-12 * dt)),
+        nextRotation.copy(b.rotation()).slerp(u.q, 1 - Math.exp(-12 * dt)),
       );
     }
   }
@@ -363,6 +362,7 @@ export function population(scene, d, map, graph) {
     rear.flush();
     amber.flush();
     head.flush();
+    const walkStart = performance.now();
     if (clock >= refresh || refresh - clock > 1) {
       refresh = clock + 0.7;
       walks = [];
@@ -481,6 +481,7 @@ export function population(scene, d, map, graph) {
       m.leg.flush();
       m.arm.flush();
     }
+    stats.walkMs = performance.now() - walkStart;
     return horn;
   }
   return {

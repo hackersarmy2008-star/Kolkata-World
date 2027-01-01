@@ -4,7 +4,7 @@ import { grid } from "../src/terrain/Surface.js";
 const read = (p) => JSON.parse(fs.readFileSync("public/" + p + ".json"));
 const manifest = read("optimized/manifest"),
   tiles = new Map(manifest.chunks.map((t) => [t.id, t]));
-const dem = grid(read("map/terrain"));
+const dem = grid(read("v41/terrain"));
 const net = roads(read("map/chunks/roads_features"), dem, 250, tiles);
 import { motor, streetsGraph } from "../simulator/navigation.js";
 const lines = [];
@@ -41,7 +41,7 @@ else {
     groups.set(parent, (groups.get(parent) || 0) + 1);
   }
   const g = streetsGraph(net, dem, closed);
-  const starts = read("v6/spawns");
+  const starts = read("v41/spawns");
   console.log({
     accepted,
     narrow,

@@ -3,6 +3,7 @@ import { clamp } from "./drive.js";
 export function bindRoad(d, map) {
   // The chassis may be above another carriageway. Never apply a suspension
   // impulse from a deck several metres above or below its wheel.
+  d.waterAt = (x, z) => map.waterAt?.(x, z);
   d.deck = (x, z, y) => {
     let best = null,
       delta = 1.55;
@@ -36,7 +37,14 @@ export function bindRoad(d, map) {
       y: ground,
       sx: slope(x + 0.28, z),
       sz: slope(x, z + 0.28),
-      surface: road == null && walk == null ? "grass" : "asphalt",
+      surface:
+        road != null
+          ? ground - map.heightAt(x, z) > 1
+            ? "bridge deck"
+            : "asphalt"
+          : walk != null
+            ? "concrete"
+            : (map.groundType?.(x, z) ?? "grass"),
     };
   };
   d.ready = () => {

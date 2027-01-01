@@ -1,0 +1,1228 @@
+[
+  {
+    "x": 1026.7660483870968,
+    "y": 22.22,
+    "z": -1446.046330645161,
+    "id": "way/204283631",
+    "name": "Howrah Bridge",
+    "direction": [
+      -0.9666069254397632,
+      -0.2562636370847184
+    ],
+    "heading": 1.3116415581113994,
+    "surface": "asphalt",
+    "bridge": true,
+    "width": 20,
+    "tile": "4_-6",
+    "label": "Howrah Bridge",
+    "clearance": {
+      "length": 6,
+      "width": 3.1
+    },
+    "distance": 0
+  },
+  {
+    "x": 283.24845833333336,
+    "y": 2.7412577633031616,
+    "z": 769.5779166666666,
+    "id": "way/219246283",
+    "name": "Strand Road",
+    "direction": [
+      0.6283120558211963,
+      -0.7779614132524453
+    ],
+    "heading": -0.679381603820772,
+    "surface": "asphalt",
+    "bridge": false,
+    "width": 9,
+    "tile": "1_3",
+    "label": "Babu Ghat",
+    "clearance": {
+      "length": 6,
+      "width": 3.1
+    },
+    "distance": 0
+  },
+  {
+    "x": 1648.5374285714288,
+    "y": 12.731275691380295,
+    "z": -1343.4270714285715,
+    "id": "way/52152288",
+    "name": "Sir Hari Ram Groenka Street",
+    "direction": [
+      0.9798752590423361,
+      0.19961081312572873
+    ],
+    "heading": -1.7717570514863492,
+    "surface": "asphalt",
+    "bridge": false,
+    "width": 7,
+    "tile": "6_-6",
+    "label": "Burrabazar",
+    "clearance": {
+      "length": 6,
+      "width": 3.1
+    },
+    "distance": 0
+  },
+  {
+    "x": 3627.4021666666667,
+    "y": 8.563692867917563,
+    "z": 872.0636666666667,
+    "id": "way/1307473986",
+    "name": "Parikshit Roy Lane",
+    "direction": [
+      0.7042829199045604,
+      0.7099194100253257
+    ],
+    "heading": -2.3601801011307884,
+    "surface": "asphalt",
+    "bridge": false,
+    "width": 9,
+    "tile": "14_3",
+    "label": "Sealdah",
+    "clearance": {
+      "length": 6,
+      "width": 3.1
+    },
+    "distance": 0
+  },
+  {
+    "x": -516.0297,
+    "y": 3.8858254475347644,
+    "z": 1736.7278000000001,
+    "id": "way/638590047",
+    "name": "Strand Road",
+    "direction": [
+      0.3144999537134046,
+      -0.9492574883108725
+    ],
+    "heading": -0.3199298318129486,
+    "surface": "asphalt",
+    "bridge": false,
+    "width": 9,
+    "tile": "-3_6",
+    "label": "Prinsep Ghat",
+    "clearance": {
+      "length": 6,
+      "width": 3.1
+    },
+    "distance": 0
+  },
+  {
+    "x": -3710.570083333333,
+    "y": 7.18165708581582,
+    "z": -3257.0853333333334,
+    "id": "way/1050939698",
+    "direction": [
+      -0.8560069339142484,
+      -0.5169643402505897
+    ],
+    "heading": 1.0274954920423438,
+    "surface": "asphalt",
+    "bridge": false,
+    "width": 5,
+    "tile": "-15_-14",
+    "label": "Sector -15_-14",
+    "clearance": {
+      "length": 6,
+      "width": 3.1
+    },
+    "distance": 0
+  },
+  {
+    "x": -3773.297125,
+    "y": 8.105525802159356,
+    "z": -2216.0856249999997,
+    "id": "way/546729045",
+    "direction": [
+      0.8782695828176824,
+      0.4781658079549958
+    ],
+    "heading": -2.0693614332739774,
+    "surface": "asphalt",
+    "bridge": false,
+    "width": 5,
+    "tile": "-16_-9",
+    "label": "Sector -16_-9",
+    "clearance": {
+      "length": 6,
+      "width": 3.1
+    },
+    "distance": 0
+  },
+  {
+    "x": -3774.6499545454544,
+    "y": 7.781084185137907,
+    "z": -1257.6455,
+    "id": "way/996267516",
+    "direction": [
+      0.19033643116710516,
+      -0.9817189225896433
+    ],
+    "heading": -0.19150483117335584,
+    "surface": "asphalt",
+    "bridge": false,
+    "width": 5,
+    "tile": "-16_-6",
+    "label": "Sector -16_-6",
+    "clearance": {
+      "length": 6,
+      "width": 3.1
+    },
+    "distance": 0
+  },
+  {
+    "x": -3656.430625,
+    "y": 7.196753108250006,
+    "z": -326.529125,
+    "id": "way/996275355",
+    "direction": [
+      -0.6751741801112019,
+      0.7376583399590669
+    ],
+    "heading": 2.4003918511691484,
+    "surface": "asphalt",
+    "bridge": false,
+    "width": 5,
+    "tile": "-15_-2",
+    "label": "Sector -15_-2",
+    "clearance": {
+      "length": 6,
+      "width": 3.1
+    },
+    "distance": 0
+  },
+  {
+    "x": -3760.418181818182,
+    "y": 8.623076303784666,
+    "z": 755.0267272727273,
+    "id": "way/377575388",
+    "name": "Carry Road",
+    "direction": [
+      -0.7457097008555159,
+      0.6662709974552226
+    ],
+    "heading": 2.2999932630087607,
+    "surface": "asphalt",
+    "bridge": false,
+    "width": 9,
+    "tile": "-16_3",
+    "label": "Carry Road",
+    "clearance": {
+      "length": 6,
+      "width": 3.1
+    },
+    "distance": 0
+  },
+  {
+    "x": -3706.1097142857143,
+    "y": 8.361028242272795,
+    "z": 1771.1268571428573,
+    "id": "way/1132720147",
+    "direction": [
+      -0.4671181338188704,
+      0.8841949157609853
+    ],
+    "heading": 2.6555640032542938,
+    "surface": "asphalt",
+    "bridge": false,
+    "width": 7,
+    "tile": "-15_7",
+    "label": "Sector -15_7",
+    "clearance": {
+      "length": 6,
+      "width": 3.1
+    },
+    "distance": 0
+  },
+  {
+    "x": -2745.2723333333333,
+    "y": 6.575184056257366,
+    "z": -3226.943666666667,
+    "id": "way/775317536",
+    "direction": [
+      0.9941487319418782,
+      0.10801989991828012
+    ],
+    "heading": -1.6790274055248153,
+    "surface": "asphalt",
+    "bridge": false,
+    "width": 5,
+    "tile": "-11_-13",
+    "label": "Sector -11_-13",
+    "clearance": {
+      "length": 6,
+      "width": 3.1
+    },
+    "distance": 0
+  },
+  {
+    "x": -2718.4736666666668,
+    "y": 8.936069252002417,
+    "z": -2275.80275,
+    "id": "way/1148123916",
+    "direction": [
+      -0.0699055802870743,
+      0.9975536125165041
+    ],
+    "heading": 3.071630012082391,
+    "surface": "asphalt",
+    "bridge": false,
+    "width": 5,
+    "tile": "-11_-10",
+    "label": "Sector -11_-10",
+    "clearance": {
+      "length": 6,
+      "width": 3.1
+    },
+    "distance": 0
+  },
+  {
+    "x": -2743.605875,
+    "y": 8.406957494938581,
+    "z": -1257.11975,
+    "id": "way/473320618",
+    "direction": [
+      -0.010159987949695706,
+      0.999948385990428
+    ],
+    "heading": 3.13143249083725,
+    "surface": "asphalt",
+    "bridge": false,
+    "width": 5,
+    "tile": "-11_-6",
+    "label": "Sector -11_-6",
+    "clearance": {
+      "length": 6,
+      "width": 3.1
+    },
+    "distance": 0
+  },
+  {
+    "x": -2759.2365,
+    "y": 8.752157898265613,
+    "z": -253.8365,
+    "id": "way/385525846",
+    "direction": [
+      0.06062025650648057,
+      -0.9981609011081773
+    ],
+    "heading": -0.06065744608156238,
+    "surface": "asphalt",
+    "bridge": false,
+    "width": 5,
+    "tile": "-12_-2",
+    "label": "Sector -12_-2",
+    "clearance": {
+      "length": 6,
+      "width": 3.1
+    },
+    "distance": 0
+  },
+  {
+    "x": -2742.0524,
+    "y": 8.772300622089544,
+    "z": 757.0746999999999,
+    "id": "way/720150046",
+    "direction": [
+      0.22781231744685607,
+      -0.9737050621309786
+    ],
+    "heading": -0.22983032914718907,
+    "surface": "asphalt",
+    "bridge": false,
+    "width": 5,
+    "tile": "-11_3",
+    "label": "Sector -11_3",
+    "clearance": {
+      "length": 6,
+      "width": 3.1
+    },
+    "distance": 0
+  },
+  {
+    "x": -2723.359279411765,
+    "y": 8.139538014072297,
+    "z": 1698.2769264705883,
+    "id": "way/1344444955",
+    "direction": [
+      -0.9126784927223769,
+      -0.4086783196133729
+    ],
+    "heading": 1.1497908685312983,
+    "surface": "asphalt",
+    "bridge": false,
+    "width": 7,
+    "tile": "-11_6",
+    "label": "Sector -11_6",
+    "clearance": {
+      "length": 6,
+      "width": 3.1
+    },
+    "distance": 0
+  },
+  {
+    "x": -2594.5834999999997,
+    "y": 8.782082031730427,
+    "z": 3143.577,
+    "id": "way/1035944253",
+    "name": "Garden Reach Road",
+    "direction": [
+      0.9332934185691816,
+      -0.35911473773078467
+    ],
+    "heading": -1.2034771425153654,
+    "surface": "asphalt",
+    "bridge": false,
+    "width": 5,
+    "tile": "-11_12",
+    "label": "Garden Reach Road",
+    "clearance": {
+      "length": 6,
+      "width": 3.1
+    },
+    "distance": 0
+  },
+  {
+    "x": -1766.4650000000001,
+    "y": 8.715642802233296,
+    "z": -3245.5595714285714,
+    "id": "way/1050942782",
+    "direction": [
+      0.8787348070203499,
+      -0.4773103172265483
+    ],
+    "heading": -1.0732050262616522,
+    "surface": "asphalt",
+    "bridge": false,
+    "width": 5,
+    "tile": "-8_-13",
+    "label": "Sector -8_-13",
+    "clearance": {
+      "length": 6,
+      "width": 3.1
+    },
+    "distance": 0
+  },
+  {
+    "x": -1741.0245833333333,
+    "y": 9.188682139477828,
+    "z": -2285.0999166666666,
+    "id": "way/102036304",
+    "name": "Belilious Road",
+    "direction": [
+      0.9905334140728286,
+      0.13727183106969235
+    ],
+    "heading": -1.708502969980281,
+    "surface": "asphalt",
+    "bridge": false,
+    "width": 9,
+    "tile": "-7_-10",
+    "label": "Belilious Road",
+    "clearance": {
+      "length": 6,
+      "width": 3.1
+    },
+    "distance": 0
+  },
+  {
+    "x": -1786.924,
+    "y": 9.526032930314706,
+    "z": -1163.9495000000002,
+    "id": "way/102036245",
+    "direction": [
+      0.9759096655308217,
+      0.21817498647535138
+    ],
+    "heading": -1.7907403411341338,
+    "surface": "asphalt",
+    "bridge": false,
+    "width": 9,
+    "tile": "-8_-5",
+    "label": "Sector -8_-5",
+    "clearance": {
+      "length": 6,
+      "width": 3.1
+    },
+    "distance": 0
+  },
+  {
+    "x": -1788.3187500000001,
+    "y": 9.855758597389167,
+    "z": -271.15925000000004,
+    "id": "way/377857624",
+    "direction": [
+      0.2571896987480478,
+      -0.9663609361195683
+    ],
+    "heading": -0.26011294456514983,
+    "surface": "asphalt",
+    "bridge": false,
+    "width": 5,
+    "tile": "-8_-2",
+    "label": "Sector -8_-2",
+    "clearance": {
+      "length": 6,
+      "width": 3.1
+    },
+    "distance": 0
+  },
+  {
+    "x": -1765.5034166666667,
+    "y": 9.336104583708172,
+    "z": 766.1950833333333,
+    "id": "way/1434329407",
+    "name": "Nabin Mukherjee Lane",
+    "direction": [
+      -0.7067675491046824,
+      -0.7074458506009913
+    ],
+    "heading": 0.7849185317913298,
+    "surface": "asphalt",
+    "bridge": false,
+    "width": 5,
+    "tile": "-8_3",
+    "label": "Nabin Mukherjee Lane",
+    "clearance": {
+      "length": 6,
+      "width": 3.1
+    },
+    "distance": 0
+  },
+  {
+    "x": -1758.94625,
+    "y": 5.069805706941665,
+    "z": 1743.6777499999998,
+    "id": "way/238150260",
+    "direction": [
+      0.6898524447893497,
+      0.7239500013247857
+    ],
+    "heading": -2.380307440255464,
+    "surface": "asphalt",
+    "bridge": false,
+    "width": 5,
+    "tile": "-8_6",
+    "label": "Sector -8_6",
+    "clearance": {
+      "length": 6,
+      "width": 3.1
+    },
+    "distance": 0
+  },
+  {
+    "x": -1645.7644999999998,
+    "y": 6.664040413694694,
+    "z": 2942.86625,
+    "id": "way/123726509",
+    "name": "Garden Reach Road",
+    "direction": [
+      0.8748053845778014,
+      -0.4844744978981708
+    ],
+    "heading": -1.0650339665443245,
+    "surface": "asphalt",
+    "bridge": false,
+    "width": 5,
+    "tile": "-7_11",
+    "label": "Garden Reach Road",
+    "clearance": {
+      "length": 6,
+      "width": 3.1
+    },
+    "distance": 0
+  },
+  {
+    "x": -840.0426,
+    "y": 7.49808875193006,
+    "z": -3242.50195,
+    "id": "way/1065120025",
+    "direction": [
+      0.9996425244229195,
+      0.02673618082996669
+    ],
+    "heading": -1.5975356939243681,
+    "surface": "asphalt",
+    "bridge": false,
+    "width": 5,
+    "tile": "-4_-13",
+    "label": "Sector -4_-13",
+    "clearance": {
+      "length": 6,
+      "width": 3.1
+    },
+    "distance": 0
+  },
+  {
+    "x": -735.4225,
+    "y": 10.143250833512765,
+    "z": -1243.39025,
+    "id": "way/1153116217",
+    "direction": [
+      0.11166851165870151,
+      -0.9937455124446756
+    ],
+    "heading": -0.11190190543878005,
+    "surface": "asphalt",
+    "bridge": false,
+    "width": 5,
+    "tile": "-3_-5",
+    "label": "Sector -3_-5",
+    "clearance": {
+      "length": 6,
+      "width": 3.1
+    },
+    "distance": 0
+  },
+  {
+    "x": -823.6926875,
+    "y": 9.065445751051499,
+    "z": -288.0693125,
+    "id": "way/206368168",
+    "name": "Grand Trunk Road",
+    "direction": [
+      0.4743908141652892,
+      -0.8803143503519604
+    ],
+    "heading": -0.494271893149637,
+    "surface": "asphalt",
+    "bridge": false,
+    "width": 11,
+    "tile": "-4_-2",
+    "label": "Grand Trunk Road",
+    "clearance": {
+      "length": 6,
+      "width": 3.1
+    },
+    "distance": 0
+  },
+  {
+    "x": -862.6255,
+    "y": 5.8953094897181435,
+    "z": 662.4805,
+    "id": "way/52087346",
+    "direction": [
+      -0.6124766800762639,
+      0.7904886566945526
+    ],
+    "heading": 2.482402751158126,
+    "surface": "asphalt",
+    "bridge": false,
+    "width": 9,
+    "tile": "-4_2",
+    "label": "Sector -4_2",
+    "clearance": {
+      "length": 6,
+      "width": 3.1
+    },
+    "distance": 0
+  },
+  {
+    "x": -790.4435416666666,
+    "y": 2.1733173899188585,
+    "z": 1977.9017083333333,
+    "id": "way/112044518",
+    "name": "Strand Rd",
+    "direction": [
+      -0.6732749343980428,
+      0.7393922252169758
+    ],
+    "heading": 2.4029635230011297,
+    "surface": "asphalt",
+    "bridge": false,
+    "width": 5,
+    "tile": "-4_7",
+    "label": "Strand Rd",
+    "clearance": {
+      "length": 6,
+      "width": 3.1
+    },
+    "distance": 0
+  },
+  {
+    "x": -769.9158,
+    "y": 10.850612715673853,
+    "z": 2759.9812,
+    "id": "way/1287949904",
+    "name": "Strand Road",
+    "direction": [
+      0.10670782128429748,
+      -0.9942904207910073
+    ],
+    "heading": -0.10691137182136164,
+    "surface": "asphalt",
+    "bridge": false,
+    "width": 9,
+    "tile": "-4_11",
+    "label": "Strand Road",
+    "clearance": {
+      "length": 6,
+      "width": 3.1
+    },
+    "distance": 0
+  },
+  {
+    "x": 243.288,
+    "y": 9.262579412474446,
+    "z": -3236.479375,
+    "id": "way/474337807",
+    "direction": [
+      -0.9742386329848272,
+      -0.2255195911663894
+    ],
+    "heading": 1.3433199930198456,
+    "surface": "asphalt",
+    "bridge": false,
+    "width": 5,
+    "tile": "0_-13",
+    "label": "Sector 0_-13",
+    "clearance": {
+      "length": 6,
+      "width": 3.1
+    },
+    "distance": 0
+  },
+  {
+    "x": 262.1415,
+    "y": 11.012766043133757,
+    "z": -2238.5265,
+    "id": "way/474279702",
+    "direction": [
+      0.31707186697416173,
+      -0.948401513692128
+    ],
+    "heading": -0.32264044703232686,
+    "surface": "asphalt",
+    "bridge": false,
+    "width": 5,
+    "tile": "1_-9",
+    "label": "Sector 1_-9",
+    "clearance": {
+      "length": 6,
+      "width": 3.1
+    },
+    "distance": 0
+  },
+  {
+    "x": 53.105000000000004,
+    "y": 9.542081358714272,
+    "z": -1227.428,
+    "id": "way/1288047053",
+    "direction": [
+      -0.3451814381133762,
+      0.9385359741544174
+    ],
+    "heading": 2.789160555002602,
+    "surface": "asphalt",
+    "bridge": false,
+    "width": 7,
+    "tile": "0_-5",
+    "label": "Sector 0_-5",
+    "clearance": {
+      "length": 6,
+      "width": 3.1
+    },
+    "distance": 0
+  },
+  {
+    "x": 192.71993750000001,
+    "y": 1.7921717818838665,
+    "z": -322.06725000000006,
+    "id": "way/102026423",
+    "name": "Howrah Railway Road",
+    "direction": [
+      -0.7575748603520382,
+      0.6527482906623269
+    ],
+    "heading": 2.282002867289528,
+    "surface": "asphalt",
+    "bridge": false,
+    "width": 5,
+    "tile": "0_-2",
+    "label": "Howrah Railway Road",
+    "clearance": {
+      "length": 6,
+      "width": 3.1
+    },
+    "distance": 0
+  },
+  {
+    "x": 77.38962962962964,
+    "y": 2.392847109309353,
+    "z": 992.9420555555555,
+    "id": "way/638590047",
+    "name": "Strand Road",
+    "direction": [
+      0.7555825588698372,
+      -0.6550534304403796
+    ],
+    "heading": -0.8565429942539609,
+    "surface": "asphalt",
+    "bridge": false,
+    "width": 9,
+    "tile": "0_3",
+    "label": "Strand Road",
+    "clearance": {
+      "length": 6,
+      "width": 3.1
+    },
+    "distance": 0
+  },
+  {
+    "x": 377.3116818181818,
+    "y": 7.397431127453801,
+    "z": 2741.787272727273,
+    "id": "way/112044483",
+    "name": "Lovers Lane",
+    "direction": [
+      -0.0503445140166368,
+      -0.9987319109292687
+    ],
+    "heading": 0.05036580525937036,
+    "surface": "asphalt",
+    "bridge": false,
+    "width": 9,
+    "tile": "1_10",
+    "label": "Lovers Lane",
+    "clearance": {
+      "length": 6,
+      "width": 3.1
+    },
+    "distance": 0
+  },
+  {
+    "x": 1495.4903749999999,
+    "y": 2.735556930914709,
+    "z": -2179.86075,
+    "id": "way/101750913",
+    "name": "Strand Bank Road",
+    "direction": [
+      -0.28144032512266787,
+      0.9595787322543404
+    ],
+    "heading": 2.8562978767316682,
+    "surface": "asphalt",
+    "bridge": false,
+    "width": 9,
+    "tile": "5_-9",
+    "label": "Strand Bank Road",
+    "clearance": {
+      "length": 6,
+      "width": 3.1
+    },
+    "distance": 0
+  },
+  {
+    "x": 1279.6167500000001,
+    "y": 14.470779239978711,
+    "z": -1245.705125,
+    "id": "way/204145251",
+    "direction": [
+      0.04492993940474332,
+      -0.9989901403643011
+    ],
+    "heading": -0.044945069827507414,
+    "surface": "asphalt",
+    "bridge": false,
+    "width": 11,
+    "tile": "5_-5",
+    "label": "Sector 5_-5",
+    "clearance": {
+      "length": 6,
+      "width": 3.1
+    },
+    "distance": 0
+  },
+  {
+    "x": 1240.924,
+    "y": 6.52173564130605,
+    "z": -242.13003125,
+    "id": "way/562694503",
+    "name": "Lyons Range",
+    "direction": [
+      0.9687760905364807,
+      0.24793726304219033
+    ],
+    "heading": -1.8213467803593688,
+    "surface": "asphalt",
+    "bridge": false,
+    "width": 5,
+    "tile": "4_-1",
+    "label": "Lyons Range",
+    "clearance": {
+      "length": 6,
+      "width": 3.1
+    },
+    "distance": 0
+  },
+  {
+    "x": 1283.7875,
+    "y": 10.54203538800604,
+    "z": 671.115,
+    "id": "way/27553246",
+    "name": "Esplanade Row East",
+    "direction": [
+      0.931483230420139,
+      0.363784264978658
+    ],
+    "heading": -1.9431236363001219,
+    "surface": "asphalt",
+    "bridge": false,
+    "width": 9,
+    "tile": "5_2",
+    "label": "Esplanade Row East",
+    "clearance": {
+      "length": 6,
+      "width": 3.1
+    },
+    "distance": 0
+  },
+  {
+    "x": 1329.359,
+    "y": 9.195914476563535,
+    "z": 1724.948125,
+    "id": "way/52097687",
+    "name": "Mayo Road",
+    "direction": [
+      -0.3373767505198927,
+      -0.9413697085675946
+    ],
+    "heading": 0.34412887058496205,
+    "surface": "asphalt",
+    "bridge": false,
+    "width": 9,
+    "tile": "5_6",
+    "label": "Mayo Road",
+    "clearance": {
+      "length": 6,
+      "width": 3.1
+    },
+    "distance": 0
+  },
+  {
+    "x": 1241.6425,
+    "y": 7.95557106991284,
+    "z": 2746.4939999999997,
+    "id": "way/1227083804",
+    "direction": [
+      0.15037624235730856,
+      -0.9886288412414925
+    ],
+    "heading": -0.15094883164930975,
+    "surface": "asphalt",
+    "bridge": false,
+    "width": 5,
+    "tile": "4_10",
+    "label": "Sector 4_10",
+    "clearance": {
+      "length": 6,
+      "width": 3.1
+    },
+    "distance": 0
+  },
+  {
+    "x": 2292.839357142857,
+    "y": 1.9987474360912574,
+    "z": -3161.4919285714286,
+    "id": "way/104777754",
+    "direction": [
+      -0.8900141551261682,
+      0.45593289382874425
+    ],
+    "heading": 2.04421643849545,
+    "surface": "asphalt",
+    "bridge": false,
+    "width": 9,
+    "tile": "9_-13",
+    "label": "Sector 9_-13",
+    "clearance": {
+      "length": 6,
+      "width": 3.1
+    },
+    "distance": 0
+  },
+  {
+    "x": 2241.1155,
+    "y": 10.783188591960329,
+    "z": -2188.3005000000003,
+    "id": "way/52152395",
+    "name": "Nimtala Ghat Street",
+    "direction": [
+      0.9829827910413272,
+      0.1836976660619355
+    ],
+    "heading": -1.755543144990864,
+    "surface": "asphalt",
+    "bridge": false,
+    "width": 7,
+    "tile": "8_-9",
+    "label": "Nimtala Ghat Street",
+    "clearance": {
+      "length": 6,
+      "width": 3.1
+    },
+    "distance": 0
+  },
+  {
+    "x": 2352.2929999999997,
+    "y": 10.502102619765397,
+    "z": -1256.96125,
+    "id": "way/102825272",
+    "name": "Maharashi Ln",
+    "direction": [
+      0.2748522384868384,
+      -0.9614864778033927
+    ],
+    "heading": -0.2784360187330904,
+    "surface": "asphalt",
+    "bridge": false,
+    "width": 5,
+    "tile": "9_-6",
+    "label": "Maharashi Ln",
+    "clearance": {
+      "length": 6,
+      "width": 3.1
+    },
+    "distance": 0
+  },
+  {
+    "x": 2264.796375,
+    "y": 11.692483203719167,
+    "z": -259.079125,
+    "id": "way/1275573515",
+    "direction": [
+      -0.9974457407889509,
+      -0.07142824498740559
+    ],
+    "heading": 1.4993072041864963,
+    "surface": "asphalt",
+    "bridge": false,
+    "width": 5,
+    "tile": "9_-2",
+    "label": "Sector 9_-2",
+    "clearance": {
+      "length": 6,
+      "width": 3.1
+    },
+    "distance": 0
+  },
+  {
+    "x": 2262.1385,
+    "y": 10.299418517380094,
+    "z": 753.4523333333334,
+    "id": "way/1198952554",
+    "name": "Ganesh Chandra Road",
+    "direction": [
+      0.6965650122891859,
+      0.7174936819614276
+    ],
+    "heading": -2.3709938346597603,
+    "surface": "asphalt",
+    "bridge": false,
+    "width": 10,
+    "tile": "9_3",
+    "label": "Ganesh Chandra Road",
+    "clearance": {
+      "length": 6,
+      "width": 3.1
+    },
+    "distance": 0
+  },
+  {
+    "x": 2234.9015,
+    "y": 8.137387240061,
+    "z": 1755.769,
+    "id": "way/111390981",
+    "direction": [
+      0.22463087387684172,
+      -0.9744439288647276
+    ],
+    "heading": -0.22656421268839338,
+    "surface": "asphalt",
+    "bridge": false,
+    "width": 7,
+    "tile": "8_7",
+    "label": "Sector 8_7",
+    "clearance": {
+      "length": 6,
+      "width": 3.1
+    },
+    "distance": 0
+  },
+  {
+    "x": 2214.579285714286,
+    "y": 10.099848155574517,
+    "z": 2785.6989285714285,
+    "id": "way/177706429",
+    "name": "Short Street",
+    "direction": [
+      0.8924323201370337,
+      0.45118128726137446
+    ],
+    "heading": -2.0388848951612757,
+    "surface": "asphalt",
+    "bridge": false,
+    "width": 5,
+    "tile": "8_11",
+    "label": "Short Street",
+    "clearance": {
+      "length": 6,
+      "width": 3.1
+    },
+    "distance": 0
+  },
+  {
+    "x": 3235.0585,
+    "y": 10.817000787441257,
+    "z": -3257.7625,
+    "id": "way/105258492",
+    "name": "Ram Kanta Bose Street",
+    "direction": [
+      -0.9763073376866733,
+      -0.21638849872199772
+    ],
+    "heading": 1.3526825262605067,
+    "surface": "asphalt",
+    "bridge": false,
+    "width": 7,
+    "tile": "12_-14",
+    "label": "Ram Kanta Bose Street",
+    "clearance": {
+      "length": 6,
+      "width": 3.1
+    },
+    "distance": 0
+  },
+  {
+    "x": 3277.897,
+    "y": 10.502445019699055,
+    "z": -2233.9475,
+    "id": "way/1173585822",
+    "name": "Hari Ghose Street",
+    "direction": [
+      0.4306303112537387,
+      -0.902528412311495
+    ],
+    "heading": -0.44519104450669184,
+    "surface": "asphalt",
+    "bridge": false,
+    "width": 5,
+    "tile": "13_-9",
+    "label": "Hari Ghose Street",
+    "clearance": {
+      "length": 6,
+      "width": 3.1
+    },
+    "distance": 0
+  },
+  {
+    "x": 3244.828928571428,
+    "y": 10.352756063420552,
+    "z": -1244.0010000000002,
+    "id": "way/103568952",
+    "name": "Jadu Sen Lane",
+    "direction": [
+      -0.3407141667972235,
+      0.940166930147872
+    ],
+    "heading": 2.7939162435006493,
+    "surface": "asphalt",
+    "bridge": false,
+    "width": 7,
+    "tile": "12_-5",
+    "label": "Jadu Sen Lane",
+    "clearance": {
+      "length": 6,
+      "width": 3.1
+    },
+    "distance": 0
+  },
+  {
+    "x": 3245.00825,
+    "y": 9.239545431966166,
+    "z": -278.1023333333334,
+    "id": "way/103477652",
+    "name": "Dr Kartick Bose Lane",
+    "direction": [
+      0.9996879116153178,
+      -0.024981580618620138
+    ],
+    "heading": -1.5458121470314277,
+    "surface": "asphalt",
+    "bridge": false,
+    "width": 7,
+    "tile": "12_-2",
+    "label": "Dr Kartick Bose Lane",
+    "clearance": {
+      "length": 6,
+      "width": 3.1
+    },
+    "distance": 0
+  },
+  {
+    "x": 3233.9184999999998,
+    "y": 8.896609388230065,
+    "z": 736.2352000000001,
+    "id": "way/1201034677",
+    "direction": [
+      -0.9823576486193875,
+      -0.18701189854923142
+    ],
+    "heading": 1.3826768315005382,
+    "surface": "asphalt",
+    "bridge": false,
+    "width": 5,
+    "tile": "12_2",
+    "label": "Sector 12_2",
+    "clearance": {
+      "length": 6,
+      "width": 3.1
+    },
+    "distance": 0
+  },
+  {
+    "x": 3275.12395,
+    "y": 8.29842482562959,
+    "z": 1766.6776,
+    "id": "way/112075916",
+    "name": "Gope Ln",
+    "direction": [
+      0.7645251836032719,
+      -0.6445938594466931
+    ],
+    "heading": -0.8703043950215678,
+    "surface": "asphalt",
+    "bridge": false,
+    "width": 5,
+    "tile": "13_7",
+    "label": "Gope Ln",
+    "clearance": {
+      "length": 6,
+      "width": 3.1
+    },
+    "distance": 0
+  },
+  {
+    "x": 3291.850416666667,
+    "y": 6.647170521804779,
+    "z": 2702.5633333333335,
+    "id": "way/995139915",
+    "direction": [
+      -0.2878721728488806,
+      0.9576688426064953
+    ],
+    "heading": 2.849588442141947,
+    "surface": "asphalt",
+    "bridge": false,
+    "width": 5,
+    "tile": "13_10",
+    "label": "Sector 13_10",
+    "clearance": {
+      "length": 6,
+      "width": 3.1
+    },
+    "distance": 0
+  }
+]

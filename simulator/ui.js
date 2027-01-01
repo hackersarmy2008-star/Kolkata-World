@@ -314,11 +314,16 @@ export function hud(d, p, yaw, index, elapsed, finished, target) {
   $("#gear").textContent = d.gear < 0 ? "R" : d.gear;
   $("#label").textContent = cars[options.car][0].toUpperCase();
   $("#road").textContent =
-    (keys.hand
-      ? "HANDBRAKE"
-      : d.slip > 3
-        ? "SLIDE"
-        : (d.wheels[0].surface || "asphalt").toUpperCase()) +
+    (d.stalled
+      ? "STALLED · DEEP WATER"
+      : keys.hand
+        ? "HANDBRAKE"
+        : d.slip > 3
+          ? "SLIDE"
+          : (
+              d.wheels[0].surface ||
+              navigation.map.getSurfaceType(p.x, p.z, p.y)
+            ).toUpperCase()) +
     "   ·   " +
     weatherNames[options.weather].toUpperCase();
   $("#area").textContent = (

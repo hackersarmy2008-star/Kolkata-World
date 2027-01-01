@@ -83,7 +83,9 @@ export function materials(level = 1, base = '') {
     upgradeMaterials(m);
     const clock = { value: 0 },
         wet = { value: 0 };
+    m.water.customProgramCacheKey = () => (current ? 'waves' : 'flat');
     m.water.onBeforeCompile = (s) => {
+        if (!current) return;
         s.uniforms.seconds = clock;
         s.vertexShader =
             'uniform float seconds;\n' +
@@ -91,7 +93,7 @@ export function materials(level = 1, base = '') {
                 '#include <begin_vertex>',
                 `#include <begin_vertex>
  vec3 wp=(modelMatrix*vec4(position,1.)).xyz;
- transformed.y+=.034*sin(wp.x*.64+seconds)+.024*cos(wp.z*.87+seconds*1.5);`,
+ transformed.y+=.008*sin(wp.x*.64+seconds)+.006*cos(wp.z*.87+seconds*1.5);`,
             );
         s.fragmentShader = s.fragmentShader.replace(
             '#include <opaque_fragment>',
@@ -114,10 +116,11 @@ export function materials(level = 1, base = '') {
  float seam=abs(fract((p.x+p.y*.32)*.27+.012*sin(13.*p.y)+.003*sin(47.*p.y))-.5);
  float crack=(1.-smoothstep(.001,.003+fwidth(seam),seam))*smoothstep(.1,.55,sin(p.y*.74))* (1.-smoothstep(.002,.012,fwidth(seam)));
  diffuseColor.rgb*=1.-.29*crack;
+ if(wetness>.001){
  float pooling=smoothstep(.32,1.17,sin(p.x*2.7+sin(p.y))*cos(p.y*3.2)+.36*cos(p.x*4.+p.y));
  float ripple=.5+.5*sin(93.*length(fract(p*1.7)-.5)-rainClock*11.);
  roughnessFactor=mix(roughnessFactor,.055+.032*ripple*pooling,wetness*(.56+.44*pooling));
- diffuseColor.rgb*=1.-wetness*(.33+pooling*.22);`,
+ diffuseColor.rgb*=1.-wetness*(.33+pooling*.22);}`,
             );
     };
     const slots = [];
@@ -144,6 +147,7 @@ export function materials(level = 1, base = '') {
     function setTier(tier) {
         if (current === tier) return;
         current = tier;
+        m.water.needsUpdate = true;
         const ticket = ++generation;
         const skipped = new Set();
         for (const { mat, key, tex } of slots) {
@@ -260,7 +264,7 @@ export function atmosphere(
         color: 0x647d81,
     });
     mirror.rotation.x = -Math.PI / 2;
-    mirror.position.set(1025, 0.72, -1440);
+    mirror.position.set(1025, 0.63, -1440);
     mirror.material.transparent = true;
     mirror.material.depthWrite = false;
     mirror.material.uniforms.seconds = assets.clock;

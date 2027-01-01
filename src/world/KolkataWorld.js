@@ -1,3 +1,4 @@
+import { hydrology } from '../terrain/Basins.js';
 import { setbacks } from './Setbacks.js';
 import { deckIndex } from './Decks.js';
 import * as THREE from 'three';
@@ -233,24 +234,40 @@ export class KolkataWorld extends THREE.EventDispatcher {
             s.height ?? (s.profile ? s.y : this.heightAt(x, z) + 0.22 + s.lift)
         );
     }
+    waterAt(x, z) {
+        const h = this.hydro.query(x, z);
+        return h?.level != null ? h : null;
+    }
+    getWaterDepth(x, z) {
+        return this.waterAt(x, z)?.depth ?? 0;
+    }
+    getWaterHeight(x, z) {
+        return this.waterAt(x, z)?.level ?? null;
+    }
+    groundType(x, z) {
+        const w = this.waterAt(x, z);
+        return w
+            ? w.depth > 0.7
+                ? 'deep water'
+                : 'shallow water'
+            : this.hydro.landType(x, z);
+    }
     getSurfaceType(x, z, y) {
         const road = this.roadSurface(x, z, y);
-        if (road) return road.surface;
-        const ray = new THREE.Raycaster(
-            new THREE.Vector3(x, 500, z),
-            new THREE.Vector3(0, -1, 0),
-        );
-        const hit = ray.intersectObjects(
-            [...this.loaded.values()].flatMap((e) =>
-                e.group.children.filter(
-                    (m) =>
-                        m.isMesh &&
-                        ['grass', 'water', 'railway'].includes(m.material.name),
-                ),
-            ),
-            false,
-        )[0];
-        return hit?.object.material.name || 'soil';
+        const h = road?.height ?? road?.y;
+        if (road && (y == null || Math.abs(y - h) < 1.55))
+            return road.bridge || h - this.heightAt(x, z) > 1
+                ? 'bridge deck'
+                : road.surface.includes('concrete')
+                  ? 'concrete'
+                  : 'asphalt';
+        if (
+            this.getRoadLevels(x, z, true).some(
+                (v) => y == null || Math.abs(y - v) < 0.8,
+            )
+        )
+            return 'concrete';
+        return this.groundType(x, z);
     }
     getSpawnPoints() {
         return this.spawns.map((s) => ({
@@ -273,12 +290,13 @@ export class KolkataWorld extends THREE.EventDispatcher {
         return response.json();
     }
     async init() {
-        const [manifest, data, spawns, corrections, ...layers] =
+        const [manifest, data, basins, spawns, corrections, ...layers] =
             await Promise.all(
                 [
                     '/optimized/manifest.json',
-                    '/map/terrain.json',
-                    '/v6/spawns.json',
+                    '/v41/terrain.json',
+                    '/v41/basins.json',
+                    '/v41/spawns.json',
                     '/v6/setbacks.json',
                     ...[
                         'roads',
@@ -329,8 +347,10 @@ export class KolkataWorld extends THREE.EventDispatcher {
         this.size = manifest.chunkSize;
         this.tiles = new Map(manifest.chunks.map((c) => [c.id, c]));
         this.surface = grid(data);
+        this.hydro = hydrology(data, this.surface, basins);
         this.network = roads(road, this.surface, this.size, this.tiles);
         this.terrain = await createTerrain(data, landuse);
+        this.hydro.buildGround(this.terrain);
         this.terrain.material.dispose();
         this.terrain.material = this.materials.soil;
         // Keep the full DEM for queries and collision. Draw only a fog-bounded window.
@@ -355,7 +375,7 @@ export class KolkataWorld extends THREE.EventDispatcher {
         return this;
     }
     heightAt(x, z) {
-        return this.surface.ground(x, z);
+        return this.hydro.query(x, z)?.ground ?? this.surface.ground(x, z);
     }
     roadAt(x, z, range) {
         return this.network.nearest(x, z, range);
@@ -372,7 +392,7 @@ export class KolkataWorld extends THREE.EventDispatcher {
         const info = this.tiles.get(id);
         const [index, footprint] = await Promise.all([
             this.json('/v5/chunk_' + id + '.json'),
-            this.json('/v6/' + id + '.json'),
+            this.json('/v41/' + id + '.json'),
         ]);
         if (this.closed || !this.wanted.has(id)) return;
         const { scene: group } = await this.loader.loadAsync(
@@ -395,11 +415,8 @@ export class KolkataWorld extends THREE.EventDispatcher {
             materials: new Set(),
         };
         try {
-            const rebuild = setbacks(
-                info,
-                index,
-                this.corrections,
-                this.surface.ground,
+            const rebuild = setbacks(info, index, this.corrections, (x, z) =>
+                this.heightAt(x, z),
             );
             group.position.set(info.x, 0, info.z);
             group.traverse((mesh) => {
@@ -412,7 +429,8 @@ export class KolkataWorld extends THREE.EventDispatcher {
                 entry.geometries.add(mesh.geometry);
                 let old = mesh.material,
                     name = old.name;
-                if (name === 'asphalt') mesh.visible = false;
+                if (name === 'asphalt' || name === 'water')
+                    mesh.visible = false;
                 if (this.materials[name]) {
                     mesh.material = this.materials[name];
                     old.dispose();
@@ -436,21 +454,24 @@ export class KolkataWorld extends THREE.EventDispatcher {
                     mesh.castShadow = true;
                     entry.solids.push(mesh);
                 }
-                if (['grass', 'water', 'railway'].includes(name)) {
+                if (['grass', 'railway'].includes(name)) {
                     // Retessellate long baked faces in world coordinates; never mutate source assets.
                     const g = mesh.geometry,
                         a = g.attributes.position,
                         p = [],
                         uv = [];
-                    const lift = { grass: 0.045, water: 0.12, railway: 0.21 }[
-                        name
-                    ];
+                    const lift = { grass: 0.045, railway: 0.21 }[name];
                     for (let i = 0; i < (g.index?.count ?? a.count); i += 3) {
                         const tri = [i + 2, i + 1, i].map((j) => {
                             const k = g.index ? g.index.getX(j) : j;
                             return [a.getX(k) + info.x, a.getZ(k) + info.z];
                         });
                         this.surface.conform(tri, (...points) => {
+                            if (
+                                name === 'grass' &&
+                                points.some(([x, z]) => this.waterAt(x, z))
+                            )
+                                return;
                             for (let [x, z] of points) {
                                 p.push(
                                     x - info.x,
@@ -491,6 +512,11 @@ export class KolkataWorld extends THREE.EventDispatcher {
                     g.dispose();
                     entry.geometries.delete(g);
                 }
+            const basin = this.hydro.waterMesh(info, this.materials.water);
+            if (basin) {
+                group.add(basin);
+                entry.geometries.add(basin.geometry);
+            }
             const surface = buildRoads(
                 info,
                 this.network,
@@ -576,7 +602,7 @@ export class KolkataWorld extends THREE.EventDispatcher {
         if (this.region !== region) {
             this.region = region;
             const { west, north, dx, dz } = this.surface;
-            const margin = [1250, 1600, 2200, 2800][radius - 1] || 2800;
+            const margin = [680, 1400, 2200, 2800][radius - 1] || 2800;
             const first = Math.max(
                 0,
                 Math.floor((cx * this.size - margin - west) / dx),
@@ -601,8 +627,9 @@ export class KolkataWorld extends THREE.EventDispatcher {
                 row++
             ) {
                 if (last <= first) break;
-                const start = (row * (this.cols - 1) + first) * 6;
-                const span = (last - first) * 6;
+                const cell = row * (this.cols - 1),
+                    start = this.hydro.offsets[cell + first];
+                const span = this.hydro.offsets[cell + last] - start;
                 index.array.set(
                     this.terrain.geometry.index.array.subarray(
                         start,
@@ -714,6 +741,7 @@ export class KolkataWorld extends THREE.EventDispatcher {
             ] = this.oldRender;
         }
         this.assets?.dispose();
+        this.hydro = null;
         this.surface = null;
         this.focus = null;
         for (let entry of this.loaded.values()) this.release(entry);

@@ -66,6 +66,10 @@ const spawns = map.getSpawnPoints();
 assert.equal(spawns.length, 57);
 import { deckIndex } from "../src/world/Decks.js";
 const results = [];
+// In addition to the original timed probes, replay the same distances as Phase 4.
+// Smoother grades can carry a car across the verge onto a second lane in 220 ticks.
+const replay = process.argv.includes("--replay");
+const baseline = JSON.parse(await fs.readFile("tools/returns41.json"));
 for (const [i, p] of spawns.entries()) {
   if (p.bridge || p.width > 13) continue;
   await visit(p);
@@ -75,6 +79,8 @@ for (const [i, p] of spawns.entries()) {
       if (m.material === map.materials.paving)
         sidewalks.push(deckIndex(m, info.x, info.z));
   for (const sign of [-1, 1]) {
+    const target = baseline.find(([j, s]) => j === i && s === sign);
+    if (replay && !target) continue;
     const yaw = p.heading + (sign * Math.PI) / 2;
     d.reset(0, p.x, p.z, yaw, p.y);
     const hits = new Set();
@@ -88,7 +94,13 @@ for (const [i, p] of spawns.entries()) {
         }),
       );
     }
-    for (let j = 0; j < 220; j++) drive();
+    for (let j = 0; j < (replay ? 360 : 220); j++) {
+      drive();
+      if (replay) {
+        const at = d.body.translation();
+        if (Math.hypot(at.x - p.x, at.z - p.z) >= target[2]) break;
+      }
+    }
     const q = d.body.translation(),
       len = Math.hypot(q.x - p.x, q.z - p.z);
     off = d.wheels.every((w) => {
@@ -131,13 +143,18 @@ console.log({
   backOnRoad: count((t) => t.returned),
   pavingOnly: count((t) => t.hits.join() === "paving"),
 });
-if (process.argv[2])
+if (process.argv[2] && !process.argv[2].startsWith("--"))
   await fs.writeFile(process.argv[2], JSON.stringify(results));
 console.log(
   "return failures",
   results.filter((t) => t.off && !t.returned),
 );
-assert.ok(count((t) => t.returned) > 40);
+if (replay)
+  assert.equal(
+    count((t) => t.returned),
+    77,
+  );
+else assert.ok(count((t) => t.returned) > 40);
 assert.equal(
   count((t) => t.off && !t.returned && t.hits.join() === "paving"),
   0,

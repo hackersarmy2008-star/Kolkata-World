@@ -1,5 +1,5 @@
 // Projected metres, +X east, +Z south. The DEM stores pixel centres.
-export function grid({ width, height, bounds, elevations }) {
+export function grid({ width, height, bounds, elevations, submerged }) {
     const dx = ((bounds.east - bounds.west) * 102792.61793995896) / width;
     const dz = ((bounds.north - bounds.south) * 111132) / height;
     const west = (bounds.west - 88.33695) * 102792.61793995896 + dx / 2;
@@ -67,5 +67,13 @@ export function grid({ width, height, bounds, elevations }) {
             for (let j = 2; j < poly.length; j++)
                 emit(poly[0], poly[j - 1], poly[j]);
     }
-    return { ground, conform, dx, dz, west, north };
+    return {
+        submerged: new Set(submerged),
+        ground,
+        conform,
+        dx,
+        dz,
+        west,
+        north,
+    };
 }

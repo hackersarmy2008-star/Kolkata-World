@@ -325,7 +325,10 @@ async function boot() {
     const here = d.body.translation();
     map.setTimeOfDay(6 + (phase * 12) / Math.PI);
     map.setWeather(climate.rain > 0.12 ? "rain" : "clear");
+    const cost = (d.cost ??= {});
+    const start = performance.now();
     map.update(sim, here);
+    cost.stream = performance.now() - start;
     map.assets.wet.value = climate.wet;
     map.materials.asphalt.normalScale.setScalar(
       o.relief * (0.32 + climate.wet * 0.24),
@@ -373,12 +376,21 @@ async function boot() {
     if (!ready) accum = 0;
     if (ready) accum += sim;
 
-    while (accum >= dt) {
-      traffic.step(dt, d.body.translation(), o, net, day);
-      d.step(o.cam === 5 ? { hand: true } : keys, climate.grip);
-      accum -= dt;
-      if (index && !finished) elapsed += dt;
+    // Give LOW a fixed 90 Hz solver with bounded catch-up. Keep the same
+    // steering time constant and integrate forces with the solver timestep.
+    const step = o.baseQuality === 0 ? 1 / 90 : dt;
+    const begin = performance.now();
+    cost.traffic = 0;
+    accum = Math.min(accum, step * (step === dt ? 12 : 9));
+    while (accum >= step) {
+      const aiStart = performance.now();
+      traffic.step(step, d.body.translation(), o, net, day);
+      cost.traffic += performance.now() - aiStart;
+      d.step(o.cam === 5 ? { hand: true } : keys, climate.grip, step);
+      accum -= step;
+      if (index && !finished) elapsed += step;
     }
+    cost.physics = performance.now() - begin - cost.traffic;
     let p = new V().copy(d.body.translation()),
       q = d.body.rotation(),
       f = new V(0, 0, -1).applyQuaternion(q);
@@ -387,6 +399,7 @@ async function boot() {
     let yaw = Math.atan2(-f.x, -f.z),
       speed = Math.abs(d.speed);
     if (
+      d.submerged > 2.5 ||
       p.y < map.heightAt(p.x, p.z) - 1 ||
       !map.tiles.has(Math.floor(p.x / 250) + "_" + Math.floor(p.z / 250))
     ) {
@@ -565,7 +578,10 @@ async function boot() {
     ring.visible = !finished && navigation.valid;
     ring.position.set(x, route[index][2] ?? map.heightAt(x, z), z);
     ring.rotation.y = Math.atan2(x - p.x, z - p.z);
+    const crowdStart = performance.now();
     let horn = traffic.render(p, clock, o, net);
+    cost.crowd = performance.now() - crowdStart;
+    cost.walk = traffic.stats.walkMs;
     for (const m of net.peers.values())
       if (m.state?.[19] && m.root.position.distanceTo(p) < 35)
         horn = m.root.position.x - p.x || 1;
@@ -588,6 +604,7 @@ async function boot() {
     if (!ready) $("#road").textContent = "STREAMING  ·  HOLD";
     if (draw) {
       debug(o, p);
+      const submit = performance.now();
       renderer.info.reset();
       if (budget > 1 && o.reflections === 2 && clock > refresh) {
         refresh = clock + 3;
@@ -621,6 +638,7 @@ async function boot() {
       )
         post(scene, speed, climate.rain, clock, o, p);
       else renderer.render(scene, camera);
+      cost.render = performance.now() - submit;
       if (o.capture) {
         o.capture = false;
         let a = document.createElement("a");

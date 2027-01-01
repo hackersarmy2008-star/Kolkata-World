@@ -8,14 +8,14 @@ import {
 import assert from "node:assert/strict";
 import fs from "node:fs";
 const read = (name) => JSON.parse(fs.readFileSync("public/" + name + ".json"));
-const dem = grid(read("map/terrain"));
+const dem = grid(read("v41/terrain"));
 const tiles = new Map(read("optimized/manifest").chunks.map((t) => [t.id, t]));
 const graph = streetsGraph(
   roads(read("map/chunks/roads_features"), dem, 250, tiles),
   dem,
   new Set(read("v6/setbacks").blocked),
 );
-const players = [read("v6/spawns")[2]];
+const players = [read("v41/spawns")[2]];
 for (const count of populations.slice(1)) {
   const ai = trafficAI(graph);
   let max = 0,
