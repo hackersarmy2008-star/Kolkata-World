@@ -13,7 +13,7 @@ function include(file, pack = "core") {
 const read = (file) => JSON.parse(fs.readFileSync("public/" + file));
 include("optimized/manifest.json");
 include("v41/terrain.json");
-include("v41/basins.json");
+include("v41/hydro.json");
 for (const layer of [
   "roads",
   "bridges",

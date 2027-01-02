@@ -121,6 +121,77 @@ for (const sign of [1, -1]) {
   console.log({ sign, distance, max });
   assert.ok(distance > viaduct.len + 6.4 && max < 0.3);
 }
+// Follow the mapped 1126703030 → 1128136252 → 105833316 connection
+// with steering inputs at the LOW solver rate. No pose correction after launch.
+const route = [
+  [3390.65, 325.36],
+  [3412.592, 365.991],
+  vb,
+  [3412.55, 386.061],
+  [3389.88, 436.06],
+];
+for (const sign of [1, -1]) {
+  const path = sign > 0 ? route : route.slice().reverse();
+  const [x, z] = path[0];
+  d.reset(
+    0,
+    x,
+    z,
+    Math.atan2(x - path[1][0], z - path[1][1]),
+    map.getRoadHeight(x, z, map.surface.ground(x, z) + 5),
+  );
+  let max = 0,
+    finish = Infinity;
+  for (let i = 0; i < 2250; i++) {
+    const p = d.body.translation();
+    finish = Math.hypot(p.x - path.at(-1)[0], p.z - path.at(-1)[1]);
+    if (finish < 2) break;
+    let best = Infinity,
+      segment = 1,
+      offset = 0;
+    for (let j = 1; j < path.length; j++) {
+      const [ax, az] = path[j - 1],
+        dx = path[j][0] - ax,
+        dz = path[j][1] - az;
+      const t = Math.max(
+        0,
+        Math.min(1, ((p.x - ax) * dx + (p.z - az) * dz) / (dx * dx + dz * dz)),
+      );
+      const err = Math.hypot(p.x - ax - t * dx, p.z - az - t * dz);
+      if (err < best) {
+        best = err;
+        segment = j;
+        offset = t * Math.hypot(dx, dz);
+      }
+    }
+    max = Math.max(max, best);
+    let ahead = offset + 8,
+      tx,
+      tz;
+    for (let j = segment; j < path.length; j++) {
+      const [ax, az] = path[j - 1],
+        dx = path[j][0] - ax,
+        dz = path[j][1] - az,
+        len = Math.hypot(dx, dz);
+      if (ahead < len || j === path.length - 1) {
+        tx = ax + (dx * ahead) / len;
+        tz = az + (dz * ahead) / len;
+        break;
+      }
+      ahead -= len;
+    }
+    const forward = new T.Vector3(0, 0, -1).applyQuaternion(d.body.rotation());
+    const turn = (tx - p.x) * forward.z - (tz - p.z) * forward.x;
+    assert.ok(d.deck(p.x, p.z, p.y - 0.56) != null, "unsupported on turn");
+    d.step(
+      { gas: d.speed < 7, left: turn > 0.13, right: turn < -0.13 },
+      1,
+      1 / 90,
+    );
+  }
+  console.log("Vidyapati bend", { sign, max, finish });
+  assert.ok(finish < 2 && max < 4);
+}
 adapter.dispose();
 map.dispose();
 physics.free();

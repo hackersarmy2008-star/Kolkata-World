@@ -1,13 +1,18 @@
 import * as T from 'three';
 
 // Per-cell records contain a basin ID (-1 on land) and three world-space vertices.
-export function hydrology({ width, height, land }, grid, { levels, cells }) {
+export function hydrology(
+    { width, height, land },
+    grid,
+    { levels, cells, vertices },
+) {
     const { west, north, dx, dz } = grid,
         cols = width - 1,
         size = cols * (height - 1);
     const offsets = new Uint32Array(size + 1),
         tiles = new Map();
-    for (const k in cells) cells[k] = new Float64Array(cells[k]);
+    for (const k in cells) cells[k] = new Int32Array(cells[k]);
+    const xyz = new Float64Array(vertices);
     function query(x, z) {
         const u = (x - west) / dx,
             v = (z - north) / dz,
@@ -16,19 +21,25 @@ export function hydrology({ width, height, land }, grid, { levels, cells }) {
         if (i < 0 || j < 0 || i >= cols || j >= height - 1) return;
         const a = cells[j * cols + i];
         if (!a) return;
-        for (let k = 0; k < a.length; k += 10) {
-            const X = a[k + 1],
-                Z = a[k + 3],
-                b = a[k + 4] - X,
-                c = a[k + 6] - Z,
-                d = a[k + 7] - X,
-                e = a[k + 9] - Z;
+        for (let k = 0; k < a.length; k += 4) {
+            const i0 = a[k + 1],
+                i1 = a[k + 2],
+                i2 = a[k + 3];
+            const X = xyz[i0],
+                Z = xyz[i0 + 2],
+                b = xyz[i1] - X,
+                c = xyz[i1 + 2] - Z,
+                d = xyz[i2] - X,
+                e = xyz[i2 + 2] - Z;
             const det = b * e - c * d;
             if (!det) continue;
             const f = ((x - X) * e - (z - Z) * d) / det,
                 g = ((z - Z) * b - (x - X) * c) / det;
             if (f < -1e-5 || g < -1e-5 || f + g > 1.00001) continue;
-            const ground = a[k + 2] * (1 - f - g) + a[k + 5] * f + a[k + 8] * g,
+            const ground =
+                    xyz[i0 + 1] * (1 - f - g) +
+                    xyz[i1 + 1] * f +
+                    xyz[i2 + 1] * g,
                 id = a[k],
                 level = levels[id];
             return id < 0
@@ -43,7 +54,7 @@ export function hydrology({ width, height, land }, grid, { levels, cells }) {
             colors = Array.from(color.array),
             tex = Array.from(uv.array),
             indices = [],
-            vertices = new Map();
+            remap = new Uint32Array(xyz.length / 3);
         for (let cell = 0; cell < size; cell++) {
             offsets[cell] = indices.length;
             const a = cells[cell];
@@ -52,19 +63,25 @@ export function hydrology({ width, height, land }, grid, { levels, cells }) {
                     indices.push(geo.index.array[cell * 6 + j]);
                 continue;
             }
-            for (let k = 0; k < a.length; k += 10) {
+            for (let k = 0; k < a.length; k += 4) {
+                const i0 = a[k + 1],
+                    i1 = a[k + 2],
+                    i2 = a[k + 3];
                 const id = a[k],
-                    tx = Math.floor((a[k + 1] + a[k + 4] + a[k + 7]) / 750),
-                    tz = Math.floor((a[k + 3] + a[k + 6] + a[k + 9]) / 750),
+                    tx = Math.floor((xyz[i0] + xyz[i1] + xyz[i2]) / 750),
+                    tz = Math.floor(
+                        (xyz[i0 + 2] + xyz[i1 + 2] + xyz[i2 + 2]) / 750,
+                    ),
                     key = tx + '_' + tz;
                 if (id >= 0 && !tiles.has(key)) tiles.set(key, []);
-                for (let j = k + 1; j < k + 10; j += 3) {
-                    const x = a[j],
-                        y = a[j + 1],
-                        z = a[j + 2],
-                        hash = x + ',' + z;
-                    if (!vertices.has(hash)) {
-                        vertices.set(hash, p.length / 3);
+                for (let j = k + 1; j < k + 4; j++) {
+                    const offset = a[j],
+                        x = xyz[offset],
+                        y = xyz[offset + 1],
+                        z = xyz[offset + 2],
+                        slot = offset / 3;
+                    if (!remap[slot]) {
+                        remap[slot] = p.length / 3;
                         p.push(x - mesh.position.x, y, z - mesh.position.z);
                         tex.push(
                             (x - west) / (cols * dx),
@@ -80,7 +97,7 @@ export function hydrology({ width, height, land }, grid, { levels, cells }) {
                             0.68 - 0.39 * t,
                         );
                     }
-                    indices.push(vertices.get(hash));
+                    indices.push(remap[slot]);
                     if (id >= 0)
                         tiles
                             .get(key)

@@ -12,6 +12,7 @@ Use a full checkout with Node 24, npm ci and Python with NumPy, SciPy and Shapel
 
 ```sh
 python3 tools/terrain41.py
+node tools/pack-water41.mjs
 node tools/grades41.mjs
 node tools/road-input.mjs | python3 tools/roads41.py
 node tools/road-input.mjs | python3 tools/exclusions41.py

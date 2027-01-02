@@ -295,7 +295,7 @@ export class KolkataWorld extends THREE.EventDispatcher {
                 [
                     '/optimized/manifest.json',
                     '/v41/terrain.json',
-                    '/v41/basins.json',
+                    '/v41/hydro.json',
                     '/v41/spawns.json',
                     '/v6/setbacks.json',
                     ...[

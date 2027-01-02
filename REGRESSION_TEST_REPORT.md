@@ -12,6 +12,10 @@ Results from Node 24, Rapier and Chromium software WebGL in the cloud. The suppl
 | node tools/shore41.mjs after | A deep, stalled under throttle and recovered. B dry and reached 14.81 m/s at sample 75. See WATER_SYSTEM_REPORT.md. |
 | node tools/play3.mjs | Touch gas and steering, camera checks, braking, handbrake, rain, 25 puddles, wetness 0.887 and eight spawn visits passed. Texture count 17 at each visit. No long-session leak claim. |
 | Multiplayer | PORT=3000 node simulator/network.test.js and simulator/rooms.test.js passed. Host transfer, vehicle data, weather and two Chromium clients with 16 traffic vehicles. |
-| Build and lint | npm run lint, npm run build and npm run build:mobile passed. Vite warned about large JS chunks. Runtime files total 119,406,269 bytes mobile and 221,267,184 bytes desktop excluding app code. |
+| Build and lint | npm run lint, npm run build and npm run build:mobile passed. Vite warned about large JS chunks. Runtime files total 112,735,018 bytes mobile and 214,595,933 bytes desktop excluding app code. |
 
 The full map scan tests intervals and boundaries. It is not a drive on every road. No Galaxy M05 benchmark, comprehensive building perimeter inspection, live river survey, exhaustive traffic route validation or extended thermal soak was performed.
+
+### Indexed water follow-up
+
+The packing script checked all 384,027 vertex references against the source coordinates. The wet-centroid tests now use the source for expected triangles and the packed runtime for spatial queries. The bridge suite also drives the southern Vidyapati turn in both directions using steering controls.

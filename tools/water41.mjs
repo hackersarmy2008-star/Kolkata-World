@@ -7,7 +7,7 @@ const read = (name) =>
 const data = read("terrain"),
   basins = read("basins"),
   dem = grid(data),
-  hydro = hydrology(data, dem, basins);
+  hydro = hydrology(data, dem, read("hydro"));
 let wet = 0,
   shallow = 0,
   maxBedError = -Infinity,

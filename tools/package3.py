@@ -15,7 +15,7 @@ for target,folder in [('mobile','dist-mobile'),('desktop','dist'),('source','dis
     assert all((build/path).stat().st_size==meta['bytes'] for path,meta in assets.items())
     base = root if target=='source' else build
     if target=='source':
-        files = [root/'public'/name for name in assets]+[root/'public/map/terrain.json',root/'public/v6/spawns.json']
+        files = [root/'public'/name for name in assets]+[root/'public/map/terrain.json',root/'public/v6/spawns.json',root/'public/v41/basins.json']
         for directory in ['src','simulator','tools','examples']:
             files.extend(p for p in (root/directory).rglob('*') if p.is_file() and '__pycache__' not in p.parts)
         for pattern in ('*.md','*.html','package*.json','vite.config.js','eslint.config.js'):
